@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "ccnl-f012-cooperative-level-i-sample",
+  "contract": {
+    "cnelContractCode": "F012",
+    "cnelVersionRecordStatus": "corroborated-via-secondary-index",
+    "title": "CCNL per i lavoratori dipendenti delle imprese edili ed affini e delle Cooperative",
+    "signedOn": "2025-02-21",
+    "effectiveFrom": "2025-02-01",
+    "expiresOn": "2028-06-30",
+    "scope": "cooperative",
+    "classification": {
+      "code": "I",
+      "label": "Livello I — operaio comune",
+      "parameter": 100
+    },
+    "currency": "EUR",
+    "payPeriod": "month",
+    "amountBasis": "gross",
+    "actualSalaryIncluded": false,
+    "territorialAllowanceIncluded": false,
+    "sourceIds": [
+      "fillea-cooperative-tables-2025-2027",
+      "signed-f012-renewal-2025",
+      "legacoop-renewal-confirmation",
+      "cnel-f012-record"
+    ]
+  },
+  "sources": [
+    {
+      "id": "fillea-cooperative-tables-2025-2027",
+      "publisher": "Fillea CGIL",
+      "title": "CCNL Edilizia Cooperative — tabelle salariali 2025, 2026 e 2027",
+      "url": "https://www.filleacgil.net/images/DAL-2024/ARCHIVIO-PRECEDENTE/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/Tabelle_salariali_edilizia_COOPERATIVE_2025_2026_2027.pdf",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "published-table"
+    },
+    {
+      "id": "signed-f012-renewal-2025",
+      "publisher": "ANCE",
+      "title": "Verbale di accordo per il rinnovo del CCNL edilizia industria e cooperative, 21 febbraio 2025",
+      "url": "https://ance.it/2025/02/rinnovato-il-contratto-collettivo-nazionale-di-lavoro-delledilizia/",
+      "documentUrl": "https://www.lps.coop/wp-content/uploads/2025/02/Verbale-rinnovo-CCNL-edile-21.02.2025.pdf",
+      "publishedOn": "2025-02-21",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "signed-agreement-and-effective-dates"
+    },
+    {
+      "id": "legacoop-renewal-confirmation",
+      "publisher": "Legacoop",
+      "title": "Rinnovato il CCNL imprese edili e cooperative",
+      "url": "https://www.legacoop.coop/rinnovato-il-ccnl-imprese-edili-e-cooperative/",
+      "publishedOn": "2025-03-07",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "renewal-completion-confirmation"
+    },
+    {
+      "id": "cnel-f012-record",
+      "publisher": "CNEL-derived public listing",
+      "title": "F012 renewal record, agreement identifier 212523",
+      "url": "https://osservatorioccnl.it/ccnl/lavoratori-dipendenti-delle-imprese-edili-ed-affini-e-delle-cooperative/accordi/212523",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "secondary-index-corroboration",
+      "notes": "CNEL archive host returned HTTP 403 during this audit; this listing reports CNEL archive metadata. Direct retrieval from CNEL remains unverified."
+    }
+  ],
+  "wageTables": [
+    {
+      "effectiveFrom": "2025-02-01",
+      "classificationCode": "I",
+      "classificationParameter": 100,
+      "classificationLabel": "operaio comune",
+      "minimumBasePay": 1085.21,
+      "contingency": 513.73,
+      "edr": 10.33,
+      "monthlyTotalExcludingITA": 1609.27,
+      "hourlyRate": 9.3,
+      "evidenceStatus": "manually-verified-published-table",
+      "sourceIds": [
+        "fillea-cooperative-tables-2025-2027",
+        "signed-f012-renewal-2025"
+      ]
+    },
+    {
+      "effectiveFrom": "2026-03-01",
+      "classificationCode": "I",
+      "classificationParameter": 100,
+      "classificationLabel": "operaio comune",
+      "minimumBasePay": 1135.21,
+      "contingency": 513.73,
+      "edr": 10.33,
+      "monthlyTotalExcludingITA": 1659.27,
+      "hourlyRate": 9.59,
+      "evidenceStatus": "manually-verified-published-table",
+      "sourceIds": [
+        "fillea-cooperative-tables-2025-2027",
+        "signed-f012-renewal-2025"
+      ]
+    },
+    {
+      "effectiveFrom": "2027-03-01",
+      "classificationCode": "I",
+      "classificationParameter": 100,
+      "classificationLabel": "operaio comune",
+      "minimumBasePay": 1185.21,
+      "contingency": 513.73,
+      "edr": 10.33,
+      "monthlyTotalExcludingITA": 1709.27,
+      "hourlyRate": 9.88,
+      "evidenceStatus": "manually-verified-published-table",
+      "sourceIds": [
+        "fillea-cooperative-tables-2025-2027",
+        "signed-f012-renewal-2025"
+      ]
+    }
+  ],
+  "methodology": {
+    "monthlyTotalFormula": "minimumBasePay + contingency + edr",
+    "excludedComponents": [
+      "indennita-territoriale-di-settore (ITA)",
+      "EVR",
+      "seniority increments",
+      "overtime",
+      "individual superminimums",
+      "other local or individual items"
+    ],
+    "notes": [
+      "Fillea's published table explicitly requires the territorial sector allowance (ITA) to be added; it varies by province and region and is not included in this fixture.",
+      "The 2025 signed agreement states that parameter 100 corresponds to operaio comune and schedules increases of EUR 80 from 2025-02-01, EUR 50 from 2026-03-01 and EUR 50 from 2027-03-01.",
+      "Fillea's summary table omits level VIII; the signed agreement retains an VIII* row with a footnote stating that the level was suppressed from the 2018 agreement, without prejudice to existing classifications and pay. This fixture intentionally covers level I only.",
+      "The 2018–2023 cooperative tables are not included because their components and classification continuity have not yet been harmonized.",
+      "No PDF extraction automation or repeatable source refresh was tested."
+    ]
+  },
+  "coverage": {
+    "effectiveDates": [
+      "2025-02-01",
+      "2026-03-01",
+      "2027-03-01"
+    ],
+    "classification": "F012 cooperative level I / parameter 100",
+    "interpolation": "none",
+    "extrapolation": "none",
+    "actualSalariesIncluded": false,
+    "territorialAllowanceIncluded": false
+  }
+}
