@@ -7,6 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b --pretty false",
+    "data:refresh": "node scripts/fetch-istat-gdp.mjs",
+    "data:refresh:eurostat": "node scripts/fetch-eurostat-gdp.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -29,6 +31,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^5.0.0",
+    "exceljs": "^4.4.0",
     "tailwindcss": "^4.3.5",
     "typescript": "~5.9.0",
     "vite": "^7.0.0"

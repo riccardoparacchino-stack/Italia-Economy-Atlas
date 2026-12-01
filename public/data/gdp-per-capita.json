@@ -1,0 +1,533 @@
+{
+  "indicator": {
+    "id": "gdp-per-capita-current-prices",
+    "name": "GDP per capita (current prices)",
+    "description": "Gross domestic product per inhabitant at current prices; annual regional estimates.",
+    "unit": "thousand euro per inhabitant",
+    "source": "ISTAT",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    {
+      "id": "IT",
+      "name": "Italia",
+      "level": "country"
+    },
+    {
+      "id": "ITC1",
+      "name": "Piemonte",
+      "level": "region"
+    },
+    {
+      "id": "ITC2",
+      "name": "Valle d'Aosta / Vallée d'Aoste",
+      "level": "region"
+    },
+    {
+      "id": "ITC4",
+      "name": "Lombardia",
+      "level": "region"
+    },
+    {
+      "id": "ITD1",
+      "name": "Provincia Autonoma Bolzano / Bozen",
+      "level": "autonomous-province"
+    },
+    {
+      "id": "ITD2",
+      "name": "Provincia Autonoma Trento",
+      "level": "autonomous-province"
+    },
+    {
+      "id": "ITD3",
+      "name": "Veneto",
+      "level": "region"
+    },
+    {
+      "id": "ITD4",
+      "name": "Friuli-Venezia Giulia",
+      "level": "region"
+    },
+    {
+      "id": "ITD5",
+      "name": "Emilia-Romagna",
+      "level": "region"
+    },
+    {
+      "id": "ITE1",
+      "name": "Toscana",
+      "level": "region"
+    },
+    {
+      "id": "ITE2",
+      "name": "Umbria",
+      "level": "region"
+    },
+    {
+      "id": "ITE3",
+      "name": "Marche",
+      "level": "region"
+    },
+    {
+      "id": "ITE4",
+      "name": "Lazio",
+      "level": "region"
+    },
+    {
+      "id": "ITF1",
+      "name": "Abruzzo",
+      "level": "region"
+    },
+    {
+      "id": "ITF2",
+      "name": "Molise",
+      "level": "region"
+    },
+    {
+      "id": "ITF3",
+      "name": "Campania",
+      "level": "region"
+    },
+    {
+      "id": "ITF4",
+      "name": "Puglia",
+      "level": "region"
+    },
+    {
+      "id": "ITF5",
+      "name": "Basilicata",
+      "level": "region"
+    },
+    {
+      "id": "ITF6",
+      "name": "Calabria",
+      "level": "region"
+    },
+    {
+      "id": "ITG1",
+      "name": "Sicilia",
+      "level": "region"
+    },
+    {
+      "id": "ITG2",
+      "name": "Sardegna",
+      "level": "region"
+    },
+    {
+      "id": "ITC3",
+      "name": "Liguria",
+      "level": "region"
+    }
+  ],
+  "metadata": {
+    "source": "ISTAT, Conti economici territoriali 2022–2024, Tavola 1",
+    "sourceUrl": "https://www.istat.it/wp-content/uploads/2025/12/Tavole-allegate-2025-1.xlsx",
+    "retrievedAt": "2026-12-01",
+    "sourceVersion": "2025-12-22",
+    "edition": "2022–2024 (published 22 December 2025)",
+    "methodologicalNotes": [
+      "The official table reports GDP per inhabitant at current prices in thousands of euro. This nominal series is separate from, and must not be mixed with, the chain-linked L_2020 series.",
+      "The release reports 2022 as final, 2023 as semi-definitive, and 2024 as preliminary estimates.",
+      "The workbook provides territory labels but no codes. Labels are mapped to the official ISTAT GDP territorial codes documented in docs/data-sources.md; Bolzano (ITD1) and Trento (ITD2) remain separate, with no Trentino-Alto Adige aggregate.",
+      "Regional time coverage in this downloadable table is 2022–2024. The official historical series from 1995 is described in ISTATData but was not retrievable while its SDMX host was unavailable."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC1",
+      "period": "2022",
+      "value": 34.514172883001486
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC1",
+      "period": "2023",
+      "value": 37.43928014724215
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC1",
+      "period": "2024",
+      "value": 38.62554425129478
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC2",
+      "period": "2022",
+      "value": 43.79899637175325
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC2",
+      "period": "2023",
+      "value": 47.12339565853658
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC2",
+      "period": "2024",
+      "value": 47.74276877693562
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC4",
+      "period": "2022",
+      "value": 45.96400615393883
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC4",
+      "period": "2023",
+      "value": 49.14418964509771
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC4",
+      "period": "2024",
+      "value": 50.39885632135766
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD1",
+      "period": "2022",
+      "value": 55.92744613423322
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD1",
+      "period": "2023",
+      "value": 61.54470752146324
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD1",
+      "period": "2024",
+      "value": 61.60194832714445
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD2",
+      "period": "2022",
+      "value": 43.81917001845019
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD2",
+      "period": "2023",
+      "value": 46.80919505789377
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD2",
+      "period": "2024",
+      "value": 47.76466714923979
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD3",
+      "period": "2022",
+      "value": 37.956328280947076
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD3",
+      "period": "2023",
+      "value": 40.67148660289843
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD3",
+      "period": "2024",
+      "value": 41.496313516163866
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD4",
+      "period": "2022",
+      "value": 35.735222813127926
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD4",
+      "period": "2023",
+      "value": 37.72944496232417
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD4",
+      "period": "2024",
+      "value": 39.00512886148241
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC3",
+      "period": "2022",
+      "value": 35.1645635607266
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC3",
+      "period": "2023",
+      "value": 38.505162509944306
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC3",
+      "period": "2024",
+      "value": 38.84181393942104
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD5",
+      "period": "2022",
+      "value": 40.74490753740268
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD5",
+      "period": "2023",
+      "value": 43.75724015861231
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITD5",
+      "period": "2024",
+      "value": 44.5570184752771
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE1",
+      "period": "2022",
+      "value": 35.64766727461367
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE1",
+      "period": "2023",
+      "value": 38.14462299265288
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE1",
+      "period": "2024",
+      "value": 39.262012371268895
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE2",
+      "period": "2022",
+      "value": 28.830456815531715
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE2",
+      "period": "2023",
+      "value": 31.44291406341406
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE2",
+      "period": "2024",
+      "value": 32.46689847916227
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE3",
+      "period": "2022",
+      "value": 31.227438721814632
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE3",
+      "period": "2023",
+      "value": 33.33153064914055
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE3",
+      "period": "2024",
+      "value": 34.149106269843415
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE4",
+      "period": "2022",
+      "value": 39.78629108015461
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE4",
+      "period": "2023",
+      "value": 42.20259742951588
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITE4",
+      "period": "2024",
+      "value": 43.166916269355745
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF1",
+      "period": "2022",
+      "value": 28.60013034136389
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF1",
+      "period": "2023",
+      "value": 31.12039764141295
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF1",
+      "period": "2024",
+      "value": 32.10865508408572
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF2",
+      "period": "2022",
+      "value": 25.009028033630752
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF2",
+      "period": "2023",
+      "value": 27.161121838565027
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF2",
+      "period": "2024",
+      "value": 27.697839875840554
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF3",
+      "period": "2022",
+      "value": 21.791083605305325
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF3",
+      "period": "2023",
+      "value": 23.72520315921952
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF3",
+      "period": "2024",
+      "value": 24.5641709563841
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF4",
+      "period": "2022",
+      "value": 22.068974453554002
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF4",
+      "period": "2023",
+      "value": 23.636324530929425
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF4",
+      "period": "2024",
+      "value": 24.327732968171986
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF5",
+      "period": "2022",
+      "value": 25.934120426399705
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF5",
+      "period": "2023",
+      "value": 27.718925534180052
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF5",
+      "period": "2024",
+      "value": 28.416265920541758
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF6",
+      "period": "2022",
+      "value": 19.667094324149108
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF6",
+      "period": "2023",
+      "value": 21.131131402366222
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITF6",
+      "period": "2024",
+      "value": 21.702178997773057
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITG1",
+      "period": "2022",
+      "value": 21.2298681698696
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITG1",
+      "period": "2023",
+      "value": 22.24121277358137
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITG1",
+      "period": "2024",
+      "value": 23.30865073405392
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITG2",
+      "period": "2022",
+      "value": 24.558180365175637
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITG2",
+      "period": "2023",
+      "value": 26.55105178364988
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITG2",
+      "period": "2024",
+      "value": 27.730822097823033
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "IT",
+      "period": "2022",
+      "value": 33.85777462424827
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "IT",
+      "period": "2023",
+      "value": 36.325010890068874
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "IT",
+      "period": "2024",
+      "value": 37.30868662746327
+    }
+  ]
+}

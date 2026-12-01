@@ -48,3 +48,110 @@ export interface NormalizedDataset {
   metadata: DatasetMetadata;
   observations: Observation[];
 }
+
+export function isNormalizedDataset(
+  value: unknown,
+): value is NormalizedDataset {
+  if (!isRecord(value) || !isRecord(value.indicator) || !isRecord(value.metadata)) {
+    return false;
+  }
+
+  const { indicator, metadata } = value;
+  if (
+    !isString(indicator.id) ||
+    !isString(indicator.name) ||
+    !isString(indicator.description) ||
+    !isString(indicator.unit) ||
+    !isString(indicator.source) ||
+    (indicator.nativeFrequency !== "annual" &&
+      indicator.nativeFrequency !== "quarterly") ||
+    !isString(metadata.source) ||
+    !isString(metadata.sourceUrl) ||
+    !isString(metadata.retrievedAt) ||
+    (metadata.sourceVersion !== undefined &&
+      !isString(metadata.sourceVersion)) ||
+    (metadata.edition !== undefined && !isString(metadata.edition)) ||
+    !Array.isArray(metadata.methodologicalNotes) ||
+    !metadata.methodologicalNotes.every(isString) ||
+    !Array.isArray(value.territories) ||
+    !Array.isArray(value.observations)
+  ) {
+    return false;
+  }
+
+  const territoryIds = new Set<string>();
+  for (const territory of value.territories) {
+    if (
+      !isRecord(territory) ||
+      !isString(territory.id) ||
+      !isString(territory.name) ||
+      !isTerritoryLevel(territory.level) ||
+      territoryIds.has(territory.id)
+    ) {
+      return false;
+    }
+    territoryIds.add(territory.id);
+  }
+
+  if (
+    value.territories.some(
+      (territory) =>
+        isRecord(territory) &&
+        territory.parentTerritoryId !== undefined &&
+        (typeof territory.parentTerritoryId !== "string" ||
+          !territoryIds.has(territory.parentTerritoryId)),
+    )
+  ) {
+    return false;
+  }
+
+  const observationKeys = new Set<string>();
+  for (const observation of value.observations) {
+    if (
+      !isRecord(observation) ||
+      observation.indicatorId !== indicator.id ||
+      !isString(observation.territoryId) ||
+      !territoryIds.has(observation.territoryId) ||
+      !isString(observation.period) ||
+      !isValidPeriod(observation.period, indicator.nativeFrequency) ||
+      typeof observation.value !== "number" ||
+      !Number.isFinite(observation.value)
+    ) {
+      return false;
+    }
+
+    const key = `${observation.territoryId}:${observation.period}`;
+    if (observationKeys.has(key)) {
+      return false;
+    }
+    observationKeys.add(key);
+  }
+
+  return true;
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function isString(value: unknown): value is string {
+  return typeof value === "string" && value.length > 0;
+}
+
+function isTerritoryLevel(value: unknown): value is TerritoryLevel {
+  return (
+    value === "country" ||
+    value === "macro-area" ||
+    value === "region" ||
+    value === "autonomous-province"
+  );
+}
+
+function isValidPeriod(
+  value: string,
+  frequency: NativeFrequency,
+): value is ReferencePeriod {
+  return frequency === "annual"
+    ? /^\d{4}$/.test(value)
+    : /^\d{4}-Q[1-4]$/.test(value);
+}

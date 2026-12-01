@@ -22,9 +22,10 @@ unemployment are separate datasets.
 | `Observation` | `indicatorId`, `territoryId`, `period`, numeric `value` | `period` is a year (`YYYY`) or quarter (`YYYY-Qn`). The period form must match the indicator's native frequency. Values stay in the indicator's stated unit. |
 | `DatasetMetadata` | `source`, `sourceUrl`, `retrievedAt`, optional `sourceVersion`, optional `edition`, `methodologicalNotes` | Store the selected ISTAT flow version and edition where that flow provides them. `sourceUrl` points to the exact selected query or, when one dataset combines territories, the applicable official flow. |
 
-`src/data/model.ts` declares types only. It does not validate at runtime that
-periods match frequencies, references resolve, or values are finite; a future
-normalization pipeline must enforce those invariants.
+`src/data/model.ts` declares the model types and `isNormalizedDataset` validates
+period/frequency agreement, unique territories and observations, references,
+required metadata, and finite values. The Node retrieval script applies
+source-specific checks before writing the generated dataset.
 
 ## Missing observations
 
@@ -38,12 +39,18 @@ the territories listed or the source's overall period constraint.
 
 ## MVP selections and source limits
 
-- **GDP per capita:** use the selected chain-linked `L_2020` series, in euros
-  per inhabitant, with annual periods. Keep valuation in the indicator
-  definition and edition in dataset metadata; do not combine this series with
-  current-price `V`. ISTAT's older territorial scheme has 21 region/province
-  units, including separate Bolzano (`ITD1`) and Trento (`ITD2`). No modern
-  territory remapping or 20-region aggregation is implied.
+- **GDP per capita:** the preferred volume series remains chain-linked
+  `L_2020`, in euros per inhabitant, with annual periods. Keep valuation in
+  the indicator definition and edition in metadata; do not combine it with
+  current-price `V`. The first POC dataset is the separate official
+  current-price workbook series, in thousand euro per inhabitant, for
+  2022–2024. The table covers 21 source units, including separate Bolzano
+  (`ITD1`) and Trento (`ITD2`), and provides no Trentino-Alto Adige aggregate.
+  The workbook labels are mapped to the verified ISTAT codes; no modern
+  territory remapping or 20-region aggregation is implied. The separate
+  Eurostat API dataset uses Eurostat's own NUTS 2 codes and euro-per-inhabitant
+  unit; retain it as its own dataset and do not merge its observations with
+  the ISTAT workbook.
 - **Employment rate, ages 15–64:** use the quarterly, seasonally adjusted
   national flow. The verified flow has national and macro-area codes, not a
   verified rate for all 20 regions. Regional employment counts are not a
@@ -66,7 +73,12 @@ numeric observations are included only where that research records a value.
 They are deliberately small and do not imply complete time or territorial
 coverage.
 
-### GDP per capita — annual, regional
+### GDP per capita — annual, regional, chain-linked SDMX selection
+
+This example records the separately researched SDMX selection. It is not the
+current POC file: the SDMX host was unavailable during the POC retrieval, so
+the application uses the official current-price workbook series described
+below.
 
 The research record verifies the Piedmont query, selected valuation and
 edition, but does not record a numeric GDP response value. Therefore the
@@ -98,6 +110,56 @@ observation. The empty array is not a claim that ISTAT returned no data.
     ]
   },
   "observations": []
+}
+```
+
+### GDP per capita — POC workbook, current prices
+
+The generated `public/data/gdp-per-capita.json` follows the same model while
+keeping the workbook's unit and nominal valuation explicit. For example, the
+official table reports Piemonte at `38.625544` thousand euro per inhabitant in
+2024 and Lombardia at `50.398856`. The dataset also includes the other 19
+source units and Italy.
+
+```json
+{
+  "indicator": {
+    "id": "gdp-per-capita-current-prices",
+    "name": "GDP per capita (current prices)",
+    "description": "Gross domestic product per inhabitant at current prices; annual regional estimates.",
+    "unit": "thousand euro per inhabitant",
+    "source": "ISTAT",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    { "id": "ITC1", "name": "Piemonte", "level": "region" },
+    { "id": "ITC4", "name": "Lombardia", "level": "region" }
+  ],
+  "metadata": {
+    "source": "ISTAT, Conti economici territoriali 2022–2024, Tavola 1",
+    "sourceUrl": "https://www.istat.it/wp-content/uploads/2025/12/Tavole-allegate-2025-1.xlsx",
+    "retrievedAt": "2026-12-01",
+    "sourceVersion": "2025-12-22",
+    "edition": "2022–2024 (published 22 December 2025)",
+    "methodologicalNotes": [
+      "Current-price values in thousands of euro; separate from chain-linked L_2020.",
+      "2022 final, 2023 semi-definitive, and 2024 preliminary estimates."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC1",
+      "period": "2024",
+      "value": 38.625544251294777
+    },
+    {
+      "indicatorId": "gdp-per-capita-current-prices",
+      "territoryId": "ITC4",
+      "period": "2024",
+      "value": 50.398856321357663
+    }
+  ]
 }
 ```
 

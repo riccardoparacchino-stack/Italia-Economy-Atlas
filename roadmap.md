@@ -1,85 +1,102 @@
 # Italia Economy Atlas Roadmap
 
-This roadmap tracks the POC required to establish technical and functional
-viability with real, verified ISTAT data. `docs/data-sources.md` remains the
+This roadmap tracks the first data-driven POC. `docs/data-sources.md` is the
 authoritative source research; `docs/data-model.md` defines normalization.
 
 ## POC goal
 
-A user can explore at least one real indicator, compare at least two
-territories, observe its historical trend, and trace every value to its
-official source. No fabricated production data is allowed.
+A user can explore one real indicator, compare at least two territories over
+multiple periods, and trace the observations to an official source. No
+fabricated production data is allowed.
 
 ## Delivery sequence
 
 ### Completed foundation — Done
 
-**Acceptance (met):** The React/Vite app builds, ECharts is configured,
-`src/data/model.ts` defines normalized observation and provenance types, and
-the current dashboard shell displays no production observations.
+React, TypeScript, Vite, the dashboard shell, ECharts, and the normalized
+`src/data/model.ts` types are in place.
 
-- React, TypeScript, Vite, ECharts, and the shadcn/ui foundation are configured.
-- The existing dashboard shell and normalized TypeScript data model are in
-  place. Keep the shell unchanged while proving the POC.
-- Historical source research and unresolved decisions are recorded in the
-  source and data-model documentation.
+### 1. Retrieve one real ISTAT indicator — Done
 
-### 1. Retrieve one real ISTAT indicator — Blocked
+**Acceptance met:** ISTAT's official `Conti economici territoriali 2022–2024`
+release and Tavola 1 workbook were retrieved and verified. The workbook
+contains Italy and 21 source territorial units for 2022, 2023, and 2024. The
+exact download and release page are recorded in `docs/data-sources.md`.
 
-**Acceptance:** Retrieve official observations for one indicator across at
-least two territories and multiple historical periods, with the exact source
-query or downloadable file recorded.
+The SDMX data host timed out, so this POC uses the release workbook's
+**current-price** values (thousand euro per inhabitant), not the separate
+chain-linked `L_2020` series. The release identifies 2022 as final, 2023 as
+semi-definitive, and 2024 as preliminary. The longer historical SDMX series
+remains a follow-up; no unreturned values are inferred.
 
-**Status:** Blocked. The 1 December 2026 SDMX retry timed out after 45,002 ms;
-no current GDP edition or real GDP observation has been verified. `2025M12`
-is historical research, not a confirmed current edition. See
-`docs/data-sources.md` for the request details.
+### 2. Normalize retrieved data — Done
 
-**Candidate:** GDP per capita, chain-linked `L_2020`; refresh its official
-edition and query before using it.
+`npm run data:refresh` retrieves the workbook, maps its official territory
+labels to the documented ISTAT codes, validates the table, and writes
+`public/data/gdp-per-capita.json` using the normalized model shape.
 
-**Next action:** Test other official ISTAT SDMX endpoints and official
-downloadable datasets. Do not select or label an unverified edition as current.
+`npm run data:refresh:eurostat` independently retrieves Eurostat dataset
+`nama_10r_2gdp` and writes
+`public/data/gdp-per-capita-eurostat.json`. The two source datasets remain
+separate, and the dashboard continues to use the ISTAT workbook file.
 
-### 2. Normalize retrieved data — Not started
+### 3. Validate data and coverage — Done
 
-**Acceptance:** Transform the selected source into the existing
-`src/data/model.ts` types, preserving source territory IDs, native periods,
-units, edition/version, and retrieval provenance.
+The retrieval script checks the table title, unit, expected periods, all 21
+territories and Italy, finite positive values, and unique territory-period
+observations. The normalized model validator checks references, frequency,
+periods, metadata, uniqueness, and finite values. Missing source data causes
+the refresh to fail rather than being replaced with zero.
 
-**Depends on:** Step 1.
+The Eurostat retrieval validates the JSON-stat dataset identity, dimensions,
+unit, territory codes and labels, all 25 years from 2000–2024, and all 550
+expected finite positive observations before writing the normalized file.
 
-### 3. Validate data and coverage — Not started
+### 4. Visualize the POC — Done
 
-**Acceptance:** Verify values, units, periods, at least two territory IDs,
-historical coverage, and source provenance against the official source; missing
-observations remain missing.
+The dashboard loads only `public/data/gdp-per-capita.json` and uses ECharts
+to display the ISTAT workbook's 2022–2024 regional series. Piemonte and
+Lombardia are selected initially; the legend enables comparison with all
+other source units. Source links, edition, unit, and limitations are visible.
 
-**Open research:** Regional employment-rate coverage remains unverified.
-Regional and national unemployment differ in seasonal adjustment and are not
-confirmed comparable. Keep both research tracks open; do not infer regional
-employment rates or combine unemployment series.
+### 5. Evaluate POC viability — Partial
 
-**Depends on:** Steps 1–2.
+The complete retrieval-to-chart flow works with real official data. It
+demonstrates the static pipeline and visualization, but the available
+downloadable table covers only three years and is nominal. For longer
+inflation-adjusted comparisons, restore access to ISTAT's historical
+chain-linked `L_2020` series and verify its current edition before replacing
+or extending the POC dataset.
 
-### 4. Visualize the POC — Not started
+The original POC pipeline downloads an Excel workbook. The separate Eurostat
+API pipeline now demonstrates reproducible API-only generation without
+replacing or mixing the existing ISTAT dataset.
 
-**Acceptance:** Use ECharts to display the validated indicator for at least
-two territories over time, with units, periods, source, and coverage
-limitations visible. Do not chart unverified or synthetic values.
+### 6. Official API audit and Eurostat pipeline — Done
 
-**Depends on:** Steps 2–3.
+- **ISTAT SDMX API — Not viable in this audit run.** Tested data and
+  constraint requests timed out at the transport layer. This is not evidence
+  that the GDP dataset is missing; earlier research records successful
+  responses and historical observations.
+- **Eurostat Statistics API — Viable and implemented.** Dataset
+  `nama_10r_2gdp` is retrieved without credentials as JSON-stat 2.0. The
+  pipeline validates 21 Italian NUTS 2 units plus Italy, with 25 annual
+  observations per territory for 2000–2024 (550 observations total). Values
+  are returned in €100 increments and use Eurostat NUTS codes. The dataset
+  update timestamp is stored in metadata notes; there is no edition selector
+  or historical snapshot facility.
+- **ISTAT workbook download — Partially viable for automated file retrieval,
+  but not an API.** It remains the current pipeline source and covers only
+  2022–2024.
 
-### 5. Evaluate POC viability — Not started
+**Recommendation:** Use the Eurostat dataset for API-based refreshes when its
+source, precision, current codes, and revision policy are acceptable. Keep it
+separate from the ISTAT workbook data. An ISTAT-only API pipeline remains
+blocked until ISTAT SDMX access is restored; the current dashboard remains
+connected to the ISTAT workbook dataset.
 
-**Acceptance:** Record whether retrieval, normalization, validation, and
-visualization worked, and whether the result demonstrates product value.
-Decide whether to continue before defining final UX.
+## Out of scope
 
-**Depends on:** Step 4.
-
-## Frozen until POC evaluation
-
-Do not refine the UI or responsive behavior, add branding or components,
-deploy, automate updates, or pursue API/MCP/B2B features before the POC
-evaluation. Preserve the current dashboard shell as-is.
+Employment and unemployment remain unimplemented. Do not mix the POC's
+current-price GDP with chain-linked `L_2020` values, infer missing
+observations, or aggregate Bolzano and Trento without an explicit rule.

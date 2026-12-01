@@ -2,23 +2,36 @@
 
 ## Current scope
 
-This repository contains a static React dashboard shell with an indicator
-selector, KPI placeholders, regional comparison and historical trend sections,
-and source/update metadata. ISTAT is currently unavailable, so no production
-observations or charts are shown.
+This repository contains a static React dashboard with an indicator selector,
+GDP KPI values, a regional historical trend, and source/update metadata. The
+ISTAT workbook and Eurostat API retrieval scripts produce separate normalized
+GDP datasets. The dashboard continues to consume the ISTAT workbook dataset;
+other indicators remain unavailable.
 
 ## Responsibilities
 
 - `src/components/` contains reusable presentation components.
 - `src/components/ui/` contains shadcn/ui primitives used by the dashboard shell.
 - `src/features/dashboard/` composes the dashboard sections and indicator-specific coverage notes. It contains no data-loading logic.
-- `src/data/` is reserved for typed data loading and ISTAT integration. `src/data/model.ts` defines the normalized application data model, rather than exposing ISTAT response objects. See [the data model](data-model.md).
+- `src/data/` contains the normalized application model and its runtime
+  validator, rather than exposing ISTAT response objects. See [the data
+  model](data-model.md).
 - `public/data/` will hold normalized, static JSON datasets served by Vite.
-- `scripts/` will hold Node.js scripts that retrieve and transform source data into the normalized public datasets.
+- `scripts/fetch-istat-gdp.mjs` retrieves and validates the official ISTAT
+  workbook and writes `public/data/gdp-per-capita.json`.
+- `scripts/fetch-eurostat-gdp.mjs` retrieves and validates Eurostat
+  `nama_10r_2gdp` and writes the distinct
+  `public/data/gdp-per-capita-eurostat.json`.
+- `src/features/dashboard/` fetches the generated JSON and presents it with
+  ECharts; browser code never calls ISTAT.
 
 ## Data boundary
 
-Transformation scripts will map ISTAT source responses into stable JSON datasets. A future data-access module will load those normalized files and pass typed data or availability states to presentation components. Browser code will not call ISTAT directly. Charts are deferred until verified normalized observations exist.
+Each retrieval script maps one source to the stable normalized model and
+rejects missing territories, periods, or invalid values. Source datasets stay
+separate; the browser loads only the ISTAT static JSON, validates its model
+shape, and passes it to the dashboard. No backend, database, authentication,
+or client-side upstream request is used.
 
 ## UI foundation
 
@@ -33,8 +46,7 @@ selection in browser storage. Additional components can be added with
 ## Runtime
 
 Vite serves and builds the application. React owns UI rendering, shadcn/ui
-provides the component foundation, and ECharts remains the visualization
-library for future charts. The dashboard makes no data requests and displays
-unavailable states instead of sample observations. No backend, database,
-authentication, or client state library is used.
+provides the component foundation, and ECharts renders the GDP trend. The
+browser makes a same-origin request for normalized static JSON only. No
+backend, database, authentication, or client state library is used.
 

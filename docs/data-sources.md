@@ -4,31 +4,139 @@ Research date: **1 December 2026**
 
 ## 1. Overview
 
-ISTAT publishes the data needed by the MVP through the official ISTAT SDMX/SDMX-WS service. The base endpoints used in this document are:
+ISTAT publishes MVP data through its official SDMX/SDMX-WS service and
+publication downloads. The base endpoints used in this document are:
 
 - SDMX REST data: `https://esploradati.istat.it/SDMXWS/rest/v1.0/data/{agency},{dataflow},{version}/{key}`
 - Dataflow structure: `https://esploradati.istat.it/SDMXWS/rest/v1.0/dataflow/IT1/{dataflow}/1.0`
 - Data structure definition: `https://esploradati.istat.it/SDMXWS/rest/v1.0/datastructure/IT1/{structure}/1.0`
 - Available content constraints: `https://esploradati.istat.it/SDMXWS/rest/v1.0/availableconstraint/IT1,{dataflow},1.0/all`
+- Eurostat Statistics API: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/{datasetCode}?{filters}`
 - ISTAT data browser: <https://esploradati.istat.it/>
 
-The live responses and structures below were checked against ISTAT on 1 December 2026. Edition dimensions identify a publication release; an implementation should pin the edition when reproducibility matters and periodically update to the latest confirmed edition.
+The recorded live ISTAT responses and structures below were checked on
+1 December 2026; the follow-up transport failures do not establish that the
+datasets are missing. Edition dimensions identify a publication release; an
+implementation should pin the edition when reproducibility matters and
+periodically update to the latest confirmed edition.
 
 **Follow-up validation status (1 December 2026):** direct retries of the GDP,
-employment and regional-unemployment data queries, the dataflow catalog, and
-the relevant SDMX structure endpoints timed out or failed at the transport
-layer. The main `istat.it` site was reachable, but this did not expose the
-requested SDMX records. Findings below distinguish the earlier recorded live
-responses from this follow-up, which could not independently refresh them.
+employment and regional-unemployment data queries timed out at the SDMX host.
+The legacy `dati.istat.it` portal redirects to the same unavailable
+EsploraDati browser. The official `www.istat.it` site and its publication
+downloads are reachable; the GDP POC uses its published workbook. The separate
+Eurostat API was reachable and returned regional GDP-per-inhabitant
+observations; see the API audit below. Previously recorded live ISTAT SDMX
+findings remain distinct from this follow-up.
 
 **Latest GDP edition retry (1 December 2026):** the single 45-second request
 to `https://esploradati.istat.it/SDMXWS/rest/v1.0/availableconstraint/IT1,93_1227_DF_DCCN_TNA1_6,1.0/all`
 failed with `curl: (28) Connection timed out after 45002 milliseconds`.
-Consequently, the current edition list remains unknown. This retry did not
-proceed to the GDP data query or metadata retrieval, and no new GDP observation
-was verified.
+Consequently, the current chain-linked SDMX edition list remains unknown.
+Those endpoints did not provide a current `L_2020` observation.
 
 ## 2. GDP per capita
+
+### Official downloadable dataset used by the POC
+
+The official release [Conti economici territoriali – 2022–2024](https://www.istat.it/comunicato-stampa/conti-economici-territoriali-2022-2024/)
+was published on **22 December 2025** and updated on 23 December. Its
+[Tavole-allegate-2025-1.xlsx](https://www.istat.it/wp-content/uploads/2025/12/Tavole-allegate-2025-1.xlsx)
+workbook was retrieved successfully from ISTAT. **Tavola 1** is titled
+“PIL PER ABITANTE - valori correnti in migliaia di euro” and reports Italy
+and 21 source territorial units for 2022, 2023, and 2024. The table reports
+current-price (nominal) values in **thousand euro per inhabitant**; these are
+not the chain-linked `L_2020` series. The POC stores this publication as the
+separate indicator `gdp-per-capita-current-prices`.
+
+The table's 21 rows correspond to 19 regions plus separate autonomous
+provinces Bolzano (`ITD1`) and Trento (`ITD2`); there is no
+Trentino-Alto Adige aggregate in this table. The workbook supplies official
+territorial labels, not codes; the pipeline maps exact labels to the
+territorial codes listed below from ISTAT's GDP code list. The release marks
+2022 as final, 2023 as semi-definitive, and 2024 as preliminary. For a direct
+source check, the workbook reports 2024 values of `38.625544` thousand euro
+for Piemonte (`ITC1`) and `50.398856` for Lombardia (`ITC4`).
+
+This workbook provides three annual observations per territory. ISTAT's
+official page says that the historical regional GDP series from 1995 includes
+current-price, previous-year-price, and chain-linked-2020 aggregates, but
+those longer series are currently served via the unavailable EsploraDati
+host. The POC does not infer those missing historical observations. Because
+the downloadable POC uses current prices, it must remain separate from any
+future `L_2020` dataset.
+
+### Alternative public API tested: Eurostat
+
+The public [Eurostat Statistics API](https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-detailed-guidelines/api-statistics)
+provides a separate official source; it is **not the ISTAT API**. A Node.js
+`fetch` request to dataset `nama_10r_2gdp` returned HTTP 200 without
+credentials. The response is JSON-stat 2.0 and exposes dimensions `freq`,
+`unit`, `geo`, and `time`.
+
+Tested query:
+
+`https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?freq=A&unit=EUR_HAB&geo=ITC1&geo=ITC4&sinceTimePeriod=2022&untilTimePeriod=2024`
+
+The response identifies the dataset as “Gross domestic product (GDP) at
+current market prices by NUTS 2 region”, with `EUR_HAB` labelled “Euro per
+inhabitant”. It returned these actual values:
+
+| Eurostat geo | Territory | 2022 | 2023 | 2024 |
+|---|---|---:|---:|---:|
+| `ITC1` | Piemonte | 34,500 | 37,400 | 38,600 |
+| `ITC4` | Lombardia | 45,900 | 49,100 | 50,400 |
+
+The full API dataset metadata covers 2000–2024. Inspection of actual returned
+observations found 2022–2024 data for all 21 Italian NUTS 2 units and Italy.
+Eurostat's current geography codes differ from the older ISTAT code list:
+`ITD1`–`ITD5` map by label to Eurostat `ITH1`–`ITH5`, and `ITE1`–`ITE4` map
+to `ITI1`–`ITI4`; the other Italian regional codes match. Preserve the codes
+as returned by each source and use an explicit, verified crosswalk if joining
+them.
+
+In the tested response, Eurostat returned `EUR_HAB` values in increments of
+100 euros per inhabitant, less precise than the ISTAT workbook's decimal
+thousand-euro values. The series are not interchangeable: for Bolzano in
+2024 the ISTAT workbook reports
+`61.6019` thousand euro per inhabitant, while the Eurostat API returns
+`61,400` euro per inhabitant. Eurostat describes the regional figures as
+estimates based on harmonized methodology and notes that revisions can
+change the full time series.
+
+The API response exposes dataset-level `updated` / `UPDATE_DATA` timestamps
+(the tested dataset reported **10 February 2026**) and observation status
+flags where present; it does not expose a distinct edition selector or
+historical snapshots in this data endpoint. Eurostat's metadata says that
+national revisions can revise regional GDP and that `b` marks a break when a
+full-series revision cannot be made immediately. A reproducible refresh
+should retain each retrieved snapshot and its update metadata.
+
+Eurostat's guide documents optional dimension filters, repeated parameters
+for multiple values, and `sinceTimePeriod` / `untilTimePeriod`. It documents
+JSON as the response format, but no numeric request quota was found on the
+checked page. Large extracts can be asynchronous and return a 413 warning;
+the API does not notify when ready, so callers must retry the request. A
+deliberately invalid query that added `na_item=B1GQ` returned HTTP 400 with
+`INVALID_QUERY_DIMENSION` because `NA_ITEM` is not a dimension in this
+dataset. This is an unsupported query, not evidence that the dataset or
+observations are missing.
+
+### Reproducible API dataset
+
+`npm run data:refresh:eurostat` runs `scripts/fetch-eurostat-gdp.mjs`. It
+queries the same API with `freq=A`, `unit=EUR_HAB`, Italy plus the 21 verified
+Italian NUTS 2 codes, `lang=en`, and the 2000–2024 period range. The script
+parses JSON-stat dimensions and values, requires every expected territory and
+year to have a finite positive observation in the API's observed €100
+increments, and writes the normalized dataset to
+`public/data/gdp-per-capita-eurostat.json`. The generated file records the
+exact request URL, dataset code, retrieval timestamp and dataset-level update
+timestamp. Since the API provides no edition selector or snapshot history,
+each refresh may reflect revisions and overwrites the previous generated file;
+archive copies separately if vintage history is required. Keep the ISTAT
+workbook dataset separate. The dashboard still consumes the ISTAT workbook
+file.
 
 **Indicator:** GDP per capita (PIL pro capite)
 
@@ -105,7 +213,7 @@ taking an unweighted mean of per-capita GDP or unemployment rates.
 
 The live constraint reported **139 territorial codes**, including national, NUTS 1/2/3 and provincial-era codes. It does not prove that every code has observations for every year or every edition.
 
-### Verified API queries
+### Previously verified API queries
 
 Italy, chain-linked per-capita GDP, 2025 December edition:
 
@@ -322,7 +430,9 @@ All three indicators can use ISTAT SDMX-WS 2.1 REST data queries with the same a
 
 | Indicator | Frequency | Territorial scope verified | Historical constraint | Edition example |
 |---|---|---|---|---|
-| GDP per capita | Annual | National and regional/NUTS coverage | 1995–2024 | `2025M12` |
+| GDP per capita, POC workbook | Annual | Italy and 21 source units | 2022–2024 | Published 22 December 2025 |
+| GDP per capita, `L_2020` SDMX | Annual | National and regional/NUTS coverage in recorded responses | 1995–2024 | `2025M12` in recorded response |
+| GDP per capita, Eurostat API | Annual | Italy and 21 NUTS 2 units, actual observations checked | 2000–2024 | Dataset updated 2026-02-10; no edition dimension |
 | Employment rate 15–64 | Quarterly, seasonally adjusted | National and macro-area codes | 2004-Q1–2026-Q2 | `2026M9G11` |
 | Unemployment rate | Quarterly | National seasonally adjusted flow; regional flow for 21 territorial units | National: 2004-Q1–2026-Q2; regional: 2018-Q1–2026-Q2 | National edition `2026M9G11`; regional flow has no edition |
 
@@ -330,29 +440,36 @@ The national employment and unemployment flows use parallel keys for their MVP s
 
 ## 6. Historical comparability
 
-- **GDP per capita:** annual and available from 1995 in the live constraint, but the `EDITION` and `VALUATION` dimensions must remain explicit. Territorial and methodological revisions can require edition matching.
+- **GDP per capita:** the POC workbook covers 2022–2024 at current prices; the longer series from 1995 was previously verified through SDMX. Keep `EDITION` and `VALUATION` explicit when retrieving that series. The current SDMX edition remains unverified because the endpoint timed out.
 - **Employment rate:** quarterly from 2004-Q1 in the selected current-regulation flow. Compare seasonally adjusted values within that flow and check metadata before extending into older previous-regulation series.
 - **Unemployment rate:** the national seasonally adjusted flow is quarterly from 2004-Q1 and uses editions. The regional flow is quarterly from 2018-Q1 in the verified responses and has no edition dimension or adjustment dimension. Do not combine the two series as if they were seasonally comparable.
 
 Do not normalize labor percentages to annual values solely for chart alignment. Preserve the source frequency and aggregate only if the dashboard explicitly defines an aggregation rule.
 
-## 7. Recommended retrieval strategy
+## 7. Retrieval strategy and implementation status
 
-Use ISTAT SDMX-WS as the only MVP source.
+The Eurostat API pipeline is implemented as a separate normalized dataset at
+`public/data/gdp-per-capita-eurostat.json`; it does not replace the ISTAT
+workbook dataset used by the dashboard. Keep both sources and their
+territorial codes, units, and observations separate. Do not call either
+provider from the browser. Direct ISTAT SDMX retrieval remains blocked by
+transport timeouts in this audit, not by a verified missing series. Using
+Eurostat as the dashboard's primary source remains a separate decision because
+its values, code system, and revision policy differ from ISTAT's.
 
 1. First retrieve each flow's live structure and `availableconstraint` document.
-2. Select GDP per capita with `A`, `IT` or a region code, `B1GQ_B_W2_S1_R_POP`, `Z/Z/Z`, `L_2020`, `N`, `Z`, and an explicitly pinned edition.
+2. For the chain-linked GDP series, select `A`, `IT` or a region code, `B1GQ_B_W2_S1_R_POP`, `Z/Z/Z`, `L_2020`, `N`, `Z`, and an explicitly pinned edition. The POC workbook is a separate current-price series.
 3. For national employment/unemployment, select `Q`, `IT`, `EMP_R` or `UNEM_R`, sex `9`, age `Y15-64`, and the edition explicitly. For regional unemployment, use `Q`, an ISTAT territorial code, `UNEM_R`, sex `9`, age `Y15-64`, `99`, `TOTAL`, `TOTAL`; this regional flow has no edition.
 4. Pin national editions for reproducible builds. On scheduled refresh, discover the latest edition in the constraint and update only after verifying that the same dimensions and territorial classifications still exist.
-5. Normalize observations outside the browser: stable `indicator`, `territory`, `frequency`, `period`, `unit`, `edition`, and `value` fields.
-6. Preserve source notes and revisions rather than overwriting prior observations silently.
+5. Normalize observations outside the browser using source-specific datasets with stable `indicator`, `territory`, `frequency`, `period`, `unit`, source version, and value fields.
+6. Preserve source notes and update timestamps. The Eurostat refresh overwrites its output and cannot select or archive historical editions; archive snapshots separately if vintage history is required.
 7. Reject or flag territorial codes that do not return observations for every intended region rather than silently treating missing observations as zero.
 
 ## 8. Limitations and unresolved questions
 
 ### Verified readiness
 
-- **GDP per capita:** ready for implementation. National and region/province observations use the same flow and definition; `L_2020`, euro per inhabitant, multiplier 0 (units), is recommended.
+- **GDP per capita:** the current dashboard uses the official 2022–2024 ISTAT workbook. The separate Eurostat `nama_10r_2gdp` API pipeline is implemented for 2000–2024 and its observed data, precision, codes, and revision limits are documented above. Direct ISTAT SDMX is not viable in this audit run because the host timed out; this does not establish that the dataset is missing.
 - **Employment rate:** national implementation is ready. No official regional 15–64 employment-rate flow was verified for all 20 regions.
 - **Unemployment rate:** national and regional implementation have verified official flows. Regional coverage is verified for 21 old territorial units, including separate Bolzano and Trento, but the regional series is not seasonally adjusted and cannot be mixed directly with the national seasonally adjusted series.
 
@@ -362,11 +479,12 @@ Use ISTAT SDMX-WS as the only MVP source.
 - Regional unemployment has no adjustment dimension in the recorded structure; its direct comparability with the seasonally adjusted national flow is not established. Pre-2018 regional back-casting and revisions also need confirmation.
 - Whether to present 21 source units or define a defensible 20-region aggregation remains a product decision. The code-count difference itself is resolved: Bolzano and Trento are separate units for one administrative region.
 - The recorded GDP edition policy is to pin an explicit edition; the latest edition and availability must be refreshed from ISTAT before implementation because this follow-up could not reach the API.
+- Eurostat API generation is implemented as a separate dataset, while the dashboard remains on the ISTAT workbook. Whether to switch the dashboard's primary GDP source remains open; Eurostat has different values, current NUTS codes, and revision metadata, so do not merge the series.
 
 ## MVP Data Source Decisions
 
 | Indicator | Regional coverage | Frequency | Selected dataflow | Readiness | Open issues |
 |---|---|---|---|---|---|
-| GDP per capita | Verified regional/province coverage in the recorded live flow; 21 old territorial units including Bolzano and Trento | Annual | `93_1227_DF_DCCN_TNA1_6` / `DCCN_TNA1` | Ready; use `L_2020` and pin an explicit edition | Refresh latest edition before implementation; whether to present 20 regions or 21 source units |
+| GDP per capita | POC workbook: Italy and 21 source units; Eurostat API: Italy and 21 NUTS 2 units | Annual | ISTAT workbook; ISTAT SDMX `93_1227_DF_DCCN_TNA1_6`; Eurostat `nama_10r_2gdp` | Workbook POC complete, 2022–2024; Eurostat refresh implemented, 2000–2024; ISTAT SDMX transport failed | Dashboard source choice; keep sources and `L_2020` separate; account for Eurostat precision, codes, and revisions |
 | Employment rate, 15–64 | No verified regional 15–64 rate flow | Quarterly, seasonally adjusted nationally | National: `150_883` / `DCCV_TAXOCCUDE1` | Blocked for a 20-region dashboard; national ready | Official regional employment-rate source; comparability of regional derivation |
 | Unemployment rate, 15–64 | Verified regional/province observations for 21 old territorial units in recorded responses | Quarterly | National: `151_884` / `DCCV_TAXDISOCCUDE1`; regional: `151_914_DF_DCCV_TAXDISOCCU1_7` / `DCCV_TAXDISOCCU1` | Keep national SA and regional non-SA data separate; direct comparability is not established | Methodological relationship/revisions; pre-2018 back-casting; territory presentation |
