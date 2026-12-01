@@ -145,22 +145,55 @@ tests for required fields, provenance, units, effective dates, derived-value
 consistency and the no-interpolation/no-extrapolation boundary. The fixture
 remains separate from GDP and is not loaded by the dashboard.
 
-**Next implementation step:** independently review the fixture's source
-locators and test the repeatability of official source retrieval before
-expanding coverage. Do not automate CNEL extraction or calculate across the
-FOI 2026 break until the documented source gates are met.
+### CCNL historical coverage audit — completed 1 December 2026
+
+The five-contract audit in [`docs/data-sources.md`](docs/data-sources.md)
+classifies C011 as **B**, A011 as **B**, H011 as **A**, I100 as **B**, and
+F012 as **A**. A means dated table values are directly available to verify for
+the cited periods, not that the whole contract history is complete. B marks
+partial coverage, unresolved versions, or additional geographic/classification
+dimensions. No automated extraction was tested for any contract.
+
+**Recommended next CCNL: F012, construction industry/cooperatives.** Fillea's
+official contract index links dated wage tables for 2018, 2019, 2020, 2022,
+2023, 2025, 2026 and 2027, with separate industry/cooperative scopes and
+hourly operai versus monthly impiegati schedules. This provides the broadest
+directly tabulated historical span found in the audit. Before fixture work,
+match the exact CNEL deposited version and confirm the status of the 2025
+renewal hypothesis; do not combine the distinct PMI/artisanal agreements or
+local construction supplements.
+
+H011 is the strongest alternative if choosing for simpler extraction: the
+Confcommercio page exposes HTML wage tables from April 2023 through February
+2027, broken down by level and pay component. Its verified period is shorter.
+C011 remains only a two-date C3 sample; I100 has a 2018 table and current 2026
+image tables but no verified intervening schedule; A011 has national
+agreements and adjustments but local CPL wage-setting and incomplete
+class-by-date values. The linked-code date ranges in CNEL workbooks are not
+wage-table coverage.
+
+**Next implementation step:** manually validate one F012 agreement scope,
+classification and dated table against its CNEL record and the linked Fillea
+PDFs, then add a narrow static fixture with evidence locators. Assess PDF
+extraction only after this manual verification. Do not begin a general CNEL
+feed or calculate across the FOI 2026 break until the source gates are met.
 
 ### Phase A — Source feasibility and provenance — Partial
 
-- Select an initial, bounded set of CNEL agreements and classifications.
-  **Sample verified:** C3 minimums effective June 2023 and June 2024 are
+- **Completed:** audit five CNEL contract families and classify the accessible
+  historical wage evidence (C011 B, A011 B, H011 A, I100 B, F012 A). Select
+  F012 industry/cooperatives for the next bounded validation because dated
+  tabular schedules are linked from 2018 onward; verify its exact CNEL
+  deposited version and the 2025 renewal's final status before encoding it.
+- **Sample verified:** C3 minimums effective June 2023 and June 2024 are
   documented from FIM-CISL materials; the latter is derived from the prior
   minimum plus the reported tranche. The exact CNEL version record and wider
   wage history remain open.
 - Confirm archive records, source document access, rights/terms, version
   history, wage-table components and effective dates. Do not proceed to a
   general automated CNEL feed unless a stable bulk source and schema are
-  demonstrated.
+  demonstrated. PDF/HTML/image-based contract extraction was not tested in the
+  coverage audit.
 - Verify the exact official ISTAT FOI series, tested Excel download route,
   base-specific historical ranges, 2026 base/methodology change and revision
   policy. **Sample verified:** June 2023 and June 2024 values are both on the
