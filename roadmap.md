@@ -181,14 +181,21 @@ no verified intervening schedule; A011 has national agreements and adjustments
 but local CPL wage-setting and incomplete class-by-date values. The linked-code
 date ranges in CNEL workbooks are not wage-table coverage.
 
-**Next step:** create only a narrow static F012 cooperative fixture for level I
-/ parameter 100 and the three validated 2025–2027 effective dates, retaining
-base pay, contingency, EDR, monthly total, hourly rate, source PDF locators
-and the explicit exclusion of local ITA. Do not add the older 2018–2023
-observations until their component definitions and classification continuity
-are independently harmonized. PDF extraction automation remains untested.
-Do not begin a general CNEL feed or calculate across the FOI 2026 break until
-the source gates are met.
+**Completed bounded implementation:** a separate static F012 cooperative
+fixture now records level I / parameter 100 for the three validated effective
+dates, including base pay, contingency, EDR, monthly total, hourly rate and
+source provenance. Its dedicated dependency-free validator and Node tests
+enforce the exact dates, values, arithmetic, source IDs, and exclusion of ITA,
+actual salaries, interpolation and extrapolation. Run
+`npm run data:validate:f012` and `npm run test:f012`. The fixture is not
+loaded by the dashboard and does not alter GDP or the existing C011/FOI sample.
+
+**Next step:** decide whether to harmonize the older cooperative tables from
+2018–2023, beginning with a manual comparison of the classification and pay
+components across the 2018, 2019, 2020, 2022 and 2023 PDFs. Keep that history
+out of the fixture until its continuity is independently established. PDF
+extraction automation remains untested. Do not begin a general CNEL feed or
+calculate across the FOI 2026 break until the source gates are met.
 
 ### Phase A — Source feasibility and provenance — Partial
 
@@ -273,11 +280,13 @@ the source gates are met.
 - Track deployment/update timestamps and display source vintages, rule versions,
   limitations and model assumptions.
 
-**Current status:** a two-date C3 minimum sample and one June 2024 FOI
-observation are source-verified; the 2024 minimum is derived from the
-source-reported prior minimum and increase. The fixture validator and focused
-tests are implemented, but no source refresh is automated. The exact CNEL
-version record, wider contract history, repeatable FOI refresh and cross-2026
-FOI continuity remain open. No CCNL/FOI, MEF tax-rule or INPS contribution
-pipeline, wage model implementation, calculation engine or UI exists.
-Existing GDP data and pipelines remain unchanged.
+**Current status:** the C011 two-date minimum sample and June 2024 FOI
+observation remain source-verified, with the 2024 minimum explicitly derived.
+The separate F012 cooperative level-I sample covers three published dates
+(2025–2027) and has a dedicated fixture validator and focused Node tests.
+Neither sample has an automated source refresh; PDF extraction is untested.
+The F012 older 2018–2023 series, direct CNEL archive record retrieval, exact
+C011 CNEL version, repeatable FOI refresh and cross-2026 FOI continuity remain
+open. No CCNL/FOI, MEF tax-rule or INPS contribution pipeline, wage model
+implementation, calculation engine or UI exists. Existing GDP data and
+pipelines remain unchanged.
