@@ -11,7 +11,9 @@
     "data:refresh:eurostat": "node scripts/fetch-eurostat-gdp.mjs",
     "data:validate:ccnl-foi": "node scripts/validate-ccnl-foi-sample.mjs",
     "test:ccnl-foi": "node --test scripts/ccnl-foi-validator.test.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "data:validate:f012": "node scripts/validate-ccnl-f012-sample.mjs",
+    "test:f012": "node --test scripts/ccnl-f012-validator.test.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
