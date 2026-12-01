@@ -562,11 +562,22 @@ not a complete territory-specific gross wage. The agreement sets the
 parameter-100 increase at €80 from February 2025, then €50 from March 2026
 and €50 from March 2027.
 
-The 2025 signed agreement's cooperative wage table includes an additional
-level VIII row that is absent from the Fillea 2025–2027 summary PDF; the
-selected level I values agree across the signed agreement and Fillea table.
-Keep that discrepancy recorded and do not infer that the schedules are
-identical for every level.
+The signed agreement retains a level VIII* row in its cooperative
+annex, while Fillea's summary table lists levels VII–I. The agreement footnote
+states that level VIII was suppressed from the 18 July 2018 agreement, without
+prejudice to existing classifications and pay. This is a legacy-protection
+note, not evidence that level VIII is a generally active level in the current
+schedule. The fixture therefore stays on level I and does not infer a mapping
+for level VIII.
+
+The manually verified records are stored in
+[`public/data/ccnl-f012-cooperative-sample.json`](../public/data/ccnl-f012-cooperative-sample.json).
+The dedicated validator and tests are
+[`scripts/ccnl-f012-validator.mjs`](../scripts/ccnl-f012-validator.mjs) and
+[`scripts/ccnl-f012-validator.test.mjs`](../scripts/ccnl-f012-validator.test.mjs);
+run them with `npm run data:validate:f012` and `npm run test:f012`.
+This fixture is isolated from the C011/FOI sample and is not consumed by the
+dashboard.
 
 The Fillea index also links cooperative tables for 2018, 2019, 2020 and
 2022/2023. The 2018–2020 tables show pay components; the 2022/2023 PDF lists
