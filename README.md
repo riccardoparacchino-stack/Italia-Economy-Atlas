@@ -39,4 +39,4 @@ scripts/         Node.js data retrieval and transformation scripts
 docs/            project documentation
 ```
 
-The current app intentionally includes only an ECharts rendering check. Data connectors, datasets, and dashboard features are not yet implemented. See [the architecture notes](docs/architecture.md) for the intended separation of concerns.
+The current app intentionally includes only an ECharts rendering check. Data connectors, datasets, and dashboard features are not yet implemented. See the [project roadmap](roadmap.md) for progress and blockers, and [the architecture notes](docs/architecture.md) for the intended separation of concerns.
