@@ -1,4 +1,4 @@
-# ISTAT Data Sources
+# Data Sources
 
 Research date: **1 December 2026**
 
@@ -483,19 +483,37 @@ from ISTAT's.
 
 ## 9. Proposed CCNL, inflation and payroll inputs
 
-**Audit date for the following source pages: 1 December 2026.** This is a
-documentation-level access audit, not a bulk-data extraction test. It records
-what the linked official pages establish and deliberately leaves unverified
-historical ranges, formats and APIs open. Recheck source pages and exact
-downloadable records before implementing a refresh job. Current GDP
-retrievals, source selections and outputs above are not changed by this plan.
+**Audit date: 1 December 2026.** The source checks below include one
+manually verified, dated CCNL minimum-adjustment observation and one
+same-month FOI index observation. They do not establish a complete CCNL wage
+level, a continuous purchasing-power calculation, or a production refresh
+pipeline. Current GDP retrievals, source selections and outputs above are not
+changed by this plan.
 
 | Source and intended use | Access method and evidence checked | Historical coverage verified here | Update cadence | Limits and automation assessment |
 |---|---|---|---|---|
-| [CNEL National Archive of Collective Agreements](https://www.cnel.it/Archivio-Contratti) — contract identity, agreement versions and contractual wage tables | Official archive landing page describes the National Archive as the official source under Art. 17 of Law 936/1986. It links contract-code guidance and archive procedures, including consolidated directives approved 25 Nov 2026. Access is via the CNEL archive/record pages and their linked documents. | The archive's legal basis dates to 1986; that is not proof every agreement since 1986 is present. The page check did not establish earliest record, complete history, a wage-table series, or structured historical downloads. | As agreements are deposited/processed; no fixed publication schedule was verified. | The archive is authoritative for registered agreements, not a standardized time-series API. Wage tables may be embedded in agreements and renewals; classifications, components, effective dates and retroactive clauses require source-level interpretation. Bulk/API format and reuse terms for automated retrieval were not verified. Treat full automation as **unproven**; begin with a small, manually reviewed set and preserve the source document. |
-| [ISTAT consumer-price releases](https://www.istat.it/comunicato-stampa/prezzi-al-consumo-ottobre-2026/) and [ISTAT data browser](https://esploradati.istat.it/databrowser/#/) — FOI excluding tobacco | Official monthly consumer-price release and the linked data-browser entry point. The checked October 2026 definitive release explicitly reports the FOI for households of workers and employees, excluding tobacco; it links to the data browser. | A definitive October 2026 release was inspected; this is not asserted to be the latest available month. The data browser's available earliest/latest month and revision/base history were not queried. Do not assert full-series coverage until the selected downloadable table/series metadata are checked. | Monthly release. Use the definitive monthly observation for finalized comparisons; record preliminary/definitive status where applicable. | FOI is not interchangeable with NIC or IPCA. Confirm the exact FOI series, base/reference, index levels, rebasing/linking treatment, and accessible format. Browser page confirms data access but a stable API/download URL was not verified here; automation is **plausible but conditional** on testing an official machine-readable extract and revision behavior. |
+| [CNEL National Archive](https://www.cnel.it/archivio-contratti/entra-nell-archivio) — contract identity and agreement documents | CNEL identifies its National Archive as the official source under Art. 17 of Law 936/1986. Its [historical CCNL workbook](https://www.cnel.it/media/docs/default-source/archivio-contratti---cartelle-excel/principali-ccnl-storici.xlsx?sfvrsn=3f0d85db_3) and [deposited-text summary](https://www.cnel.it/media/docs/default-source/archivio-contratti---cartelle-excel/documento-riepilogativo-testi-depositati.xlsx?sfvrsn=896515fe_17) were downloaded and inspected as Excel workbooks. They list source code `C011`, “CCNL per i dipendenti dalle aziende metalmeccaniche e della installazione di impianti”, with Federmeccanica and Assistal among the employer associations; the deposited-text summary labels it vigente. The exact 5 February 2021 version's CNEL record/document identifier was not established. | The workbooks verify that the metalworking agreement family is listed; they do not establish a complete archive start date or provide a dated wage-level series. CNEL states the archive is official, but a continuous historical wage-table dataset was not found. | Agreements are deposited/processed; no fixed update cadence for the workbooks or wage tables was verified. | Contract-level code/title/status information is downloadable, but wage tables require document-level interpretation. Full schedule extraction, API/bulk access and repeatable automated refresh remain **unverified**. |
+| [Federmeccanica CCNL text](https://www.federmeccanica.it/relazioni-industriali/contratto-collettivo-nazionale-di-lavoro-ccnl.html) and [FIM-CISL joint signatories' release](https://www.fim-cisl.it/2024/06/07/federmeccanica-assistal-13752-di-aumento-per-i-lavoratori-dellindustria-metalmeccanica/) — historic contractual minimum evidence | Federmeccanica's page identifies the national agreement dated 5 February 2021 and provides access to its text through page navigation/search. The joint FIM-CISL release reports the C3 (former level 5) tabular-minimum adjustment of **€137.52 per month**, effective **1 June 2024**. | One 2024 adjustment is verified, not the full C3 minimum before or after the adjustment or a complete historic wage ladder. The union release says a separate table of minimum amounts would follow; that table was not verified in this check. | The cited value applies to the dated 2024 contractual step. Agreement renewals/amendments and tables are issued irregularly; no consolidated cadence was verified. | This is a contractual minimum adjustment, not an actual worker's pay and not the resulting C3 minimum level. Its stated 6.9% basis is IPCA-NEI, not FOI. Manual evidence is usable for a documented adjustment event; automated wage-table extraction is **not demonstrated**. |
+| [ISTAT consumer-price series](https://www.istat.it/tavole-di-dati/prezzi-al-consumo-dati/), [FOI data-browser category](https://esploradati.istat.it/databrowser/#/it/dw/categories/IT1,Z0400PRI,1.0/PRI_CONBWCOL), and [Rivaluta table 7 download](https://rivaluta.istat.it/Rivaluta/TavoleStream.action?meseA=Ottobre&annoA=2026&tav=7&ultimoAnno=2026&ultimoMese=Ottobre) — FOI excluding tobacco | ISTAT's page identifies monthly and annual-average FOI tables and base-specific ranges. The official Rivaluta table 7 was downloaded as an Excel 97–2003 (`.xls`) workbook; its sheet “Indici-Generale senza tabacchi” labels the series `FOI(nt)` / “Indice generale (senza tabacchi)” and supplies monthly columns. The manually inspected June 2024 cell is **119.5**, in the `Base 2015=100` section. | The ISTAT data page lists national FOI from 2016 in base 2015=100, from 2011 in base 2010=100, and 1996–2010 in base 1995=100. The Rivaluta workbook spans January 1947–October 2026 across separate base sections; FOI excluding tobacco is noted from February 1992. These are not one unbroken, common-base series. | Monthly. The table downloaded here ends at October 2026; this is the selected request's end period, not a claim that no later release exists. | June 2024 `119.5` is an index level (points), not a percent. The workbook shows a 1.2140 coefficient between 2015 and 2025 bases and ISTAT flags a 2026 methodology/series break; do not mix the 2024 base-2015 observation with the 2026 base-2025 series without the official treatment. One direct download and manual parse succeeded; a stable automated refresh/revision process has **not** been demonstrated. |
 | [MEF Open Data Dichiarazioni](https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes) — historical observed tax-return statistics and validation context | Public interactive catalog with annual declaration tables and direct CSV, Excel, PDF and RDF downloads. The checked page includes `2025 a.i. 2024` IRPEF statistics and identifies declared variables such as taxable income, gross/net tax and deductions. | The latest release visible on the audit date concerns 2024 income declarations filed in 2025 (published 23 Apr 2026). The catalog's earliest declaration year was not established in this audit. Declaration year and income/tax year must be kept distinct. | Annual data releases; observed publication date differs from the underlying tax year. | These are reported/aggregated declarations, not the statutory year-by-year rate and threshold schedule needed to calculate a person's net pay. CSV downloads can be automated **conditionally** for selected statistical series after schema/version tests; do not infer legal rules from group averages. Statutory tax parameters need year-specific official legal/administrative sources. |
 | [INPS statistical observatories](https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche.html), [INPS Norme, Atti e Sentenze](https://www.inps.it/it/it/inps-comunica/atti.html), and [Gazzetta Ufficiale / Normattiva](https://www.gazzettaufficiale.it/) — employee social-contribution parameters and aggregate validation | INPS describes observatories covering the labour market, employment structure, remuneration and pensions. Its official acts page states that it includes public INPS acts and circulars. This audit did not identify a consolidated public table/API of universal employee contribution rates. Rate instructions must be selected from official acts by year and worker/employer category. | No complete historical rate series or start year was verified. The observatory landing page mentions a 2000–2014 historical series for certain pension/social-assistance publications; that does not establish historical coverage of contribution rates. | Circulars/administrative instructions as law and rates change; frequency is rule-dependent, not a single statistical refresh schedule. | Rates and bases vary by regime, sector, employer characteristics, worker status and caps/exemptions. A single national rate is not defensible. Aggregate observatories describe populations, not individual payroll rules. Automation is **low/conditional** until the applicable circulars, machine-readable content, and rule dimensions are resolved; rate approval needs human review. |
+
+### First manually verified CCNL + FOI sample
+
+The following paired month is a source-validation sample only; it is not a
+calculated wage or purchasing-power result.
+
+| Observation | Period/effective date | Value and unit | Provenance and interpretation |
+|---|---|---|---|
+| Federmeccanica–Assistal CCNL, C3 (former level 5), tabular-minimum adjustment | Effective 2024-06-01 | **+€137.52 per month** | Joint union signatories' [7 June 2024 release](https://www.fim-cisl.it/2024/06/07/federmeccanica-assistal-13752-di-aumento-per-i-lavoratori-dellindustria-metalmeccanica/), referring to the 5 February 2021 CCNL. This is the change to the contractual minimum, not the full minimum amount and not an individual's actual salary. The release attributes the 6.9% adjustment to IPCA-NEI; that is distinct from FOI. |
+| ISTAT national FOI excluding tobacco (`FOI(nt)`, general index) | 2024-06 | **119.5 index points**, base 2015=100 | Official Rivaluta table 7 workbook, sheet “Indici-Generale senza tabacchi”, row 2024 / column GIU / `Base 2015=100`; downloaded and manually checked on 1 December 2026. It is an index level, not a 119.5% inflation rate. |
+
+The two observations share a month but measure different things. Do not
+divide, subtract or otherwise treat the €137.52 increase as an observed full
+salary. The full C3 minimum amount immediately before/after the step, the
+exact CNEL record for the 2021 version, and any individual employee salary
+remain unverified. Therefore this sample cannot yet establish either
+contractual-minimum erosion over time or personal purchasing-power loss.
 
 ### Source-policy decisions and blockers
 
@@ -503,11 +521,11 @@ retrievals, source selections and outputs above are not changed by this plan.
   classification/minimum is a contractual benchmark; actual earnings can
   include seniority, allowances, overtime, bonuses, superminimum and individual
   arrangements.
-- Select FOI excluding tobacco for the proposed employee purchasing-power
-  comparison because that is the named index in the ISTAT release and it is
-  the index classically associated with monetary adjustments. Confirm series
-  and linking rules from ISTAT metadata before producing a long historical
-  ratio. Do not substitute NIC/IPCA or an annual inflation rate for index levels.
+- Use FOI excluding tobacco for the proposed purchasing-power comparison, but
+  preserve its exact base and series metadata. The 2024 observation above is
+  verified; a long historical ratio still requires an official treatment of
+  base changes and the 2026 methodology break. Do not substitute NIC/IPCA or
+  an annual inflation rate for index levels.
 - Use MEF declarations to describe/validate population-level outcomes only.
   Build scenario tax brackets from the official rules that apply to each tax
   year; include the legal source, validity and applicable provisions. The
@@ -518,8 +536,9 @@ retrievals, source selections and outputs above are not changed by this plan.
   its eligibility, contribution base, ceiling and worker share are known,
   net-pay calculations are unavailable rather than approximated by a generic
   percentage.
-- None of these sources is currently ingested. There is no new wage JSON,
-  feature or browser-side source request in this documentation change.
+- The sample above is manually verified source evidence only. None of these
+  sources is currently ingested. There is no new wage JSON, feature or
+  browser-side source request in this documentation change.
 
 ## MVP Data Source Decisions
 

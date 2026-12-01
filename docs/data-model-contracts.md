@@ -8,11 +8,14 @@ retrieved or represented in application types. The source audit is in
 ## Source boundary
 
 The CNEL National Archive is the official source for archived collective
-agreements. A source agreement is a legal document, not a normalized wage
-series. The archive access check did not verify an API, a bulk structured
-export, complete historical coverage, or consistent machine-readable wage
-tables. An implementation must not promise a full archive or automate
-extraction until those items are verified.
+agreements. Its historical CCNL workbook lists the metalworking agreement
+family under source code `C011`, but does not identify the exact CNEL record
+for the 5 February 2021 version or provide a dated wage-level series. A source
+agreement is a legal document, not a normalized wage series. The archive
+access check did not verify an API, a bulk structured wage export, complete
+historical coverage, or consistent machine-readable wage tables. An
+implementation must not promise a full archive or automate extraction until
+those items are verified.
 
 Use two related records so a contract amendment and a wage schedule remain
 separately traceable. These are conceptual schemas; field names/types are
@@ -56,10 +59,32 @@ retroactive adjustments, one-off amounts, 13th/14th-month pay and allowances
 as distinct provisions when the source explicitly states them; otherwise mark
 them unsupported. A missing table cell is not zero.
 
+## First verified source sample
+
+The sample in [Data Sources](data-sources.md) supports a **minimum-adjustment
+event**, not a `Wage-level record`:
+
+| Field | Verified sample |
+|---|---|
+| Agreement family | Federmeccanica–Assistal metalworking industry CCNL; CNEL historical workbook lists code `C011` for the agreement family. |
+| Agreement version | CCNL dated 5 February 2021, as identified by Federmeccanica. Its exact CNEL version/document identifier remains unverified. |
+| Classification | `C3`, former level 5. |
+| Adjustment | `+137.52 EUR` per month to the tabular minimum, effective `2024-06-01`. |
+| Evidence | [Joint signatories' release, 7 June 2024](https://www.fim-cisl.it/2024/06/07/federmeccanica-assistal-13752-di-aumento-per-i-lavoratori-dellindustria-metalmeccanica/). It says the increase was 6.9% and that a separate table of revised minimum amounts would follow. |
+| Not established | Full C3 minimum before or after the increase, full classification wage tables, and an individual worker's actual pay. |
+
+Do not store `137.52` as the C3 wage-level `amount`. A future normalized
+adjustment record should carry its own `adjustmentAmount`, `currency`,
+`payPeriod`, `effectiveFrom`, `classificationCode`, component, direct source
+locator, and review status, and must not be used as a wage-level observation.
+The adjustment's cited 6.9% basis is IPCA-NEI, not the FOI series used for the
+separate purchasing-power sample.
+
 ## Coverage and relationship rules
 
 - CNEL's archive entry and the actual agreement/document are the authority;
-  the code alone does not prove a specific classification or wage value.
+  the code alone does not prove a specific agreement version, classification
+  or wage value.
 - Do not claim a minimum is the average, median or actual earnings of workers
   under that agreement.
 - Agreement identifiers and classification schemes can change. Maintain

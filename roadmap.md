@@ -114,15 +114,44 @@ Source evidence and unresolved limitations are in
 [`docs/data-model-fiscal.md`](docs/data-model-fiscal.md); calculation rules
 are in [`docs/calculation-methodology.md`](docs/calculation-methodology.md).
 
-### Phase A — Source feasibility and provenance
+### Source-validation checkpoint — partial
+
+A first source-aligned month is documented: the Federmeccanica–Assistal
+metalworking CCNL's C3 (former level 5) tabular-minimum adjustment of
+€137.52 per month, effective 1 June 2024, and ISTAT national FOI excluding
+tobacco at 119.5 points for June 2024 (base 2015=100). The CNEL historical
+workbook lists this agreement family under code C011; the exact CNEL record
+for the 5 February 2021 version remains unverified. These are a contractual
+minimum **adjustment** and an FOI index level, not a full contractual minimum,
+actual salary, or purchasing-power result. The increase's cited 6.9% basis is
+IPCA-NEI, not FOI.
+
+**Next source-validation action:** obtain and verify the official wage table
+showing the C3 minimum immediately before and after the June 2024 adjustment,
+with its agreement/version, component and source locator. The FOI download
+format and one extraction are verified, but a repeatable refresh and the
+2026 base/methodology break still need explicit handling.
+
+**Next implementation step, after that source gate:** add a manually curated
+static JSON fixture for the verified dated C3 wage-level row(s) and the
+matching FOI observation, then a focused validator that checks provenance,
+units, effective dates, series/base and missing values. Keep it separate from
+GDP and do not build a broad CNEL scraper or dashboard feature in this step.
+
+### Phase A — Source feasibility and provenance — Partial
 
 - Select an initial, bounded set of CNEL agreements and classifications.
+  **Partial:** the C011 metalworking agreement family and C3 2024 minimum
+  adjustment are identified; the exact CNEL version record and full minimum
+  table are still open.
 - Confirm archive records, source document access, rights/terms, version
   history, wage-table components and effective dates. Do not proceed to a
   general automated CNEL feed unless a stable bulk source and schema are
   demonstrated.
-- Verify the exact official ISTAT FOI series, machine-readable access path,
-  available historical range, base changes and revision policy.
+- Verify the exact official ISTAT FOI series, tested Excel download route,
+  base-specific historical ranges, 2026 base/methodology change and revision
+  policy. **Partial:** one June 2024 value and one download/parse are verified;
+  repeatable refresh and cross-base treatment remain open.
 - Select tax-year rules and INPS worker-contribution rules for a documented
   reference employee profile. Resolve local tax/additional charges scope.
 - **Gate:** publish a source inventory with tested records and known coverage;
@@ -130,6 +159,8 @@ are in [`docs/calculation-methodology.md`](docs/calculation-methodology.md).
 
 ### Phase B — Normalize FOI and contract minima
 
+- Start with the narrow manually reviewed sample only after the full C3
+  minimum table and exact CNEL agreement record are confirmed.
 - Add source-specific Node retrieval/curation scripts that write static JSON
   under `public/data/`; no React-to-provider requests, backend or database.
 - Normalize FOI as monthly index observations with series/base metadata.
@@ -174,5 +205,7 @@ are in [`docs/calculation-methodology.md`](docs/calculation-methodology.md).
 - Track deployment/update timestamps and display source vintages, rule versions,
   limitations and model assumptions.
 
-**Current status:** all phases are planned; no CCNL, FOI, MEF tax-rule or INPS
-contribution pipeline, model implementation, calculation engine or UI exists.
+**Current status:** source validation is partial for one CCNL/FOI month. No
+CCNL/FOI, MEF tax-rule or INPS contribution pipeline, wage model
+implementation, calculation engine or UI exists. Existing GDP data and
+pipelines remain unchanged.
