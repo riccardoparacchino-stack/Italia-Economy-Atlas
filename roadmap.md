@@ -154,37 +154,51 @@ the cited periods, not that the whole contract history is complete. B marks
 partial coverage, unresolved versions, or additional geographic/classification
 dimensions. No automated extraction was tested for any contract.
 
-**Recommended next CCNL: F012, construction industry/cooperatives.** Fillea's
-official contract index links dated wage tables for 2018, 2019, 2020, 2022,
-2023, 2025, 2026 and 2027, with separate industry/cooperative scopes and
-hourly operai versus monthly impiegati schedules. This provides the broadest
-directly tabulated historical span found in the audit. Before fixture work,
-match the exact CNEL deposited version and confirm the status of the 2025
-renewal hypothesis; do not combine the distinct PMI/artisanal agreements or
-local construction supplements.
+**Recommended next CCNL: F012, construction industry/cooperatives.** The
+manual validation has now confirmed one bounded scope: **Edilizia Cooperative,
+level I / parameter 100**, with Fillea tables effective 1 February 2025,
+1 March 2026 and 1 March 2027. The signed 21 February 2025 agreement and
+Legacoop confirmation establish that the renewal is final; Fillea's index
+still carries a stale “ipotesi” label and 29 January date. The CNEL-derived
+record identifies F012, deposit date 10 March 2025, effective date
+1 February 2025 and expiry 30 June 2028. Direct CNEL archive retrieval returned
+HTTP 403, so record metadata was cross-checked through a CNEL-derived listing
+and the signed agreement.
 
-H011 is the strongest alternative if choosing for simpler extraction: the
-Confcommercio page exposes HTML wage tables from April 2023 through February
-2027, broken down by level and pay component. Its verified period is shorter.
-C011 remains only a two-date C3 sample; I100 has a 2018 table and current 2026
-image tables but no verified intervening schedule; A011 has national
-agreements and adjustments but local CPL wage-setting and incomplete
-class-by-date values. The linked-code date ranges in CNEL workbooks are not
-wage-table coverage.
+For cooperative level I / parameter 100, Fillea's PDF gives monthly totals
+(excluding the territorial sector allowance, ITA) of €1,609.27 from
+1 February 2025, €1,659.27 from 1 March 2026 and €1,709.27 from
+1 March 2027. The underlying components and source limitations are documented
+in [docs/data-sources.md](docs/data-sources.md). Do not combine these values
+with the industry schedule or local supplements. The signed agreement contains
+a level VIII row absent from Fillea's summary PDF; the selected level I values
+match.
 
-**Next implementation step:** manually validate one F012 agreement scope,
-classification and dated table against its CNEL record and the linked Fillea
-PDFs, then add a narrow static fixture with evidence locators. Assess PDF
-extraction only after this manual verification. Do not begin a general CNEL
-feed or calculate across the FOI 2026 break until the source gates are met.
+H011 remains the simpler alternative for extraction because Confcommercio
+publishes HTML tables, but its verified period is shorter. C011 remains only
+a two-date C3 sample; I100 has a 2018 table and current 2026 image tables but
+no verified intervening schedule; A011 has national agreements and adjustments
+but local CPL wage-setting and incomplete class-by-date values. The linked-code
+date ranges in CNEL workbooks are not wage-table coverage.
+
+**Next step:** create only a narrow static F012 cooperative fixture for level I
+/ parameter 100 and the three validated 2025–2027 effective dates, retaining
+base pay, contingency, EDR, monthly total, hourly rate, source PDF locators
+and the explicit exclusion of local ITA. Do not add the older 2018–2023
+observations until their component definitions and classification continuity
+are independently harmonized. PDF extraction automation remains untested.
+Do not begin a general CNEL feed or calculate across the FOI 2026 break until
+the source gates are met.
 
 ### Phase A — Source feasibility and provenance — Partial
 
 - **Completed:** audit five CNEL contract families and classify the accessible
-  historical wage evidence (C011 B, A011 B, H011 A, I100 B, F012 A). Select
-  F012 industry/cooperatives for the next bounded validation because dated
-  tabular schedules are linked from 2018 onward; verify its exact CNEL
-  deposited version and the 2025 renewal's final status before encoding it.
+  historical wage evidence (C011 B, A011 B, H011 A, I100 B, F012 A). Manually
+  validate F012 cooperative level I / parameter 100 for the three effective
+  dates 2025-02-01, 2026-03-01 and 2027-03-01. The 2025 renewal is final;
+  its exact agreement identity is corroborated by the signed text and a
+  CNEL-derived public record, while direct CNEL-host retrieval returned 403.
+  Older cooperative tables from 2018–2023 remain unharmonized.
 - **Sample verified:** C3 minimums effective June 2023 and June 2024 are
   documented from FIM-CISL materials; the latter is derived from the prior
   minimum plus the reported tranche. The exact CNEL version record and wider
