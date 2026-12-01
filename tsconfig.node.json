@@ -13,6 +13,11 @@
     "noEmit": true,
     "strict": true
   },
-  "include": ["vite.config.ts", "scripts/fetch-eurostat-gdp.mjs"]
+  "include": [
+    "vite.config.ts",
+    "scripts/fetch-eurostat-gdp.mjs",
+    "scripts/ccnl-foi-validator.mjs",
+    "scripts/validate-ccnl-foi-sample.mjs"
+  ]
 }
 

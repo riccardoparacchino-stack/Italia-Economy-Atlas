@@ -544,9 +544,11 @@ open.
   its eligibility, contribution base, ceiling and worker share are known,
   net-pay calculations are unavailable rather than approximated by a generic
   percentage.
-- The sample above is manually verified source evidence only. None of these
-  sources is currently ingested. There is no new wage JSON, feature or
-  browser-side source request in this documentation change.
+- The C3/FOI sample above is manually curated in
+  [`public/data/ccnl-foi-sample.json`](../public/data/ccnl-foi-sample.json) and checked by
+  a standalone validator. This is not a source ingestion pipeline: the
+  dashboard does not load it, no upstream request is made by browser code, and
+  no broader wage or FOI history is inferred.
 
 ## MVP Data Source Decisions
 

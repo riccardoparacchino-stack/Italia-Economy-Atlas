@@ -26,6 +26,8 @@ Open the local URL printed by Vite.
 ```bash
 npm run data:refresh
 npm run data:refresh:eurostat
+npm run data:validate:ccnl-foi
+npm run test:ccnl-foi
 npm run typecheck
 npm run build
 ```
@@ -43,6 +45,12 @@ territories for 2000–2024 and is the dashboard's primary GDP source. It remain
 separate from the ISTAT workbook dataset; observations are never combined.
 Source and coverage limits are displayed in the dashboard and documented in
 [`docs/data-sources.md`](docs/data-sources.md).
+
+`npm run data:validate:ccnl-foi` validates the manually curated
+`public/data/ccnl-foi-sample.json`; `npm run test:ccnl-foi` runs focused
+validator tests. This isolated sample contains two C3 contractual minimum
+levels, one published adjustment, and one June 2024 FOI observation. It is not
+loaded by the dashboard and does not implement a source refresh pipeline.
 
 ## UI foundation
 
@@ -69,17 +77,18 @@ src/components/  reusable UI, shadcn components, and chart components
 src/data/        normalized data model and validation
 src/features/    dashboard-specific functionality
 public/data/     normalized static JSON datasets
-scripts/         Node.js source retrieval and transformation scripts
+scripts/         Node.js source retrieval, transformation, and validation
 docs/            project documentation
 ```
 
 The dashboard shell includes an indicator selector, KPI cards, regional
 comparison and trend sections, and source/update metadata. GDP per capita is
 the only working dashboard data flow; employment and unemployment remain
-unimplemented. A proposed extension will document Italian collective
-agreement minima (CCNL), consumer-price inflation and illustrative gross-to-net
-pay/purchasing-power scenarios. This is planning only: no wage source pipeline,
-calculation engine or wage dashboard is implemented.
+unimplemented. The planned extension covers Italian collective agreement
+minima (CCNL), consumer-price inflation and illustrative gross-to-net
+pay/purchasing-power scenarios. A manually curated C3/FOI fixture and
+standalone validator now support source and schema checks; no wage source
+pipeline, calculation engine or wage dashboard is implemented.
 
 The extension retains Vite + React + TypeScript and the static JSON pipeline.
 Source retrieval and normalization belong in scripts; browser code remains a

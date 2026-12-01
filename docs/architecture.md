@@ -8,7 +8,9 @@ ISTAT workbook and Eurostat API retrieval scripts produce separate normalized
 GDP datasets. The dashboard consumes the Eurostat API dataset;
 other indicators remain unavailable. CCNL, inflation, fiscal and contribution
 models described in the linked documents are planned extensions, not existing
-application functionality.
+application functionality. One manually curated C3/FOI sample and a
+standalone validator exist for source/schema validation; the dashboard does
+not load that sample.
 
 ## Responsibilities
 
@@ -24,14 +26,19 @@ application functionality.
 - `scripts/fetch-eurostat-gdp.mjs` retrieves and validates Eurostat
   `nama_10r_2gdp` and writes the distinct
   `public/data/gdp-per-capita-eurostat.json`.
+- `public/data/ccnl-foi-sample.json` contains the bounded, manually curated
+  C3/FOI validation sample. `scripts/ccnl-foi-validator.mjs` validates its
+  records and provenance; `scripts/validate-ccnl-foi-sample.mjs` is its
+  command-line entry point. This sample is not consumed by browser code.
 - `src/features/dashboard/` fetches the generated Eurostat JSON and presents it
   with ECharts; browser code never calls Eurostat or ISTAT.
 - Future source-specific scripts may produce separate normalized static
   contract, FOI, fiscal-rule and contribution-rule datasets. Their proposed
   contracts are documented in [contract data models](data-model-contracts.md),
   [inflation data models](data-model-inflation.md), and [fiscal data
-  models](data-model-fiscal.md). They are not yet implemented, and data
-  availability/access must be revalidated before committing to ingestion.
+  models](data-model-fiscal.md). Production retrieval, broader datasets and
+  application integration are not implemented; data availability/access must
+  be revalidated before committing to ingestion.
 - [Calculation methodology](calculation-methodology.md) defines a proposed
   reproducible scenario boundary; it is not a payroll engine or tax advice.
 
@@ -53,13 +60,13 @@ source and concept; CCNL legal minima, FOI index values, fiscal parameters,
 contribution parameters, and derived scenarios must not be collapsed into one
 untraceable series.
 
-The initial delivery sequence is source feasibility and provenance, then FOI
-and selected CCNL wage tables, then time-versioned fiscal/contribution inputs,
-then calculation fixtures and scenario presentation. CNEL's web archive did
-not establish a stable bulk/API contract; ISTAT FOI's historical endpoint and
-coverage need verification; and tax/contribution rules require year-specific
-legal validation. These are gates, not assumptions that data can already be
-automated. See [the roadmap](../roadmap.md) and [the source audit](data-sources.md).
+The first manually reviewed C3/FOI sample and its strict validator are in
+place. Next work remains gated on source/version verification and repeatable
+retrieval: CNEL's web archive did not establish a stable bulk/API contract;
+ISTAT FOI's historical endpoint and coverage need verification; and
+tax/contribution rules require year-specific legal validation. These are
+gates, not assumptions that data can already be automated. See
+[the roadmap](../roadmap.md) and [the source audit](data-sources.md).
 
 ## UI foundation
 

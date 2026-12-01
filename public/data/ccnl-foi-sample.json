@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "ccnl-foi-c3-validation-sample",
+  "contract": {
+    "cnelContractCode": "C011",
+    "cnelVersionRecordStatus": "not-verified",
+    "title": "CCNL per i dipendenti dalle aziende metalmeccaniche e della installazione di impianti",
+    "signedOn": "2021-02-05",
+    "classification": {
+      "code": "C3",
+      "label": "C3 (former level 5)"
+    },
+    "wageComponent": "tabular-minimum",
+    "currency": "EUR",
+    "payPeriod": "month",
+    "amountBasis": "gross",
+    "actualSalaryIncluded": false,
+    "sourceIds": [
+      "cnel-contract-family",
+      "federmeccanica-ccnl-2021"
+    ]
+  },
+  "sources": [
+    {
+      "id": "cnel-contract-family",
+      "publisher": "CNEL",
+      "title": "Historical CCNL workbook",
+      "url": "https://www.cnel.it/media/docs/default-source/archivio-contratti---cartelle-excel/principali-ccnl-storici.xlsx?sfvrsn=3f0d85db_3",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "contract-family-listed",
+      "notes": "Lists code C011 for the agreement family; the exact CNEL record for the 5 February 2021 version was not verified."
+    },
+    {
+      "id": "federmeccanica-ccnl-2021",
+      "publisher": "Federmeccanica",
+      "title": "Contratto collettivo nazionale di lavoro 5 febbraio 2021",
+      "url": "https://www.federmeccanica.it/relazioni-industriali/contratto-collettivo-nazionale-di-lavoro-ccnl.html",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "agreement-title-and-date"
+    },
+    {
+      "id": "fim-c3-2023-table",
+      "publisher": "FIM-CISL",
+      "title": "CCNL Metalmeccanici Federmeccanica Assistal - Aumenti giugno 2023",
+      "url": "https://www.fim-cisl.it/2023/06/07/ccnl-metalmeccanici-federmeccanica-assistal-aumenti-giugno-2023/",
+      "documentUrl": "https://www.fim-cisl.it/wp-content/uploads/2023/06/Flyer-A4-ridotto-aumenti-Giugno-2023-Fim-Cisl-1-1.pdf",
+      "publishedOn": "2023-06-07",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "published-table"
+    },
+    {
+      "id": "fim-c3-2024-adjustment",
+      "publisher": "FIM-CISL",
+      "title": "Federmeccanica-Assistal: C3 minimum adjustment from June 2024",
+      "url": "https://www.fim-cisl.it/2024/06/07/federmeccanica-assistal-13752-di-aumento-per-i-lavoratori-dellindustria-metalmeccanica/",
+      "publishedOn": "2024-06-07",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "published-adjustment"
+    },
+    {
+      "id": "istat-foi-rivaluta-table",
+      "publisher": "ISTAT",
+      "title": "Rivaluta table 7 - monthly FOI indexes",
+      "url": "https://rivaluta.istat.it/Rivaluta/TavoleStream.action?meseA=Ottobre&annoA=2026&tav=7&ultimoAnno=2026&ultimoMese=Ottobre",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "manually-verified-workbook-cell"
+    },
+    {
+      "id": "istat-foi-transition",
+      "publisher": "ISTAT",
+      "title": "Indice dei prezzi per le rivalutazioni monetarie",
+      "url": "https://www.istat.it/notizia/indice-dei-prezzi-per-le-rivalutazioni-monetarie/",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "official-series-methodology"
+    },
+    {
+      "id": "istat-foi-linking-method",
+      "publisher": "ISTAT",
+      "title": "Calcolo e utilizzo delle variazioni e dei coefficienti di raccordo",
+      "url": "https://www.istat.it/wp-content/uploads/2026/01/NM_variazioni_coefficienti_2026.pdf",
+      "accessedOn": "2026-12-01",
+      "evidenceStatus": "official-linking-method"
+    }
+  ],
+  "wageLevels": [
+    {
+      "effectiveFrom": "2023-06-01",
+      "amount": 1993.04,
+      "evidenceStatus": "published",
+      "sourceIds": [
+        "fim-c3-2023-table"
+      ]
+    },
+    {
+      "effectiveFrom": "2024-06-01",
+      "amount": 2130.56,
+      "evidenceStatus": "derived-from-published-sources",
+      "sourceIds": [
+        "fim-c3-2023-table",
+        "fim-c3-2024-adjustment"
+      ],
+      "derivation": {
+        "method": "published-minimum-plus-published-adjustment",
+        "baseEffectiveFrom": "2023-06-01",
+        "adjustmentId": "c3-minimum-adjustment-2024-06"
+      }
+    }
+  ],
+  "adjustments": [
+    {
+      "id": "c3-minimum-adjustment-2024-06",
+      "effectiveFrom": "2024-06-01",
+      "amount": 137.52,
+      "currency": "EUR",
+      "payPeriod": "month",
+      "component": "tabular-minimum-increase",
+      "evidenceStatus": "published",
+      "sourceIds": [
+        "fim-c3-2024-adjustment"
+      ],
+      "methodologicalNotes": [
+        "The 6.9% adjustment was based on IPCA-NEI, not FOI."
+      ]
+    }
+  ],
+  "foiSeries": {
+    "seriesId": "istat-national-foi-excluding-tobacco-general",
+    "name": "National FOI general index excluding tobacco (FOI(nt))",
+    "frequency": "monthly",
+    "unit": "index points",
+    "indexBase": "2015=100",
+    "tobaccoExcluded": true,
+    "sourceIds": [
+      "istat-foi-rivaluta-table",
+      "istat-foi-transition",
+      "istat-foi-linking-method"
+    ],
+    "methodologicalNotes": [
+      "The 2024-06 value is from the historical 2015=100 section of the Rivaluta workbook.",
+      "From January 2026 ISTAT uses base 2025=100 and publishes a 1.214 linking coefficient to the 2015 base.",
+      "ECOICOP v2 introduces a continuity break; the coefficient changes the reference base but does not backcast the 1996-2025 history or bridge that break.",
+      "This sample contains no cross-break conversion, interpolation, or extrapolation."
+    ],
+    "observations": [
+      {
+        "period": "2024-06",
+        "value": 119.5,
+        "indexBase": "2015=100",
+        "unit": "index points",
+        "tobaccoExcluded": true,
+        "evidenceStatus": "manually-verified",
+        "sourceId": "istat-foi-rivaluta-table",
+        "sourceLocator": {
+          "sheet": "Indici-Generale senza tabacchi",
+          "baseSection": "Base 2015=100",
+          "row": 2024,
+          "column": "GIU"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "wageLevelEffectiveDates": [
+      "2023-06-01",
+      "2024-06-01"
+    ],
+    "foiPeriods": [
+      "2024-06"
+    ],
+    "interpolation": "none",
+    "extrapolation": "none",
+    "actualSalariesIncluded": false
+  }
+}

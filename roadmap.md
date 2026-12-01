@@ -138,12 +138,17 @@ The CNEL historical workbook lists this agreement family under code C011;
 the exact CNEL record for the 5 February 2021 version and a wider historical
 wage table remain open.
 
-**Next implementation step:** create a narrowly scoped, manually curated
-static JSON fixture for these two C3 minimum levels, the documented
-adjustment, and the two same-base FOI observations; add a focused validator
-for source provenance, derived-value notes, units, effective dates, bases and
-missing values. Keep the fixture separate from GDP. Do not automate CNEL
-extraction or calculate across the FOI 2026 break in this step.
+**Completed implementation step:** add a narrowly scoped, manually curated
+static JSON fixture containing the two C3 minimum levels, the documented
+adjustment, and the June 2024 FOI observation; add a focused validator and
+tests for required fields, provenance, units, effective dates, derived-value
+consistency and the no-interpolation/no-extrapolation boundary. The fixture
+remains separate from GDP and is not loaded by the dashboard.
+
+**Next implementation step:** independently review the fixture's source
+locators and test the repeatability of official source retrieval before
+expanding coverage. Do not automate CNEL extraction or calculate across the
+FOI 2026 break until the documented source gates are met.
 
 ### Phase A — Source feasibility and provenance — Partial
 
@@ -169,9 +174,10 @@ extraction or calculate across the FOI 2026 break in this step.
 
 ### Phase B — Normalize FOI and contract minima
 
-- Start with the narrow manually reviewed C3 sample using the union source
-  artifacts and retain the unresolved CNEL record identifier as an explicit
-  metadata gap; do not infer further contract history.
+- **Initial sample implemented:** the manually reviewed C3/FOI fixture records
+  source evidence, the derived June 2024 minimum, and the unresolved CNEL
+  version identifier. The validator enforces the fixture's exact date scope.
+  Do not infer further contract history from it.
 - Add source-specific Node retrieval/curation scripts that write static JSON
   under `public/data/`; no React-to-provider requests, backend or database.
 - Normalize FOI as monthly index observations with series/base metadata.
@@ -220,10 +226,11 @@ extraction or calculate across the FOI 2026 break in this step.
 - Track deployment/update timestamps and display source vintages, rule versions,
   limitations and model assumptions.
 
-**Current status:** a two-date C3/FOI sample is source-verified for 2023–2024
-within the 2015-base FOI series. The 2024 minimum is derived from the
-source-reported prior minimum and increase. The exact CNEL version record,
-wider contract history, repeatable FOI refresh and cross-2026 FOI continuity
-remain open. No CCNL/FOI, MEF tax-rule or INPS contribution pipeline, wage
-model implementation, calculation engine or UI exists. Existing GDP data
-and pipelines remain unchanged.
+**Current status:** a two-date C3 minimum sample and one June 2024 FOI
+observation are source-verified; the 2024 minimum is derived from the
+source-reported prior minimum and increase. The fixture validator and focused
+tests are implemented, but no source refresh is automated. The exact CNEL
+version record, wider contract history, repeatable FOI refresh and cross-2026
+FOI continuity remain open. No CCNL/FOI, MEF tax-rule or INPS contribution
+pipeline, wage model implementation, calculation engine or UI exists.
+Existing GDP data and pipelines remain unchanged.

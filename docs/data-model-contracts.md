@@ -1,7 +1,10 @@
 # Proposed CCNL and Wage Data Models
 
-Status: **documentation contract only**. CNEL archive data are not currently
-retrieved or represented in application types. The source audit is in
+Status: **proposed application model**. A narrow, manually curated fixture at
+[`public/data/ccnl-foi-sample.json`](../public/data/ccnl-foi-sample.json) and
+its standalone validator cover the sample below; they do not represent a
+production wage feed or application types. CNEL archive data are not currently
+retrieved. The source audit is in
 [Data Sources](data-sources.md); the staged implementation plan is in the
 [roadmap](../roadmap.md).
 

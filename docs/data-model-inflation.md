@@ -1,7 +1,10 @@
 # Proposed Inflation Data Model
 
-Status: **documentation contract only**. No FOI data is currently ingested.
-See the [source audit](data-sources.md) and [calculation methodology](calculation-methodology.md).
+Status: **proposed application model**. One manually curated June 2024 FOI
+observation is included in the validation fixture at
+[`public/data/ccnl-foi-sample.json`](../public/data/ccnl-foi-sample.json);
+there is no production FOI dataset or refresh pipeline. See the [source
+audit](data-sources.md) and [calculation methodology](calculation-methodology.md).
 
 ## Selected measure
 
