@@ -190,12 +190,54 @@ actual salaries, interpolation and extrapolation. Run
 `npm run data:validate:f012` and `npm run test:f012`. The fixture is not
 loaded by the dashboard and does not alter GDP or the existing C011/FOI sample.
 
-**Next step:** decide whether to harmonize the older cooperative tables from
-2018–2023, beginning with a manual comparison of the classification and pay
-components across the 2018, 2019, 2020, 2022 and 2023 PDFs. Keep that history
-out of the fixture until its continuity is independently established. PDF
-extraction automation remains untested. Do not begin a general CNEL feed or
-calculate across the FOI 2026 break until the source gates are met.
+### F012 cooperative 2018–2023 historical audit — completed
+
+The evidence matrix in
+[`docs/data-sources.md`](docs/data-sources.md) shows that 2018, 2019 and 2020
+are directly comparable component tables for cooperative level I, with minimum
+base pay, contingency, EDR, monthly total and hourly rate. The Fillea index
+links only one 2022/2023 PDF for both 2022-03-01 and 2023-07-01; it is a
+“nuovi minimi” parameter table, not a component table. Directly verified
+2022/2023 values are the level-I / parameter-100 base-minimum increases:
+€965.21 from 2022-03-01 and €1,005.21 from 2023-07-01. Contingency, EDR,
+component-based monthly total and hourly rate are unavailable in that
+presentation. No 2024 cooperative wage observation was identified.
+
+The 2025–2027 fixture resumes a component-based presentation: €1,085.21,
+€1,135.21 and €1,185.21 base pay, with contingency €513.73 and EDR €10.33
+at all three dates, excluding ITA. It therefore does not have a verified
+2024 bridge or a 2022/2023 contingency/EDR/total series. The stable
+same-date base-pay sequence is direct only for selected observations:
+€878.21 (2018), €888.21 (2019), €913.21 (2020), €965.21 (2022),
+€1,005.21 (2023) and €1,085.21 (2025), but 2021 and 2024 observations remain
+missing and the 2022/2023 PDF does not supply the full components.
+
+**Recommendation: NO-GO** for extending the existing F012 component fixture
+with 2018–2023 without a separate, documented data type or verified
+component-table source. The current 2025–2027 fixture is valid as a bounded
+three-date component sample. A **CONDITIONAL GO** would require a distinct
+“base-minimum only” series and should not claim one continuous component or
+gross-total series.
+
+**Minimum evidence required before implementation:**
+
+1. The separate F012 cooperative agreement texts for 2018, 2022 and 2025,
+   with the exact level-I / parameter-100 definitions and effective clauses.
+2. Component-based cooperative wage tables for 2022-03-01 and 2023-07-01,
+   or an authoritative component reconciliation showing the exact relationship
+   between “nuovi minimi” and base pay, contingency, EDR and monthly total.
+3. A verified 2024- or 2025-pre-February observation, as applicable, and
+   confirmation that no renewal took effect with a different date in between.
+4. One authoritative statement of hourly working-time/convention continuity
+   across 2018–2025 and confirmation of what the published hourly rates include.
+5. A complete local ITA/EVR scope decision, including whether any are national
+   or territorial and whether they are intentionally excluded.
+
+Until these gates are met, keep 2018–2023 out of the existing component
+fixture. Do not interpolate or use the 2022 increase to fill 2021/2024 or
+derive undocumented contingency/EDR totals. PDF extraction automation remains
+untested; no general CNEL feed should be started before manual evidence gates
+are met.
 
 ### Phase A — Source feasibility and provenance — Partial
 
@@ -205,7 +247,11 @@ calculate across the FOI 2026 break until the source gates are met.
   dates 2025-02-01, 2026-03-01 and 2027-03-01. The 2025 renewal is final;
   its exact agreement identity is corroborated by the signed text and a
   CNEL-derived public record, while direct CNEL-host retrieval returned 403.
-  Older cooperative tables from 2018–2023 remain unharmonized.
+  Complete the 2018–2023 cooperative evidence audit: 2018–2020 component
+  tables are verified, while the 2022/2023 PDF is a parameter-based “nuovi
+  minimi” presentation with missing components and no 2024 observation. Keep
+  2018–2023 out of the component fixture: NO-GO pending the evidence gates
+  documented in this section.
 - **Sample verified:** C3 minimums effective June 2023 and June 2024 are
   documented from FIM-CISL materials; the latter is derived from the prior
   minimum plus the reported tranche. The exact CNEL version record and wider

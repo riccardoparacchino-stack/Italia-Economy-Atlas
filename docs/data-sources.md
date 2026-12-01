@@ -579,12 +579,42 @@ run them with `npm run data:validate:f012` and `npm run test:f012`.
 This fixture is isolated from the C011/FOI sample and is not consumed by the
 dashboard.
 
-The Fillea index also links cooperative tables for 2018, 2019, 2020 and
-2022/2023. The 2018–2020 tables show pay components; the 2022/2023 PDF lists
-“nuovi minimi” separately. Those older observations have not yet been
-harmonized into a single Level-I component series and are not included in this
-bounded validated sample. This audit confirms document access and manual
-values only; no PDF extraction automation or repeatable refresh was tested.
+#### F012 cooperative historical audit: 2018–2023
+
+Audit scope: only F012 Edilizia Cooperative, level I / parameter 100,
+excluding the industry, PMI and artisanal schedules and excluding territorial
+ITA, EVR and local/individual supplements. The Fillea cooperative index links
+one PDF to both the 2022-03-01 and 2023-07-01 labels. That PDF contains a
+single “nuovi minimi” table dated from its own 2022 agreement and must not be
+treated as a component table or as two observations of the 2022/2023 increase.
+
+| Effective date | Fillea PDF / locator | Classification | Minimum base pay | Contingency | EDR | Other national components | Monthly total | Hourly rate | Evidence status / comparability |
+|---|---|---|---:|---:|---:|---|---:|---:|---|
+| 2018-07-01 | [Cooperative 2018 table](https://www.filleacgil.net/images/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/TABELLA_SALARIALE_EDILIZIA_COOP_2018.pdf), table row I, PDF title “CCNL EDILIZIA COOPERATIVE 1 LUGLIO 2018”; PDF metadata was created 2020-06-30. Agreement: 18 July 2018 renewal linked from Fillea index. | Level I; parameter 100 is not printed in this page, but the index maps this row to the cooperative level-I series. | €878.21 | €513.73 | €10.33 | No I-level EVR/ITA/other national component is shown in this row. | €1,402.27 | €8.11 | **Direct**. Comparable to 2019/2020 component tables for the visible I-level national components. ITA remains outside the total. |
+| 2019-07-01 | [Cooperative 2019 table](https://www.filleacgil.net/images/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/TABELLA_SALARIALE_EDILIZIA_COOP_DAL_2019.pdf), table row I, PDF title “CCNL EDILIZIA COOPERATIVE 1 LUGLIO 2019”; PDF metadata was created 2020-06-30. | Level I; parameter 100 not printed on this page. | €888.21 | €513.73 | €10.33 | No I-level EVR/ITA/other national component is shown in this row. | €1,412.27 | €8.16 | **Direct**. Comparable to 2018/2020 component tables. ITA remains outside the total. |
+| 2020-09-01 | [Cooperative 2020 table](https://www.filleacgil.net/images/GIORGI/Dipartimento_Edilizia/Tabella_paga_Coop_01.09.2020.pdf), table row I, one-page PDF, PDF title “CCNL EDILIZIA COOPERATIVE 1 SETTEMBRE 2020”; PDF metadata was created 2020-03-06, apparently predating the stated table date. | Level I; parameter 100 not printed on this page. | €913.21 | €513.73 | €10.33 | No I-level EVR/ITA/other national component is shown. | €1,437.27 | €8.31 | **Direct**. Comparable to 2018/2019 component tables. The creation date is metadata only, not an effective date or publication assertion. |
+| 2022-03-01 | [Cooperative 2022/2023 “nuovi minimi” PDF](https://www.filleacgil.net/images/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/TABELLA_SALARIALE_EDILIZIA_COOPERATIVE_2022_2023.pdf), level I, parameter 100; PDF metadata is created 2022-03-10 and identifies the cooperative new-minimum presentation. Agreement signed 3 March 2022. | Level I / parameter 100. | €965.21 | Unavailable | Unavailable | Not shown in this presentation. ITA, EVR, superminimums and local/individual items are not components of this table. | Unavailable / **non-comparable as a total** | Unavailable | **Direct for minimum base pay; non-comparable for the missing component/total fields**. The €92.00 column is the complex-row total increase for parameter 100, split €52.00 from 2022-03-01 and €40.00 from 2023-07-01. Do not add it to 2020 contingency/EDR and label the result a verified total. |
+| 2023-07-01 | Same [cooperative 2022/2023 “nuovi minimi” PDF](https://www.filleacgil.net/images/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/TABELLA_SALARIALE_EDILIZIA_COOPERATIVE_2022_2023.pdf), level I, parameter 100. The index does not link a separate 2023 component-table PDF. | Level I / parameter 100. | €1,005.21 | Unavailable | Unavailable | Not shown. | Unavailable / **non-comparable as a total** | Unavailable | **Direct for minimum base pay; non-comparable for missing components**. This endpoint is not a re-keyed copy of a component table. |
+| 2025-02-01 | [Cooperative 2025/2026/2027 table](https://www.filleacgil.net/images/DAL-2024/ARCHIVIO-PRECEDENTE/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/Tabelle_salariali_edilizia_COOPERATIVE_2025_2026_2027.pdf), level I row, PDF title “CCNL EDILIZIA COOPERATIVE 1 FEBBRAIO 2025”; the existing fixture is the end-to-end source validation of this endpoint. | Level I / parameter 100; the signed agreement identifies this level as operaio comune. | €1,085.21 | €513.73 | €10.33 | ITA shown only as an explicit territorial addition outside the table; EVR and individual/local items are excluded. | €1,609.27 excluding ITA | €9.30 | **Direct** for the national components and the hourly value. A 2024 observation and the 2025 pre-February state remain missing. |
+| 2026-03-01 | Same cooperative 2025/2026/2027 table, level I row. | Level I / parameter 100. | €1,135.21 | €513.73 | €10.33 | ITA excluded; EVR/local/individual items excluded. | €1,659.27 excluding ITA | €9.59 | **Direct** for the included national components. |
+| 2027-03-01 | Same cooperative 2025/2026/2027 table, level I row. | Level I / parameter 100. | €1,185.21 | €513.73 | €10.33 | ITA excluded; EVR/local/individual items excluded. | €1,709.27 excluding ITA | €9.88 | **Direct** for the included national components. |
+
+The 2018, 2019 and 2020 PDFs preserve the same visible level-I label and
+component layout: minimum base pay, contingency, EDR, monthly total and hourly
+rate. The 2022/2023 PDF changes the presentation to parameter-based “new
+minimums” and does not state contingency or EDR. The 2025 PDF returns to a
+component layout but explicitly requires a territorial ITA addition. It
+does not add EVR or individual/local supplements. No source in this audit
+evidences EVR or ITA levels, so these components remain outside every
+historical observation.
+
+Classification continuity is supported for level I / parameter 100 only across
+the level-I labels and the explicit 2022/2025 parameter-100 references. The
+2018 and 2019 PDFs do not print parameter 100, and the 2020 PDF does not
+print it either. The 2025 signed agreement identifies parameter 100 as
+*operaio comune*. This agreement-level interpretation should be corroborated
+against the 2018, 2022 and 2025 agreement texts before it is used to
+automatically map archival classifications.
 
 ### First manually verified CCNL + FOI sample
 
