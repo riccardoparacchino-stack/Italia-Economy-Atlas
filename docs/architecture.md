@@ -10,7 +10,9 @@ other indicators remain unavailable. CCNL, inflation, fiscal and contribution
 models described in the linked documents are planned extensions, not existing
 application functionality. One manually curated C3/FOI sample and a
 standalone validator exist for source/schema validation; the dashboard does
-not load that sample.
+not load that sample. A separate F012 Edilizia Cooperative fixture and
+standalone validator cover three 2025–2027 component observations; the
+dashboard does not load it either.
 
 ## Responsibilities
 
@@ -30,6 +32,17 @@ not load that sample.
   C3/FOI validation sample. `scripts/ccnl-foi-validator.mjs` validates its
   records and provenance; `scripts/validate-ccnl-foi-sample.mjs` is its
   command-line entry point. This sample is not consumed by browser code.
+- `public/data/ccnl-f012-cooperative-sample.json` contains only the validated
+  F012 Edilizia Cooperative level I / parameter 100 observations for
+  2025-02-01, 2026-03-01 and 2027-03-01.
+  `scripts/ccnl-f012-validator.mjs` validates required fields, provenance,
+  component arithmetic and exact coverage.
+  `scripts/validate-ccnl-f012-sample.mjs` is the command-line entry point.
+  `scripts/ccnl-f012-validator.test.mjs` provides focused Node tests.
+- `npm run data:validate:ccnl-foi` and `npm run test:ccnl-foi` operate on the
+  C3/FOI sample. `npm run data:validate:f012` and `npm run test:f012` operate
+  on the F012 sample. These scripts are validation tooling, not dashboard
+  features or source refresh pipelines.
 - `src/features/dashboard/` fetches the generated Eurostat JSON and presents it
   with ECharts; browser code never calls Eurostat or ISTAT.
 - Future source-specific scripts may produce separate normalized static
@@ -61,7 +74,13 @@ contribution parameters, and derived scenarios must not be collapsed into one
 untraceable series.
 
 The first manually reviewed C3/FOI sample and its strict validator are in
-place. Next work remains gated on source/version verification and repeatable
+place. A separate F012 cooperative level-I fixture and validator cover only
+three 2025–2027 component observations. Neither sample is loaded by the
+dashboard. Historical F012 2018–2023 and 2023–2025 component continuity remain
+NO-GO pending source reconciliation; this is documented in
+[the source audit](data-sources.md), not implemented as interpolation or
+additional data.
+Next work remains gated on source/version verification and repeatable
 retrieval: CNEL's web archive did not establish a stable bulk/API contract;
 ISTAT FOI's historical endpoint and coverage need verification; and
 tax/contribution rules require year-specific legal validation. These are

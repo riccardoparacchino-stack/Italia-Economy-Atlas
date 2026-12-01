@@ -1,7 +1,9 @@
 # Italia Economy Atlas Roadmap
 
 This roadmap tracks the first data-driven POC. `docs/data-sources.md` is the
-authoritative source research; `docs/data-model.md` defines normalization.
+authoritative source evidence; [`docs/data-model.md`](docs/data-model.md)
+defines the existing normalized MVP model, and the proposed source-specific
+models are documented separately.
 
 ## POC goal
 
@@ -292,7 +294,9 @@ unverified carry-forward of 2025 values.
   tables are verified, while the 2022/2023 PDF is a parameter-based “nuovi
   minimi” presentation with missing components and no 2024 observation. Keep
   2018–2023 out of the component fixture: NO-GO pending the evidence gates
-  documented in this section.
+  documented in this section. The 2023–2025 continuity audit is also NO-GO:
+  base-pay values reconcile only as a derived arithmetic step, while 2024
+  observations and the 2023 component structure remain missing.
 - **Sample verified:** C3 minimums effective June 2023 and June 2024 are
   documented from FIM-CISL materials; the latter is derived from the prior
   minimum plus the reported tranche. The exact CNEL version record and wider
@@ -319,6 +323,10 @@ unverified carry-forward of 2025 values.
   source evidence, the derived June 2024 minimum, and the unresolved CNEL
   version identifier. The validator enforces the fixture's exact date scope.
   Do not infer further contract history from it.
+- **F012 fixture implemented:** the separate cooperative level-I / parameter
+  100 fixture records 2025–2027 component observations and is checked by a
+  dedicated CLI and Node tests. It does not include F012 2018–2023 or bridge
+  the NO-GO 2023–2025 gap.
 - Add source-specific Node retrieval/curation scripts that write static JSON
   under `public/data/`; no React-to-provider requests, backend or database.
 - Normalize FOI as monthly index observations with series/base metadata.
@@ -372,8 +380,11 @@ observation remain source-verified, with the 2024 minimum explicitly derived.
 The separate F012 cooperative level-I sample covers three published dates
 (2025–2027) and has a dedicated fixture validator and focused Node tests.
 Neither sample has an automated source refresh; PDF extraction is untested.
-The F012 older 2018–2023 series, direct CNEL archive record retrieval, exact
-C011 CNEL version, repeatable FOI refresh and cross-2026 FOI continuity remain
-open. No CCNL/FOI, MEF tax-rule or INPS contribution pipeline, wage model
-implementation, calculation engine or UI exists. Existing GDP data and
-pipelines remain unchanged.
+The F012 2018–2023 component history has a NO-GO extension decision, and the
+F012 2023–2025 component bridge also has a NO-GO decision. Missing 2024
+components, 2023 component reconciliation and exact classification/effective
+transitions remain open. Direct CNEL archive retrieval, the exact C011 CNEL
+version, repeatable FOI refresh and cross-2026 FOI continuity also remain open.
+No CCNL/FOI, MEF tax-rule or INPS contribution pipeline, wage model
+implementation, calculation engine or dashboard integration exists. Existing
+GDP data and pipelines remain unchanged.
