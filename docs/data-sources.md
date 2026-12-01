@@ -14,6 +14,13 @@ ISTAT publishes the data needed by the MVP through the official ISTAT SDMX/SDMX-
 
 The live responses and structures below were checked against ISTAT on 1 December 2026. Edition dimensions identify a publication release; an implementation should pin the edition when reproducibility matters and periodically update to the latest confirmed edition.
 
+**Follow-up validation status (1 December 2026):** direct retries of the GDP,
+employment and regional-unemployment data queries, the dataflow catalog, and
+the relevant SDMX structure endpoints timed out or failed at the transport
+layer. The main `istat.it` site was reachable, but this did not expose the
+requested SDMX records. Findings below distinguish the earlier recorded live
+responses from this follow-up, which could not independently refresh them.
+
 ## 2. GDP per capita
 
 **Indicator:** GDP per capita (PIL pro capite)
@@ -77,6 +84,18 @@ The live dataflow uses ISTAT's older territorial code scheme in the `CL_ITTER107
 
 This code scheme exposes **21 NUTS-style territorial units** because Trentino-Alto Adige/Südtirol is represented by the two autonomous provinces `ITD1` and `ITD2`. Administratively, Italy has 20 regions; for the dashboard, `ITD1` and `ITD2` are the appropriate entries for the province/region-equivalent split of Trentino-Alto Adige. The two Bolzano/Trento units must not be silently merged with a separate Trentino-Alto Adige aggregate unless the product explicitly adds that aggregate.
 
+The count reconciles as **19 source units corresponding one-to-one to
+administrative regions, plus two autonomous-province units (`ITD1` Bolzano and
+`ITD2` Trento) for the single administrative region Trentino-Alto
+Adige/Südtirol**. Thus 20 administrative regions and 21 source territorial
+units are both correct, but describe different reporting units. The documented
+data queries verify the two province codes; they do not establish an
+observation for a Trentino-Alto Adige aggregate. Preserve the two codes unless
+a separately verified aggregate and an explicit presentation rule are adopted.
+Use all 21 source units as the source-faithful default. A 20-region view
+requires an explicit, indicator-appropriate aggregation; do not form it by
+taking an unweighted mean of per-capita GDP or unemployment rates.
+
 The live constraint reported **139 territorial codes**, including national, NUTS 1/2/3 and provincial-era codes. It does not prove that every code has observations for every year or every edition.
 
 ### Verified API queries
@@ -98,6 +117,18 @@ CSV was also requested with `Accept: text/csv`. The live national and Piedmont q
 - Edition coverage in the live constraint: `2025M1`, `2025M6`, `2025M12`.
 - National and regional observations were returned for the selected `L_2020` measure. The test response begins in 1995.
 - The content constraint is an availability statement, not a guarantee that all territories have complete time series; missing or revised observations must be checked per region and edition.
+
+### Edition and reproducibility policy
+
+The recorded constraint exposed `2025M1`, `2025M6` and `2025M12`; `2025M12`
+is the latest edition verified by the earlier research and is the appropriate
+baseline for reproducing its examples. This is not a claim that it remains the
+latest edition now. For any retrieval, pin one explicit edition for the whole
+dataset, including all territories and periods; do not request a moving
+"latest" edition per territory. Record the edition and retrieval date, and
+treat a later edition as a deliberate new snapshot after checking its
+availability and territorial coverage. Retain the prior snapshot so
+revisions can be compared rather than silently overwritten.
 
 ### Unit and definition
 
@@ -163,6 +194,14 @@ A live CSV request returned `2004-Q1` onward. Example observations in the return
 - The live constraint lists only `IT`, `ITCD`, `ITE`, and `ITFG` as territorial codes. These are national, North-Centre, North-East/Central/North-West/South classifications; the exact macro-area mapping must be read from official labels.
 - **All 20 Italian regions are not available in this selected flow.** The live catalog was searched for a regional employment-rate flow, and no official DSD/dataflow providing 15–64 employment-rate observations for all region/province units was found.
 - An official older regional employment **count** flow exists as `150_1188_DF_DCCV_OCCUPATIT1_UNT2020_39` (`Employment (thousands) - previous regulation (until 2020) - regional data`). It does not provide `EMP_R`, has only `Y_GE15`, and cannot serve as the requested 15–64 employment-rate indicator without combining it with a compatible regional labour-force denominator. That derivation is not verified by ISTAT and is not recommended for the MVP.
+- The recorded selected-flow constraint contains `IT`, `ITCD`, `ITE` and `ITFG`; territorial codes alone do not establish regional employment-rate coverage. The exact macro-area labels still require checking against the live official code-list metadata.
+
+**Finding:** regional 15–64 employment-rate coverage remains **unverified**.
+The existing catalog search did not identify an official regional rate flow,
+but the follow-up could not retrieve the live catalog and therefore cannot
+prove that no such flow exists. Keep the MVP employment indicator national
+only; do not derive it from the older regional counts without an ISTAT-approved
+denominator and methodology.
 
 ### Unit and definition
 
@@ -264,7 +303,8 @@ The selected national flow is the unemployment rate, seasonally adjusted. The re
 
 ### Comparability and limitations
 
-- The national flow is explicitly seasonally adjusted, while the regional flow has no adjustment dimension. Do not present regional and national observations as a single directly comparable seasonal series.
+- The national flow is explicitly seasonally adjusted (`151_884`); the regional flow has no seasonal-adjustment dimension (`151_914_DF_DCCV_TAXDISOCCU1_7`). They share quarterly frequency and the selected `UNEM_R`, sex `9`, age `Y15-64` values, but differ in source flow and available metadata: the national flow has edition `2026M9G11`, while the regional flow has no `EDITION` dimension and adds total-category dimensions for education, citizenship and unemployment duration. Do not present them as a single directly comparable quarterly series or interpret their levels as methodologically equivalent.
+- **Decision:** retain national and regional unemployment as separate datasets. Direct cross-territory comparison is not established by matching the indicator name, unit, age and sex alone. A comparability claim would require a verified unadjusted national series or official documentation confirming the estimation and seasonal-adjustment relationship.
 - ISTAT has separate previous-regulation releases for unemployment (including `151_1178` and `151_1176` families). Confirm whether the current flow's back series is comparable before producing a single 1992–present series.
 - Revisions and edition changes can alter historical observations.
 - The 15–64 age selection is a reasonable but explicit choice; broad-all-age ISTAT unemployment series are not equivalent to this exact selection.
@@ -312,13 +352,14 @@ Use ISTAT SDMX-WS as the only MVP source.
 ### Unresolved
 
 - ISTAT regional employment-rate 15–64: no verified official regional flow identified; whether to derive a rate from compatible counts is unresolved and not recommended without ISTAT methodological confirmation.
-- Regional unemployment seasonal adjustment and pre-2018 revisions require metadata confirmation.
-- Trentino-Alto Adige presentation is a product decision: 21 territorial units (including separate Bolzano/Trento) versus 20 administrative regions.
+- Regional unemployment has no adjustment dimension in the recorded structure; its direct comparability with the seasonally adjusted national flow is not established. Pre-2018 regional back-casting and revisions also need confirmation.
+- Whether to present 21 source units or define a defensible 20-region aggregation remains a product decision. The code-count difference itself is resolved: Bolzano and Trento are separate units for one administrative region.
+- The recorded GDP edition policy is to pin an explicit edition; the latest edition and availability must be refreshed from ISTAT before implementation because this follow-up could not reach the API.
 
 ## MVP Data Source Decisions
 
 | Indicator | Regional coverage | Frequency | Selected dataflow | Readiness | Open issues |
 |---|---|---|---|---|---|
-| GDP per capita | Verified regional/province coverage in the live flow; 21 old territorial units including Bolzano and Trento | Annual | `93_1227_DF_DCCN_TNA1_6` / `DCCN_TNA1` | Ready; use `L_2020` | Edition/revision policy; whether to present 20 regions or separate Bolzano/Trento |
+| GDP per capita | Verified regional/province coverage in the recorded live flow; 21 old territorial units including Bolzano and Trento | Annual | `93_1227_DF_DCCN_TNA1_6` / `DCCN_TNA1` | Ready; use `L_2020` and pin an explicit edition | Refresh latest edition before implementation; whether to present 20 regions or 21 source units |
 | Employment rate, 15–64 | No verified regional 15–64 rate flow | Quarterly, seasonally adjusted nationally | National: `150_883` / `DCCV_TAXOCCUDE1` | Blocked for a 20-region dashboard; national ready | Official regional employment-rate source; comparability of regional derivation |
-| Unemployment rate, 15–64 | Verified regional/province observations for 21 old territorial units | Quarterly | National: `151_884` / `DCCV_TAXDISOCCUDE1`; regional: `151_914_DF_DCCV_TAXDISOCCU1_7` / `DCCV_TAXDISOCCU1` | Regional flow ready, but not methodologically interchangeable with national SA series | Regional seasonality/revisions; pre-2018 back-casting; 20-region presentation |
+| Unemployment rate, 15–64 | Verified regional/province observations for 21 old territorial units in recorded responses | Quarterly | National: `151_884` / `DCCV_TAXDISOCCUDE1`; regional: `151_914_DF_DCCV_TAXDISOCCU1_7` / `DCCV_TAXDISOCCU1` | Keep national SA and regional non-SA data separate; direct comparability is not established | Methodological relationship/revisions; pre-2018 back-casting; territory presentation |
