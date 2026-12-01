@@ -519,7 +519,61 @@ stable wage-table feed was verified for these five contracts.
 | **A011** — agricultural and florovivaisti employees; CNEL workbook links older code A191 for 2006-04-26–2009-12-31. | FLAI's [contract archive](https://www.flai.it/contratti/ccnl/ccnl-operai-agricoli-e-florovivaisti/) links the 2022–2025 CCNL PDF and a May 2026 agreement record; the [May 2022 renewal notice](https://www.flai.it/primo-piano/siglato-ccnl-operai-agricoli-e-florovivaisti-soddisfazione-dei-sindacati/) and [May 2026 renewal hypothesis](https://www.flai.it/primo-piano/lavoro-siglato-il-ccnl-operai-agricoli-e-florovivaisti-2026-2029/) are HTML. The archive page's metadata is inconsistent: it pairs a 23 May 2022 signature date with 2026–2029 validity while linking the 2022–2025 text and a May 2026 verbale. | The 2022 national agreement and 2022–2025 text are identifiable. The 2022 notice reports national increases of 3% from June 2022, 1.2% from January 2023 and 0.5% from June 2023, but it is not a classification-level wage table. The 2026 notice calls the new renewal an agreement hypothesis pending worker validation and confirms that provincial contracts retain economic competence for the following biennium. The national and provincial bargaining levels, agricultural/florovivaisti classifications and local wage schedules must not be collapsed into one national paid-minimum series. | **B** — primary texts and selected increase dates are accessible, but the inspected announcements do not establish a complete, independently checked class-by-date wage ladder; provincial CPL values/version coverage and the final 2026 agreement identity are material gaps. PDF transcription may be possible, but no extraction or automation was tested. |
 | **H011** — Terziario, Distribuzione e Servizi; CNEL workbook links older code H101 for 1992-07-15–1998-12-31. | Confcommercio's [CCNL page and wage tables](https://www.confcommercio.it/-/ccnl-terziario-distribuzione-servizi-testo-unico-2019) (HTML) identify the renewal signed 22 March 2024 and link the [2026 consolidated text](https://www.confcommercio.it/documents/20126/64376/CCNL_dipendenti-terziario-distribuzione-servizi_2026.pdf) (PDF); page checked 1 December 2026. | Direct level tables cover effective dates 2023-04-01, 2024-04-01, 2025-03-01, 2025-11-01, 2026-11-01 and 2027-02-01. The page separates base pay, contingency + EDR, other elements and monthly total, for Q and levels I–VII plus sales operators' categories. The agreement is stated to run through 2027-03-31. A separately listed one-off payment is not recurring minimum pay and must be excluded. These tables support the displayed dates, not a complete history back to the older linked code. | **A** — the current HTML source exposes dated values by classification for direct checking; the effective-date series from April 2023 through February 2027 is usable within that scope. Broader older history is not verified. HTML extraction and refresh automation were not tested. |
 | **I100** — logistics, freight transport and shipping employees (excluding managers); CNEL workbook links older code I125 for 1991-07-25–1998-12-31. | Confetra's [minimum-pay page](https://www.confetra.com/minimi-contrattuali/) (HTML with 2026 PNG tables) and its public [WordPress page record](https://www.confetra.com/wp-json/wp/v2/pages/233) were checked. Confetra also has a [6 December 2024 renewal reference](https://www.confetra.com/rinnovo-ccnl-6-12-2024/), which resolves to a press-review PDF rather than a wage schedule. | The current page labels monthly 2026 minima as including contractual minimums (ex-contingency and EDR) plus EPA, and separates non-travelling and travelling staff. The WordPress REST record's legacy `_et_pb_old_content` contains a 2018 table, but the visible current page is 2026-only; the intervening 2018–2026 dated tables and the exact CNEL record for the 2024 agreement were not verified. Older level labels and the current travelling/non-travelling structures require separate mapping. | **B** — directly accessible snapshots exist, but they do not prove a continuous sequence of renewal steps or consistent classifications. Current figures are published as images; OCR/extraction was not tested. The 2024 press-review PDF is not evidence of a complete wage table. |
-| **F012** — construction companies and cooperatives; CNEL workbook links older code F011 for 1969-12-03–2012-12-31. | Fillea's [construction agreements and wage-table index](https://www.filleacgil.net/ccnl-e-tabelle-salariali-edilizia.html) (HTML) links dated agreement/table PDFs. The 2022 agreement is dated 3 March 2022; the 2025 industry/cooperative renewal entry is labelled an agreement hypothesis signed 29 January 2025. The corresponding 2022–2023 and 2025–2027 PDF tables were downloaded and confirmed as PDFs; values were not re-keyed for this audit. | Separate industry and cooperative tables are listed for 2018-07-01, 2019-07-01, 2020-09-01, 2022-03-01, 2023-07-01, 2025-02-01, 2026-03-01 and 2027-03-01. Tables distinguish hourly operai pay from monthly impiegati pay and should be kept separate by agreement scope and classification. The 2025–2027 schedule is linked to a renewal hypothesis and needs final-version confirmation before use. Local construction supplements are outside the national table. | **A** — dated national wage tables are directly available in official union-hosted PDFs across the listed dates, with independent manual checking feasible. This is not a complete archive before 2018 and does not settle local supplements or the 2025 final-text status. PDF value extraction and repeatable automation were not tested. |
+| **F012** — construction companies and cooperatives; CNEL historical workbook links older code F011 for 1969-12-03–2012-12-31. | Fillea's [construction agreements and wage-table index](https://www.filleacgil.net/ccnl-e-tabelle-salariali-edilizia) (HTML) links separate industry, cooperative, PMI and artisanal agreements and dated PDF tables. The F012 renewal is the agreement for industry/cooperatives: economic part agreed 28 January 2025 and normative part signed 21 February 2025. Legacoop confirms the renewal was completed; the CNEL-derived agreement listing identifies code F012, effective 1 February 2025, expiry 30 June 2028 and deposit on 10 March 2025. | The cooperative table PDFs directly expose dates 2018-07-01, 2019-07-01, 2020-09-01, 2022-03-01, 2023-07-01, 2025-02-01, 2026-03-01 and 2027-03-01. Industry and cooperative schedules are separate. The 2025–2027 cooperative PDF lists monthly base pay, contingency, EDR, total and hourly rates; it notes that the territorial sector allowance (ITA) must be added and varies by province/region. The 2022–2023 PDF reports new minima separately, so its values must not be confused with the full totals in the later component tables. | **A** — dated wage tables are directly available and selected values have now been manually checked for one bounded scope (cooperative, level I / parameter 100, 2025–2027). The Fillea index still labels the 2025 entry “ipotesi” and shows 29 January, while the signed final agreement is dated 21 February; use the signed agreement and Legacoop confirmation, not the stale index label. The direct CNEL archive host returned HTTP 403 in this audit, so the record identity was cross-checked against a CNEL-derived public listing and the signed agreement. Historical classification/component harmonization and local ITA remain out of scope. PDF extraction and repeatable automation were not tested. |
+
+### F012 bounded manual validation — cooperative, level I
+
+**Scope selected:** F012 / Edilizia Cooperative only; level I, parameter 100
+(the 2025 renewal explicitly identifies parameter 100 as *operaio comune*).
+Do not mix this schedule with the F012 industry table, the separate PMI
+(F018) or artisanal (F015) agreements, or local construction supplements.
+
+**Agreement identity and status:** the Fillea index still labels its 2025
+industry/cooperative entry “ipotesi” and dates it 29 January 2025. That label
+is stale for determining final status. Legacoop states that the economic
+agreement was reached on 28 January and the normative part was signed on
+21 February 2025, completing the F012 renewal. The CNEL-derived agreement
+listing identifies the 21 February 2025 renewal as F012, effective
+1 February 2025, expiring 30 June 2028 and deposited 10 March 2025. The
+signed agreement itself identifies the parties and F012 contract scope.
+The CNEL archive host returned HTTP 403 during this audit; the deposited
+record metadata was therefore corroborated through the CNEL-derived listing,
+not directly retrieved from the CNEL host.
+
+Sources:
+- [Fillea CCNL and wage-table index](https://www.filleacgil.net/ccnl-e-tabelle-salariali-edilizia)
+- [Fillea cooperative wage tables, 2025/2026/2027 (PDF)](https://www.filleacgil.net/images/DAL-2024/ARCHIVIO-PRECEDENTE/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/Tabelle_salariali_edilizia_COOPERATIVE_2025_2026_2027.pdf)
+- [Signed F012 renewal, 21 February 2025 (PDF)](https://www.filleacgil.net/images/DAL-2024/ARCHIVIO-PRECEDENTE/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/20250221_Verbale_accordo_rinnovo-CCNL_EDILIZIA_INDUSTRIA_E_COOPERATIVE_2025_compressed-compresso.pdf)
+- [Legacoop confirmation of completed renewal](https://www.legacoop.coop/rinnovato-il-ccnl-imprese-edili-e-cooperative/25/)
+- [CNEL-derived F012 agreement record](https://osservatorioccnl.it/ccnl/lavoratori-dipendenti-delle-imprese-edili-ed-affini-e-delle-cooperative/accordi/212523)
+
+**Manually checked Level I / parameter 100 table values:**
+
+| Effective date | Minimum base pay | Contingency | EDR | Monthly total | Hourly rate |
+|---|---:|---:|---:|---:|---:|
+| 2025-02-01 | €1,085.21 | €513.73 | €10.33 | €1,609.27 | €9.30 |
+| 2026-03-01 | €1,135.21 | €513.73 | €10.33 | €1,659.27 | €9.59 |
+| 2027-03-01 | €1,185.21 | €513.73 | €10.33 | €1,709.27 | €9.88 |
+
+The monthly total equals minimum base pay + contingency + EDR. It **excludes
+the ITA (indennità territoriale di settore)**, which the Fillea table explicitly
+says varies by province/region and must be added. Therefore these figures are
+not a complete territory-specific gross wage. The agreement sets the
+parameter-100 increase at €80 from February 2025, then €50 from March 2026
+and €50 from March 2027.
+
+The 2025 signed agreement's cooperative wage table includes an additional
+level VIII row that is absent from the Fillea 2025–2027 summary PDF; the
+selected level I values agree across the signed agreement and Fillea table.
+Keep that discrepancy recorded and do not infer that the schedules are
+identical for every level.
+
+The Fillea index also links cooperative tables for 2018, 2019, 2020 and
+2022/2023. The 2018–2020 tables show pay components; the 2022/2023 PDF lists
+“nuovi minimi” separately. Those older observations have not yet been
+harmonized into a single Level-I component series and are not included in this
+bounded validated sample. This audit confirms document access and manual
+values only; no PDF extraction automation or repeatable refresh was tested.
 
 ### First manually verified CCNL + FOI sample
 
