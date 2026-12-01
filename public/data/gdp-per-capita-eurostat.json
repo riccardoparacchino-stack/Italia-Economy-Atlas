@@ -122,7 +122,7 @@
   "metadata": {
     "source": "Eurostat Statistics API, dataset nama_10r_2gdp",
     "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?freq=A&unit=EUR_HAB&lang=en&geo=IT&geo=ITC1&geo=ITC2&geo=ITC3&geo=ITC4&geo=ITH1&geo=ITH2&geo=ITH3&geo=ITH4&geo=ITH5&geo=ITI1&geo=ITI2&geo=ITI3&geo=ITI4&geo=ITF1&geo=ITF2&geo=ITF3&geo=ITF4&geo=ITF5&geo=ITF6&geo=ITG1&geo=ITG2&sinceTimePeriod=2000&untilTimePeriod=2024",
-    "retrievedAt": "2026-12-01T18:48:21.798Z",
+    "retrievedAt": "2026-12-01T19:10:22.338Z",
     "sourceVersion": "nama_10r_2gdp",
     "methodologicalNotes": [
       "This Eurostat dataset is separate from the ISTAT workbook dataset; do not merge their observations.",

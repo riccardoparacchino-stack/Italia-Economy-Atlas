@@ -49,18 +49,18 @@ interface DashboardIndicator {
 
 const indicators: Record<IndicatorId, DashboardIndicator> = {
   gdp: {
-    label: 'GDP per capita (current prices)',
+    label: 'GDP per capita (Eurostat)',
     indicator: {
-      id: 'gdp-per-capita-current-prices',
-      name: 'GDP per capita (current prices)',
+      id: 'gdp-per-capita-eurostat',
+      name: 'GDP per capita (Eurostat, current market prices)',
       description:
-        'Gross domestic product per inhabitant at current prices; annual regional estimates.',
-      unit: 'thousand euro per inhabitant',
-      source: 'ISTAT',
+        'Gross domestic product per inhabitant at current market prices; annual NUTS 2 estimates.',
+      unit: 'euro per inhabitant',
+      source: 'Eurostat',
       nativeFrequency: 'annual',
     },
     regionalNote:
-      'The official release reports 21 territorial units, with Bolzano (ITD1) and Trento (ITD2) separate. Values are nominal current-price estimates, not the chain-linked L_2020 series.',
+      'Eurostat reports Italy and 21 NUTS 2 units. Trentino-Alto Adige is represented by ITH1 and ITH2 as separate units; no aggregation is applied.',
   },
   employment: {
     label: 'Employment rate',
@@ -125,7 +125,7 @@ export function DashboardPage() {
 
     async function loadGdpDataset() {
       try {
-        const response = await fetch('/data/gdp-per-capita.json', {
+        const response = await fetch('/data/gdp-per-capita-eurostat.json', {
           signal: controller.signal,
         })
         if (!response.ok) {
@@ -194,10 +194,10 @@ export function DashboardPage() {
           >
             {isGdpPoc
               ? gdpDataset
-                ? 'ISTAT GDP loaded'
+                ? 'Eurostat GDP loaded'
                 : gdpLoadError
-                  ? 'ISTAT GDP unavailable'
-                  : 'Loading ISTAT GDP'
+                  ? 'Eurostat GDP unavailable'
+                  : 'Loading Eurostat GDP'
               : 'Indicator data unavailable'}
           </Badge>
         </div>
@@ -271,14 +271,16 @@ function DashboardSections({
   selectedIndicator: DashboardIndicator
   theme: Theme
 }) {
-  const nationalLatest = gdpDataset?.observations.find(
-    (observation) =>
-      observation.territoryId === 'IT' && observation.period === '2024',
-  )
-  const nationalPrevious = gdpDataset?.observations.find(
-    (observation) =>
-      observation.territoryId === 'IT' && observation.period === '2023',
-  )
+  const nationalObservations =
+    gdpDataset?.observations
+      .filter((observation) => observation.territoryId === 'IT')
+      .sort((a, b) => b.period.localeCompare(a.period)) ?? []
+  const nationalLatest = nationalObservations[0]
+  const nationalPrevious = nationalObservations[1]
+  const earliestPeriod = gdpDataset
+    ? [...new Set(gdpDataset.observations.map((observation) => observation.period))]
+        .sort()[0]
+    : null
   const latestChange =
     nationalLatest && nationalPrevious
       ? ((nationalLatest.value / nationalPrevious.value - 1) * 100).toFixed(1)
@@ -298,16 +300,16 @@ function DashboardSections({
     },
     {
       label: 'Latest period',
-      value: isGdpPoc && nationalLatest ? '2024' : 'Unavailable',
+      value: isGdpPoc && nationalLatest ? nationalLatest.period : 'Unavailable',
       detail: isGdpPoc
-        ? '2024 is preliminary in this release.'
+        ? 'Latest period available in the Eurostat dataset.'
         : `Expected frequency: ${frequency.toLowerCase()}`,
     },
     {
       label: 'Change from prior period',
       value: isGdpPoc && latestChange ? `${latestChange}%` : '—',
       detail: isGdpPoc
-        ? 'Nominal change from 2023; not volume-adjusted.'
+        ? `Nominal change from ${nationalPrevious?.period ?? 'the prior period'}; not volume-adjusted.`
         : 'Not calculated without verified observations.',
     },
   ]
@@ -325,10 +327,10 @@ function DashboardSections({
           <p className="text-sm text-muted-foreground">
             {isGdpPoc
               ? gdpDataset
-                ? 'Official ISTAT observations are loaded for Italy and 21 regional or autonomous-province units.'
+                ? 'Eurostat observations are loaded for Italy and 21 NUTS 2 units.'
                 : gdpLoadError
-                  ? `The normalized ISTAT dataset could not be loaded: ${gdpLoadError}`
-                  : 'Loading the normalized ISTAT GDP dataset.'
+                  ? `The normalized Eurostat dataset could not be loaded: ${gdpLoadError}`
+                  : 'Loading the normalized Eurostat GDP dataset.'
               : 'ISTAT data is not loaded for this indicator. No observations or production values are displayed.'}
           </p>
         </div>
@@ -400,7 +402,7 @@ function DashboardSections({
             </h2>
             <p className="text-sm text-muted-foreground">
               {isGdpPoc && gdpDataset
-                ? 'Annual observations from the official 2022–2024 release.'
+                ? `Annual observations from ${earliestPeriod ?? 'the earliest available period'} to ${nationalLatest?.period ?? 'the latest available period'}`
                 : 'A chart will appear only after verified historical data is loaded.'}
             </p>
           </div>
@@ -415,7 +417,7 @@ function DashboardSections({
               </CardTitle>
               <CardDescription>
                 {isGdpPoc && gdpDataset
-                  ? 'Current-price estimates, thousand euro per inhabitant. Use the legend to compare territories.'
+                  ? 'Current-market-price estimates, euro per inhabitant. Use the legend to compare territories.'
                   : gdpLoadError && isGdpPoc
                     ? gdpLoadError
                     : `No verified time series is available for ${selectedIndicator.indicator.name.toLowerCase()}.`}
@@ -424,7 +426,7 @@ function DashboardSections({
             <CardContent>
               {chartOption ? (
                 <ReactEChartsCore
-                  aria-label="Regional GDP per inhabitant from 2022 to 2024"
+                  aria-label={`Regional GDP per inhabitant from ${earliestPeriod ?? 'the earliest available period'} to ${nationalLatest?.period ?? 'the latest available period'}`}
                   echarts={echarts}
                   option={chartOption}
                   style={{ height: 420, width: '100%' }}
@@ -495,16 +497,16 @@ function DashboardSections({
                     rel="noreferrer"
                     target="_blank"
                   >
-                    Download the official ISTAT workbook
+                    Open the Eurostat Statistics API query
                   </a>
                   {' · '}
                   <a
                     className="underline underline-offset-4"
-                    href="https://www.istat.it/comunicato-stampa/conti-economici-territoriali-2022-2024/"
+                    href="https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
                     rel="noreferrer"
                     target="_blank"
                   >
-                    Release notes and methodology
+                    Eurostat dataset documentation
                   </a>
                 </p>
                 {gdpDataset.metadata.methodologicalNotes.map((note) => (
@@ -564,7 +566,7 @@ function createGdpChartOption(
     },
     yAxis: {
       type: 'value',
-      name: 'Thousand euro / inhabitant',
+      name: 'Euro / inhabitant',
     },
     series: territories.map((territory) => ({
       name: territory.name,

@@ -38,7 +38,7 @@ labels to the documented ISTAT codes, validates the table, and writes
 `npm run data:refresh:eurostat` independently retrieves Eurostat dataset
 `nama_10r_2gdp` and writes
 `public/data/gdp-per-capita-eurostat.json`. The two source datasets remain
-separate, and the dashboard continues to use the ISTAT workbook file.
+separate, and the dashboard now uses the Eurostat file as its primary GDP source.
 
 ### 3. Validate data and coverage — Done
 
@@ -54,10 +54,12 @@ expected finite positive observations before writing the normalized file.
 
 ### 4. Visualize the POC — Done
 
-The dashboard loads only `public/data/gdp-per-capita.json` and uses ECharts
-to display the ISTAT workbook's 2022–2024 regional series. Piemonte and
-Lombardia are selected initially; the legend enables comparison with all
-other source units. Source links, edition, unit, and limitations are visible.
+The dashboard loads `public/data/gdp-per-capita-eurostat.json` and uses ECharts
+to display the Eurostat 2000–2024 regional series. Piemonte and Lombardia are
+selected initially; the legend enables comparison with all other NUTS 2 units.
+The ISTAT workbook remains available as a separate static dataset but is not
+loaded into the dashboard. Source links, unit, update information, and
+limitations are visible.
 
 ### 5. Evaluate POC viability — Partial
 
@@ -92,8 +94,7 @@ replacing or mixing the existing ISTAT dataset.
 **Recommendation:** Use the Eurostat dataset for API-based refreshes when its
 source, precision, current codes, and revision policy are acceptable. Keep it
 separate from the ISTAT workbook data. An ISTAT-only API pipeline remains
-blocked until ISTAT SDMX access is restored; the current dashboard remains
-connected to the ISTAT workbook dataset.
+blocked until ISTAT SDMX access is restored.
 
 ## Out of scope
 
