@@ -66,6 +66,23 @@ The labor-rate values are percentages, not fractions. Their definitions,
 frequency, seasonal adjustment and source selection remain explicit; do not
 resample quarterly values to annual values for chart alignment.
 
+## Planned wage and price models
+
+Do not extend the existing `NormalizedDataset` or `src/data/model.ts` by
+pretending that wage contracts and fiscal rules are ordinary indicator
+observations. The current model and GDP files remain unchanged. The proposed
+source-specific shapes for CCNL versions and wage levels, monthly FOI, and
+year-versioned tax/contribution parameters are documented separately:
+
+- [Contract and wage-level model](data-model-contracts.md)
+- [FOI inflation model](data-model-inflation.md)
+- [Fiscal and contribution model](data-model-fiscal.md)
+- [Calculation methodology and scenario assumptions](calculation-methodology.md)
+
+These are documentation contracts only. Implementation must retain source
+document identifiers, effective dates, retrieval timestamps and rule/version
+provenance, and must not represent an unknown or missing source value as zero.
+
 ## Example normalized datasets
 
 The examples use the verified selections recorded in `docs/data-sources.md`;

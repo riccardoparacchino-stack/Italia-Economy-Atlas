@@ -6,7 +6,9 @@ This repository contains a static React dashboard with an indicator selector,
 GDP KPI values, a regional historical trend, and source/update metadata. The
 ISTAT workbook and Eurostat API retrieval scripts produce separate normalized
 GDP datasets. The dashboard consumes the Eurostat API dataset;
-other indicators remain unavailable.
+other indicators remain unavailable. CCNL, inflation, fiscal and contribution
+models described in the linked documents are planned extensions, not existing
+application functionality.
 
 ## Responsibilities
 
@@ -16,7 +18,7 @@ other indicators remain unavailable.
 - `src/data/` contains the normalized application model and its runtime
   validator, rather than exposing ISTAT response objects. See [the data
   model](data-model.md).
-- `public/data/` will hold normalized, static JSON datasets served by Vite.
+- `public/data/` holds normalized, static JSON datasets served by Vite.
 - `scripts/fetch-istat-gdp.mjs` retrieves and validates the official ISTAT
   workbook and writes `public/data/gdp-per-capita.json`.
 - `scripts/fetch-eurostat-gdp.mjs` retrieves and validates Eurostat
@@ -24,6 +26,14 @@ other indicators remain unavailable.
   `public/data/gdp-per-capita-eurostat.json`.
 - `src/features/dashboard/` fetches the generated Eurostat JSON and presents it
   with ECharts; browser code never calls Eurostat or ISTAT.
+- Future source-specific scripts may produce separate normalized static
+  contract, FOI, fiscal-rule and contribution-rule datasets. Their proposed
+  contracts are documented in [contract data models](data-model-contracts.md),
+  [inflation data models](data-model-inflation.md), and [fiscal data
+  models](data-model-fiscal.md). They are not yet implemented, and data
+  availability/access must be revalidated before committing to ingestion.
+- [Calculation methodology](calculation-methodology.md) defines a proposed
+  reproducible scenario boundary; it is not a payroll engine or tax advice.
 
 ## Data boundary
 
@@ -32,6 +42,24 @@ rejects missing territories, periods, or invalid values. Source datasets stay
 separate; the browser loads only the Eurostat static JSON, validates its model
 shape, and passes it to the dashboard. No backend, database, authentication,
 or client-side upstream request is used.
+
+## Planned CCNL and purchasing-power extension
+
+The planned extension preserves the GDP datasets and their current loading
+path. It adds no backend or database: reviewed upstream documents/data are
+retrieved or curated by scripts, normalized into versioned files under
+`public/data/`, and consumed in the browser. Data models remain separate by
+source and concept; CCNL legal minima, FOI index values, fiscal parameters,
+contribution parameters, and derived scenarios must not be collapsed into one
+untraceable series.
+
+The initial delivery sequence is source feasibility and provenance, then FOI
+and selected CCNL wage tables, then time-versioned fiscal/contribution inputs,
+then calculation fixtures and scenario presentation. CNEL's web archive did
+not establish a stable bulk/API contract; ISTAT FOI's historical endpoint and
+coverage need verification; and tax/contribution rules require year-specific
+legal validation. These are gates, not assumptions that data can already be
+automated. See [the roadmap](../roadmap.md) and [the source audit](data-sources.md).
 
 ## UI foundation
 

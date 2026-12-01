@@ -481,6 +481,46 @@ from ISTAT's.
 - The recorded GDP edition policy is to pin an explicit edition; the latest edition and availability must be refreshed from ISTAT before implementation because this follow-up could not reach the API.
 - Eurostat is now the dashboard's primary GDP source, while its values and territorial codes differ from the ISTAT workbook. Do not merge the series or present Eurostat and ISTAT observations as a continuous source lineage.
 
+## 9. Proposed CCNL, inflation and payroll inputs
+
+**Audit date for the following source pages: 1 December 2026.** This is a
+documentation-level access audit, not a bulk-data extraction test. It records
+what the linked official pages establish and deliberately leaves unverified
+historical ranges, formats and APIs open. Recheck source pages and exact
+downloadable records before implementing a refresh job. Current GDP
+retrievals, source selections and outputs above are not changed by this plan.
+
+| Source and intended use | Access method and evidence checked | Historical coverage verified here | Update cadence | Limits and automation assessment |
+|---|---|---|---|---|
+| [CNEL National Archive of Collective Agreements](https://www.cnel.it/Archivio-Contratti) — contract identity, agreement versions and contractual wage tables | Official archive landing page describes the National Archive as the official source under Art. 17 of Law 936/1986. It links contract-code guidance and archive procedures, including consolidated directives approved 25 Nov 2026. Access is via the CNEL archive/record pages and their linked documents. | The archive's legal basis dates to 1986; that is not proof every agreement since 1986 is present. The page check did not establish earliest record, complete history, a wage-table series, or structured historical downloads. | As agreements are deposited/processed; no fixed publication schedule was verified. | The archive is authoritative for registered agreements, not a standardized time-series API. Wage tables may be embedded in agreements and renewals; classifications, components, effective dates and retroactive clauses require source-level interpretation. Bulk/API format and reuse terms for automated retrieval were not verified. Treat full automation as **unproven**; begin with a small, manually reviewed set and preserve the source document. |
+| [ISTAT consumer-price releases](https://www.istat.it/comunicato-stampa/prezzi-al-consumo-ottobre-2026/) and [ISTAT data browser](https://esploradati.istat.it/databrowser/#/) — FOI excluding tobacco | Official monthly consumer-price release and the linked data-browser entry point. The checked October 2026 definitive release explicitly reports the FOI for households of workers and employees, excluding tobacco; it links to the data browser. | A definitive October 2026 release was inspected; this is not asserted to be the latest available month. The data browser's available earliest/latest month and revision/base history were not queried. Do not assert full-series coverage until the selected downloadable table/series metadata are checked. | Monthly release. Use the definitive monthly observation for finalized comparisons; record preliminary/definitive status where applicable. | FOI is not interchangeable with NIC or IPCA. Confirm the exact FOI series, base/reference, index levels, rebasing/linking treatment, and accessible format. Browser page confirms data access but a stable API/download URL was not verified here; automation is **plausible but conditional** on testing an official machine-readable extract and revision behavior. |
+| [MEF Open Data Dichiarazioni](https://www1.finanze.gov.it/finanze/analisi_stat/public/index.php?opendata=yes) — historical observed tax-return statistics and validation context | Public interactive catalog with annual declaration tables and direct CSV, Excel, PDF and RDF downloads. The checked page includes `2025 a.i. 2024` IRPEF statistics and identifies declared variables such as taxable income, gross/net tax and deductions. | The latest release visible on the audit date concerns 2024 income declarations filed in 2025 (published 23 Apr 2026). The catalog's earliest declaration year was not established in this audit. Declaration year and income/tax year must be kept distinct. | Annual data releases; observed publication date differs from the underlying tax year. | These are reported/aggregated declarations, not the statutory year-by-year rate and threshold schedule needed to calculate a person's net pay. CSV downloads can be automated **conditionally** for selected statistical series after schema/version tests; do not infer legal rules from group averages. Statutory tax parameters need year-specific official legal/administrative sources. |
+| [INPS statistical observatories](https://www.inps.it/it/it/dati-e-bilanci/osservatori-statistici-e-altre-statistiche.html), [INPS Norme, Atti e Sentenze](https://www.inps.it/it/it/inps-comunica/atti.html), and [Gazzetta Ufficiale / Normattiva](https://www.gazzettaufficiale.it/) — employee social-contribution parameters and aggregate validation | INPS describes observatories covering the labour market, employment structure, remuneration and pensions. Its official acts page states that it includes public INPS acts and circulars. This audit did not identify a consolidated public table/API of universal employee contribution rates. Rate instructions must be selected from official acts by year and worker/employer category. | No complete historical rate series or start year was verified. The observatory landing page mentions a 2000–2014 historical series for certain pension/social-assistance publications; that does not establish historical coverage of contribution rates. | Circulars/administrative instructions as law and rates change; frequency is rule-dependent, not a single statistical refresh schedule. | Rates and bases vary by regime, sector, employer characteristics, worker status and caps/exemptions. A single national rate is not defensible. Aggregate observatories describe populations, not individual payroll rules. Automation is **low/conditional** until the applicable circulars, machine-readable content, and rule dimensions are resolved; rate approval needs human review. |
+
+### Source-policy decisions and blockers
+
+- Do not model a CNEL agreement as an individual's actual wage. A CCNL
+  classification/minimum is a contractual benchmark; actual earnings can
+  include seniority, allowances, overtime, bonuses, superminimum and individual
+  arrangements.
+- Select FOI excluding tobacco for the proposed employee purchasing-power
+  comparison because that is the named index in the ISTAT release and it is
+  the index classically associated with monetary adjustments. Confirm series
+  and linking rules from ISTAT metadata before producing a long historical
+  ratio. Do not substitute NIC/IPCA or an annual inflation rate for index levels.
+- Use MEF declarations to describe/validate population-level outcomes only.
+  Build scenario tax brackets from the official rules that apply to each tax
+  year; include the legal source, validity and applicable provisions. The
+  [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/) is the official
+  publication/archive; [Normattiva](https://www.normattiva.it/) provides
+  consolidated legislation and its historical amendments.
+- INPS must supply the contribution rule for a declared worker profile. Until
+  its eligibility, contribution base, ceiling and worker share are known,
+  net-pay calculations are unavailable rather than approximated by a generic
+  percentage.
+- None of these sources is currently ingested. There is no new wage JSON,
+  feature or browser-side source request in this documentation change.
+
 ## MVP Data Source Decisions
 
 | Indicator | Regional coverage | Frequency | Selected dataflow | Readiness | Open issues |

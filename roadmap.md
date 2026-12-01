@@ -101,3 +101,78 @@ blocked until ISTAT SDMX access is restored.
 Employment and unemployment remain unimplemented. Do not mix the POC's
 current-price GDP with chain-linked `L_2020` values, infer missing
 observations, or aggregate Bolzano and Trento without an explicit rule.
+
+## Planned extension — CCNL and purchasing power
+
+This is a phased documentation plan, not an assertion that the sources or
+calculations are already implemented. Preserve both existing GDP refresh
+pipelines, static files and Eurostat-backed dashboard behavior throughout.
+Source evidence and unresolved limitations are in
+[`docs/data-sources.md`](docs/data-sources.md); models are in
+[`docs/data-model-contracts.md`](docs/data-model-contracts.md),
+[`docs/data-model-inflation.md`](docs/data-model-inflation.md) and
+[`docs/data-model-fiscal.md`](docs/data-model-fiscal.md); calculation rules
+are in [`docs/calculation-methodology.md`](docs/calculation-methodology.md).
+
+### Phase A — Source feasibility and provenance
+
+- Select an initial, bounded set of CNEL agreements and classifications.
+- Confirm archive records, source document access, rights/terms, version
+  history, wage-table components and effective dates. Do not proceed to a
+  general automated CNEL feed unless a stable bulk source and schema are
+  demonstrated.
+- Verify the exact official ISTAT FOI series, machine-readable access path,
+  available historical range, base changes and revision policy.
+- Select tax-year rules and INPS worker-contribution rules for a documented
+  reference employee profile. Resolve local tax/additional charges scope.
+- **Gate:** publish a source inventory with tested records and known coverage;
+  otherwise narrow or defer the affected calculation.
+
+### Phase B — Normalize FOI and contract minima
+
+- Add source-specific Node retrieval/curation scripts that write static JSON
+  under `public/data/`; no React-to-provider requests, backend or database.
+- Normalize FOI as monthly index observations with series/base metadata.
+- Normalize agreement versions separately from classification-level gross
+  wage tables; retain source document, parties, effective interval, components,
+  units and extraction/review status.
+- Validate duplicate keys, effective-date overlaps, missing values, contract
+  amendments and source/territory/code identity. Keep GDP datasets untouched.
+- **Gate:** an independent reviewer can trace each minimum and index value to
+  an official source document/table.
+
+### Phase C — Version fiscal and contribution rules
+
+- Curate effective-dated IRPEF bracket/rule records by tax year and the
+  explicitly included national tax rules.
+- Add employee-side INPS contribution parameters only for supported worker
+  categories, including applicable bases, caps and exceptions; never apply an
+  undifferentiated national rate.
+- Record statutory/administrative source references and require a rule review
+  on each annual change. MEF declaration aggregates are not parameter inputs.
+- **Gate:** test rule versions against official examples or independently
+  reviewed calculations before enabling net estimates.
+
+### Phase D — Validate scenarios before presentation
+
+- Implement only after source gates: gross-to-net estimates for a declared
+  profile, FOI-adjusted salary comparisons, real-wage evolution, and an
+  explicitly defined cumulative shortfall.
+- Keep personal salary scenarios distinct from CCNL-minimum erosion; the latter
+  is a contract benchmark and does not establish actual earnings or losses.
+- Add fixtures spanning tax-year changes, wage-renewal dates, FOI rebasing and
+  missing-source periods; show assumptions and coverage beside outputs.
+- **Gate:** independently reproduce the calculations and verify that changing
+  profile/rule assumptions changes outputs as expected.
+
+### Phase E — Dashboard integration
+
+- Only after the data and calculation gates pass, add an opt-in wage/purchasing
+  power view using validated static JSON.
+- Preserve the current GDP view and its source-specific units, periods, codes
+  and metadata. No new framework, backend, database or upstream browser access.
+- Track deployment/update timestamps and display source vintages, rule versions,
+  limitations and model assumptions.
+
+**Current status:** all phases are planned; no CCNL, FOI, MEF tax-rule or INPS
+contribution pipeline, model implementation, calculation engine or UI exists.

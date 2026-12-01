@@ -75,6 +75,16 @@ docs/            project documentation
 
 The dashboard shell includes an indicator selector, KPI cards, regional
 comparison and trend sections, and source/update metadata. GDP per capita is
-the first working data flow; employment and unemployment remain unimplemented.
-See the [project roadmap](roadmap.md) for progress and
-[the architecture notes](docs/architecture.md) for the separation of concerns.
+the only working dashboard data flow; employment and unemployment remain
+unimplemented. A proposed extension will document Italian collective
+agreement minima (CCNL), consumer-price inflation and illustrative gross-to-net
+pay/purchasing-power scenarios. This is planning only: no wage source pipeline,
+calculation engine or wage dashboard is implemented.
+
+The extension retains Vite + React + TypeScript and the static JSON pipeline.
+Source retrieval and normalization belong in scripts; browser code remains a
+consumer of normalized, versioned data. CNEL contract minima are not individual
+earnings, and any modeled net salary will require explicit employee, tax-year,
+contribution and household assumptions. See the [roadmap](roadmap.md), [source
+audit](docs/data-sources.md), [calculation methodology](docs/calculation-methodology.md),
+and [architecture notes](docs/architecture.md).
