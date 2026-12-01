@@ -21,6 +21,13 @@ layer. The main `istat.it` site was reachable, but this did not expose the
 requested SDMX records. Findings below distinguish the earlier recorded live
 responses from this follow-up, which could not independently refresh them.
 
+**Latest GDP edition retry (1 December 2026):** the single 45-second request
+to `https://esploradati.istat.it/SDMXWS/rest/v1.0/availableconstraint/IT1,93_1227_DF_DCCN_TNA1_6,1.0/all`
+failed with `curl: (28) Connection timed out after 45002 milliseconds`.
+Consequently, the current edition list remains unknown. This retry did not
+proceed to the GDP data query or metadata retrieval, and no new GDP observation
+was verified.
+
 ## 2. GDP per capita
 
 **Indicator:** GDP per capita (PIL pro capite)

@@ -39,4 +39,4 @@ scripts/         Node.js data retrieval and transformation scripts
 docs/            project documentation
 ```
 
-The current app intentionally includes only an ECharts rendering check. Data connectors, datasets, and dashboard features are not yet implemented. See the [project roadmap](roadmap.md) for progress and blockers, and [the architecture notes](docs/architecture.md) for the intended separation of concerns.
+The app currently provides a dashboard shell for the three MVP indicators, with explicit coverage notes and unavailable-data states. It contains no production observations, charts, or data connector; charting is deferred until verified normalized data is available. See the [project roadmap](roadmap.md) for progress and blockers, and [the architecture notes](docs/architecture.md) for the intended separation of concerns.

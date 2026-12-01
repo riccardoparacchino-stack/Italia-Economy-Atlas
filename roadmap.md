@@ -26,14 +26,12 @@ with Vite and ECharts.
 **Checklist**
 
 - [x] Vite/React application shell and ECharts dependency exist.
-- [x] `npm run typecheck` and `npm run build` previously passed.
+- [x] `npm run typecheck` and `npm run build` passed in the latest validation.
 - [x] README documents setup, development, and validation commands.
 
-**Status:** Done — the foundation is in place. The previous production build
-reported a bundle-size warning; assess its impact before release. The current
-`ChartPreview` is only a rendering check;
-its hard-coded sample series is not ISTAT data and must not be presented as an
-economic observation.
+**Status:** Done — the foundation is in place. The earlier preview build
+reported a bundle-size warning; the current dashboard-shell build no longer
+does. Recheck bundle size when charts are introduced.
 
 **Dependencies or blockers:** None for the foundation.
 
@@ -65,13 +63,16 @@ structures, constraints, metadata, and actual observations.
 **Status:** Blocked.
 
 **Dependencies or blockers:** The official GDP SDMX edition-constraint
-request timed out after 45 seconds. The current GDP edition, query, and
-metadata have not been revalidated, and no real GDP observation has been
-retrieved and verified. `2025M12` is only the latest edition recorded by
-earlier research, not a confirmed current edition. The employment regional
-coverage and unemployment comparability questions also remain open. The
-previous GDP pipeline attempt stopped before implementation and changed no
-files; this is an external API dependency, not an implementation failure.
+request was retried once on 1 December 2026 and failed with curl error 28
+after 45,002 ms at
+`https://esploradati.istat.it/SDMXWS/rest/v1.0/availableconstraint/IT1,93_1227_DF_DCCN_TNA1_6,1.0/all`.
+The current GDP edition, query, and metadata have not been revalidated, and no
+real GDP observation has been retrieved and verified. `2025M12` is only the
+latest edition recorded by earlier research, not a confirmed current edition.
+The employment regional coverage and unemployment comparability questions
+also remain open. The previous GDP pipeline attempt stopped before
+implementation and changed no files; this is an external API dependency, not
+an implementation failure.
 
 **Next action:** Retry official ISTAT SDMX verification when the API is
 reachable. Do not start GDP pipeline implementation until the edition, query,
@@ -154,17 +155,21 @@ normalized datasets and their verified coverage.
 
 **Checklist**
 
-- [ ] Design indicator, territory, and period selection around verified
-  dataset coverage.
-- [ ] Replace the chart-rendering preview with charts driven by real,
-  normalized observations.
-- [ ] Add clear labels, missing-data states, and accessible alternatives.
+- [x] Add a dashboard page with cards for the three MVP indicators.
+- [x] Show units, native frequency, known coverage caveats, and an unavailable
+  state without displaying unverified values.
+- [x] Support explicit loading, empty, and unavailable states in the reusable
+  indicator presentation component.
+- [ ] Load normalized static datasets through a data-access boundary.
+- [ ] Add charts only after verified normalized observations are available.
+- [ ] Complete keyboard and accessible alternatives for future charts.
 
-**Status:** Not started.
+**Status:** In progress.
 
 **Dependencies or blockers:** Depends on a validated dataset from Step 4.
-`ChartPreview` is a dependency check, not a dashboard or a source of
-indicator data.
+GDP remains blocked by ISTAT source verification; employment and unemployment
+observations also await verified source datasets. The current page is a
+presentation shell and makes no data requests.
 
 ## 6. Deployment and automated data updates
 
@@ -191,8 +196,7 @@ reproducibility or hiding source failures.
 
 **Dependencies or blockers:** Depends on Steps 4 and 5. Automated refresh
 must not select an unverified "latest" edition or silently overwrite prior
-snapshots. Assess the known build bundle-size warning as part of deployment
-readiness.
+snapshots. Recheck bundle size when production charts are added.
 
 ## 7. Documentation, accessibility, and open-source release
 
