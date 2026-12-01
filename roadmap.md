@@ -114,44 +114,54 @@ Source evidence and unresolved limitations are in
 [`docs/data-model-fiscal.md`](docs/data-model-fiscal.md); calculation rules
 are in [`docs/calculation-methodology.md`](docs/calculation-methodology.md).
 
-### Source-validation checkpoint — partial
+### Source-validation checkpoint — sample verified
 
-A first source-aligned month is documented: the Federmeccanica–Assistal
-metalworking CCNL's C3 (former level 5) tabular-minimum adjustment of
-€137.52 per month, effective 1 June 2024, and ISTAT national FOI excluding
-tobacco at 119.5 points for June 2024 (base 2015=100). The CNEL historical
-workbook lists this agreement family under code C011; the exact CNEL record
-for the 5 February 2021 version remains unverified. These are a contractual
-minimum **adjustment** and an FOI index level, not a full contractual minimum,
-actual salary, or purchasing-power result. The increase's cited 6.9% basis is
+FIM-CISL's June 2023 table records the Federmeccanica–Assistal CCNL C3
+(former level 5) contractual minimum at **€1,993.04 gross per month** from
+1 June 2023. The joint signatories' June 2024 release records a
+**€137.52/month** increase effective 1 June 2024; adding that documented
+increase gives **€2,130.56 gross per month** for the same contractual
+minimum. Preserve this arithmetic as derived provenance. These are
+contractual minima, not actual worker salaries. The increase's 6.9% basis is
 IPCA-NEI, not FOI.
 
-**Next source-validation action:** obtain and verify the official wage table
-showing the C3 minimum immediately before and after the June 2024 adjustment,
-with its agreement/version, component and source locator. The FOI download
-format and one extraction are verified, but a repeatable refresh and the
-2026 base/methodology break still need explicit handling.
+The matching ISTAT FOI-excluding-tobacco observations are **118.6** for June
+2023 and **119.5** for June 2024, both base 2015=100. ISTAT changed the FOI
+base to 2025=100 from January 2026 and publishes a 1.214 linking coefficient
+to the 2015 base. However, the ECOICOP v2 change creates a series-continuity
+break; the coefficient alone is not a historical backcast. Keep the two
+sample observations within their common 2015-base series and do not bridge
+through 2026 until ISTAT's 1996–2025 reconstruction or a specific official
+bridge method is available.
 
-**Next implementation step, after that source gate:** add a manually curated
-static JSON fixture for the verified dated C3 wage-level row(s) and the
-matching FOI observation, then a focused validator that checks provenance,
-units, effective dates, series/base and missing values. Keep it separate from
-GDP and do not build a broad CNEL scraper or dashboard feature in this step.
+The CNEL historical workbook lists this agreement family under code C011;
+the exact CNEL record for the 5 February 2021 version and a wider historical
+wage table remain open.
+
+**Next implementation step:** create a narrowly scoped, manually curated
+static JSON fixture for these two C3 minimum levels, the documented
+adjustment, and the two same-base FOI observations; add a focused validator
+for source provenance, derived-value notes, units, effective dates, bases and
+missing values. Keep the fixture separate from GDP. Do not automate CNEL
+extraction or calculate across the FOI 2026 break in this step.
 
 ### Phase A — Source feasibility and provenance — Partial
 
 - Select an initial, bounded set of CNEL agreements and classifications.
-  **Partial:** the C011 metalworking agreement family and C3 2024 minimum
-  adjustment are identified; the exact CNEL version record and full minimum
-  table are still open.
+  **Sample verified:** C3 minimums effective June 2023 and June 2024 are
+  documented from FIM-CISL materials; the latter is derived from the prior
+  minimum plus the reported tranche. The exact CNEL version record and wider
+  wage history remain open.
 - Confirm archive records, source document access, rights/terms, version
   history, wage-table components and effective dates. Do not proceed to a
   general automated CNEL feed unless a stable bulk source and schema are
   demonstrated.
 - Verify the exact official ISTAT FOI series, tested Excel download route,
   base-specific historical ranges, 2026 base/methodology change and revision
-  policy. **Partial:** one June 2024 value and one download/parse are verified;
-  repeatable refresh and cross-base treatment remain open.
+  policy. **Sample verified:** June 2023 and June 2024 values are both on the
+  2015 base. The 1.214 coefficient changes the reference base but does not
+  remove the ECOICOP v2 break; comparable 1996–2025 reconstruction, repeatable
+  refresh and any 2026-spanning method remain open.
 - Select tax-year rules and INPS worker-contribution rules for a documented
   reference employee profile. Resolve local tax/additional charges scope.
 - **Gate:** publish a source inventory with tested records and known coverage;
@@ -159,11 +169,16 @@ GDP and do not build a broad CNEL scraper or dashboard feature in this step.
 
 ### Phase B — Normalize FOI and contract minima
 
-- Start with the narrow manually reviewed sample only after the full C3
-  minimum table and exact CNEL agreement record are confirmed.
+- Start with the narrow manually reviewed C3 sample using the union source
+  artifacts and retain the unresolved CNEL record identifier as an explicit
+  metadata gap; do not infer further contract history.
 - Add source-specific Node retrieval/curation scripts that write static JSON
   under `public/data/`; no React-to-provider requests, backend or database.
 - Normalize FOI as monthly index observations with series/base metadata.
+- Until ISTAT publishes a comparable ECOICOP v2 historical reconstruction or
+  a specific bridge method, validate calculations only within one consistent
+  historical FOI series; do not splice across the 2026 break with `1.214`
+  alone.
 - Normalize agreement versions separately from classification-level gross
   wage tables; retain source document, parties, effective interval, components,
   units and extraction/review status.
@@ -205,7 +220,10 @@ GDP and do not build a broad CNEL scraper or dashboard feature in this step.
 - Track deployment/update timestamps and display source vintages, rule versions,
   limitations and model assumptions.
 
-**Current status:** source validation is partial for one CCNL/FOI month. No
-CCNL/FOI, MEF tax-rule or INPS contribution pipeline, wage model
-implementation, calculation engine or UI exists. Existing GDP data and
-pipelines remain unchanged.
+**Current status:** a two-date C3/FOI sample is source-verified for 2023–2024
+within the 2015-base FOI series. The 2024 minimum is derived from the
+source-reported prior minimum and increase. The exact CNEL version record,
+wider contract history, repeatable FOI refresh and cross-2026 FOI continuity
+remain open. No CCNL/FOI, MEF tax-rule or INPS contribution pipeline, wage
+model implementation, calculation engine or UI exists. Existing GDP data
+and pipelines remain unchanged.

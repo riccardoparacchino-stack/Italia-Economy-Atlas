@@ -61,24 +61,27 @@ them unsupported. A missing table cell is not zero.
 
 ## First verified source sample
 
-The sample in [Data Sources](data-sources.md) supports a **minimum-adjustment
-event**, not a `Wage-level record`:
+The sample in [Data Sources](data-sources.md) supports two dated C3
+contractual minimum levels and the intervening adjustment. It does not
+describe actual salaries.
 
 | Field | Verified sample |
 |---|---|
-| Agreement family | Federmeccanica–Assistal metalworking industry CCNL; CNEL historical workbook lists code `C011` for the agreement family. |
+| Agreement family | Federmeccanica–Assistal metalworking industry CCNL; CNEL lists code `C011` for the agreement family. |
 | Agreement version | CCNL dated 5 February 2021, as identified by Federmeccanica. Its exact CNEL version/document identifier remains unverified. |
 | Classification | `C3`, former level 5. |
-| Adjustment | `+137.52 EUR` per month to the tabular minimum, effective `2024-06-01`. |
-| Evidence | [Joint signatories' release, 7 June 2024](https://www.fim-cisl.it/2024/06/07/federmeccanica-assistal-13752-di-aumento-per-i-lavoratori-dellindustria-metalmeccanica/). It says the increase was 6.9% and that a separate table of revised minimum amounts would follow. |
-| Not established | Full C3 minimum before or after the increase, full classification wage tables, and an individual worker's actual pay. |
+| Minimum from `2023-06-01` | `1993.04 EUR` gross per month, published in the FIM-CISL [June 2023 table page](https://www.fim-cisl.it/2023/06/07/ccnl-metalmeccanici-federmeccanica-assistal-aumenti-giugno-2023/) and its [table PDF](https://www.fim-cisl.it/wp-content/uploads/2023/06/Flyer-A4-ridotto-aumenti-Giugno-2023-Fim-Cisl-1-1.pdf). |
+| Adjustment from `2024-06-01` | `+137.52 EUR` per month to the tabular minimum, reported by the FIM-CISL [joint signatories' release](https://www.fim-cisl.it/2024/06/07/federmeccanica-assistal-13752-di-aumento-per-i-lavoratori-dellindustria-metalmeccanica/). The release identifies the increase as 6.9% based on IPCA-NEI. |
+| Minimum from `2024-06-01` | `2130.56 EUR` gross per month, derived as `1993.04 + 137.52`. Preserve both source references and this arithmetic in provenance; the 2024 release reports the increase rather than printing a full revised table. |
+| Not established | Complete historical wage tables for all classifications, the exact CNEL record for the 2021 version, and any individual worker's actual pay. |
 
-Do not store `137.52` as the C3 wage-level `amount`. A future normalized
-adjustment record should carry its own `adjustmentAmount`, `currency`,
-`payPeriod`, `effectiveFrom`, `classificationCode`, component, direct source
-locator, and review status, and must not be used as a wage-level observation.
-The adjustment's cited 6.9% basis is IPCA-NEI, not the FOI series used for the
-separate purchasing-power sample.
+The June 2023 and June 2024 amounts are `Wage-level record` candidates for
+the stated C3 tabular-minimum component and effective dates. The `137.52`
+increase is a distinct change event, not an additional wage-level row. For
+the derived June 2024 level, retain all source URLs, the source dates and the
+addition in `methodologicalNotes`; do not present it as a directly transcribed
+2024 table cell. The 6.9% increase was based on IPCA-NEI, not the FOI series
+used for the separate purchasing-power comparison.
 
 ## Coverage and relationship rules
 
@@ -94,6 +97,8 @@ separate purchasing-power sample.
 - The contractual minimum describes a gross contractual benchmark. Individual
   gross pay may differ; modeled net pay further depends on fiscal and
   contribution parameters in [the fiscal model](data-model-fiscal.md).
+- Keep a minimum-level observation separate from its adjustment event. A
+  computed level must retain the source rows and arithmetic that produced it.
 - Until an official structured feed, stable record identifiers, archive
   coverage and terms are confirmed, hand-reviewed document curation is the
   realistic first phase.
