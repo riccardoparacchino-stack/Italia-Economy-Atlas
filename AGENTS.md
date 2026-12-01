@@ -9,7 +9,7 @@
 ## Repository navigation
 
 - `src/components/`: reusable presentation components.
-- `src/features/`: dashboard-specific composition, reserved until implemented.
+- `src/features/`: dashboard-specific composition and presentation.
 - `src/data/`: typed browser-side loading and normalized application models; no raw ISTAT response objects.
 - `public/data/`: static normalized JSON served by Vite.
 - `scripts/`: source retrieval and transformation scripts, if and when implementation starts.
