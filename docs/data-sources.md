@@ -135,8 +135,7 @@ exact request URL, dataset code, retrieval timestamp and dataset-level update
 timestamp. Since the API provides no edition selector or snapshot history,
 each refresh may reflect revisions and overwrites the previous generated file;
 archive copies separately if vintage history is required. Keep the ISTAT
-workbook dataset separate. The dashboard still consumes the ISTAT workbook
-file.
+workbook dataset separate. The dashboard consumes the Eurostat dataset.
 
 **Indicator:** GDP per capita (PIL pro capite)
 
@@ -449,13 +448,14 @@ Do not normalize labor percentages to annual values solely for chart alignment. 
 ## 7. Retrieval strategy and implementation status
 
 The Eurostat API pipeline is implemented as a separate normalized dataset at
-`public/data/gdp-per-capita-eurostat.json`; it does not replace the ISTAT
-workbook dataset used by the dashboard. Keep both sources and their
+`public/data/gdp-per-capita-eurostat.json`; it is separate from the ISTAT
+workbook dataset and is the source loaded by the dashboard. Keep both sources and their
 territorial codes, units, and observations separate. Do not call either
 provider from the browser. Direct ISTAT SDMX retrieval remains blocked by
 transport timeouts in this audit, not by a verified missing series. Using
-Eurostat as the dashboard's primary source remains a separate decision because
-its values, code system, and revision policy differ from ISTAT's.
+Eurostat as primary is the current product decision because it provides 2000–
+2024 coverage; its values, code system, and revision policy remain distinct
+from ISTAT's.
 
 1. First retrieve each flow's live structure and `availableconstraint` document.
 2. For the chain-linked GDP series, select `A`, `IT` or a region code, `B1GQ_B_W2_S1_R_POP`, `Z/Z/Z`, `L_2020`, `N`, `Z`, and an explicitly pinned edition. The POC workbook is a separate current-price series.
@@ -469,7 +469,7 @@ its values, code system, and revision policy differ from ISTAT's.
 
 ### Verified readiness
 
-- **GDP per capita:** the current dashboard uses the official 2022–2024 ISTAT workbook. The separate Eurostat `nama_10r_2gdp` API pipeline is implemented for 2000–2024 and its observed data, precision, codes, and revision limits are documented above. Direct ISTAT SDMX is not viable in this audit run because the host timed out; this does not establish that the dataset is missing.
+- **GDP per capita:** the dashboard uses Eurostat `nama_10r_2gdp` for 2000–2024. The separate ISTAT workbook contains official 2022–2024 current-price observations and remains a non-primary static dataset. Direct ISTAT SDMX was not viable in this audit run because the host timed out; this does not establish that the dataset is missing.
 - **Employment rate:** national implementation is ready. No official regional 15–64 employment-rate flow was verified for all 20 regions.
 - **Unemployment rate:** national and regional implementation have verified official flows. Regional coverage is verified for 21 old territorial units, including separate Bolzano and Trento, but the regional series is not seasonally adjusted and cannot be mixed directly with the national seasonally adjusted series.
 
@@ -479,12 +479,12 @@ its values, code system, and revision policy differ from ISTAT's.
 - Regional unemployment has no adjustment dimension in the recorded structure; its direct comparability with the seasonally adjusted national flow is not established. Pre-2018 regional back-casting and revisions also need confirmation.
 - Whether to present 21 source units or define a defensible 20-region aggregation remains a product decision. The code-count difference itself is resolved: Bolzano and Trento are separate units for one administrative region.
 - The recorded GDP edition policy is to pin an explicit edition; the latest edition and availability must be refreshed from ISTAT before implementation because this follow-up could not reach the API.
-- Eurostat API generation is implemented as a separate dataset, while the dashboard remains on the ISTAT workbook. Whether to switch the dashboard's primary GDP source remains open; Eurostat has different values, current NUTS codes, and revision metadata, so do not merge the series.
+- Eurostat is now the dashboard's primary GDP source, while its values and territorial codes differ from the ISTAT workbook. Do not merge the series or present Eurostat and ISTAT observations as a continuous source lineage.
 
 ## MVP Data Source Decisions
 
 | Indicator | Regional coverage | Frequency | Selected dataflow | Readiness | Open issues |
 |---|---|---|---|---|---|
-| GDP per capita | POC workbook: Italy and 21 source units; Eurostat API: Italy and 21 NUTS 2 units | Annual | ISTAT workbook; ISTAT SDMX `93_1227_DF_DCCN_TNA1_6`; Eurostat `nama_10r_2gdp` | Workbook POC complete, 2022–2024; Eurostat refresh implemented, 2000–2024; ISTAT SDMX transport failed | Dashboard source choice; keep sources and `L_2020` separate; account for Eurostat precision, codes, and revisions |
+| GDP per capita | Primary dashboard: Italy and 21 NUTS 2 units; separate ISTAT workbook: Italy and 21 source units | Annual | Eurostat `nama_10r_2gdp`; ISTAT workbook; ISTAT SDMX `93_1227_DF_DCCN_TNA1_6` | Eurostat refresh implemented, 2000–2024; workbook POC complete, 2022–2024; ISTAT SDMX transport failed | Keep Eurostat and ISTAT sources and `L_2020` separate; account for Eurostat precision, codes, and revisions |
 | Employment rate, 15–64 | No verified regional 15–64 rate flow | Quarterly, seasonally adjusted nationally | National: `150_883` / `DCCV_TAXOCCUDE1` | Blocked for a 20-region dashboard; national ready | Official regional employment-rate source; comparability of regional derivation |
 | Unemployment rate, 15–64 | Verified regional/province observations for 21 old territorial units in recorded responses | Quarterly | National: `151_884` / `DCCV_TAXDISOCCUDE1`; regional: `151_914_DF_DCCV_TAXDISOCCU1_7` / `DCCV_TAXDISOCCU1` | Keep national SA and regional non-SA data separate; direct comparability is not established | Methodological relationship/revisions; pre-2018 back-casting; territory presentation |

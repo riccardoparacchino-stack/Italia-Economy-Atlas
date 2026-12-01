@@ -5,7 +5,7 @@
 This repository contains a static React dashboard with an indicator selector,
 GDP KPI values, a regional historical trend, and source/update metadata. The
 ISTAT workbook and Eurostat API retrieval scripts produce separate normalized
-GDP datasets. The dashboard continues to consume the ISTAT workbook dataset;
+GDP datasets. The dashboard consumes the Eurostat API dataset;
 other indicators remain unavailable.
 
 ## Responsibilities
@@ -22,14 +22,14 @@ other indicators remain unavailable.
 - `scripts/fetch-eurostat-gdp.mjs` retrieves and validates Eurostat
   `nama_10r_2gdp` and writes the distinct
   `public/data/gdp-per-capita-eurostat.json`.
-- `src/features/dashboard/` fetches the generated JSON and presents it with
-  ECharts; browser code never calls ISTAT.
+- `src/features/dashboard/` fetches the generated Eurostat JSON and presents it
+  with ECharts; browser code never calls Eurostat or ISTAT.
 
 ## Data boundary
 
 Each retrieval script maps one source to the stable normalized model and
 rejects missing territories, periods, or invalid values. Source datasets stay
-separate; the browser loads only the ISTAT static JSON, validates its model
+separate; the browser loads only the Eurostat static JSON, validates its model
 shape, and passes it to the dashboard. No backend, database, authentication,
 or client-side upstream request is used.
 

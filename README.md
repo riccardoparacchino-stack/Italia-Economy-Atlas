@@ -30,19 +30,19 @@ npm run typecheck
 npm run build
 ```
 
-`npm run data:refresh` retrieves ISTAT's official `Conti economici
-territoriali 2022–2024` workbook, validates Tavola 1, and writes the normalized
-GDP dataset to `public/data/gdp-per-capita.json`. The dashboard fetches that
-static JSON and displays a regional ECharts trend. The workbook contains
-current-price values for 2022–2024 only; it is not the chain-linked `L_2020`
-series. Source edition and coverage limits are displayed in the dashboard and
-documented in [`docs/data-sources.md`](docs/data-sources.md).
+`npm run data:refresh` retains an independent ISTAT workbook pipeline for
+`Conti economici territoriali 2022–2024`. It writes
+`public/data/gdp-per-capita.json`, but it is not loaded by the dashboard: the
+workbook contains current-price values for 2022–2024 only and is not the
+chain-linked `L_2020` series.
 
 `npm run data:refresh:eurostat` retrieves the separate Eurostat
 `nama_10r_2gdp` API dataset and writes
 `public/data/gdp-per-capita-eurostat.json`. It covers Italy and 21 NUTS 2
-territories for 2000–2024 and does not replace or combine with the ISTAT
-workbook dataset; the dashboard continues to consume the ISTAT file.
+territories for 2000–2024 and is the dashboard's primary GDP source. It remains
+separate from the ISTAT workbook dataset; observations are never combined.
+Source and coverage limits are displayed in the dashboard and documented in
+[`docs/data-sources.md`](docs/data-sources.md).
 
 ## UI foundation
 
