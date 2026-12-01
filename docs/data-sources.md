@@ -616,6 +616,54 @@ print it either. The 2025 signed agreement identifies parameter 100 as
 against the 2018, 2022 and 2025 agreement texts before it is used to
 automatically map archival classifications.
 
+#### F012 cooperative contractual continuity: 2023–2025
+
+This continuity audit covers the F012 cooperative schedule only. It does not
+combine the 2022 industry/cooperative agreement with the separate PMI or
+artisanal renewal or with ITA, EVR, local supplements or individual items.
+
+| Effective date | Agreement or adjustment | Official source / locator | Level / parameter | Verified values and components | Evidence status | Continuity notes |
+|---|---|---|---|---|---|---|
+| 2023-07-01 | 2022 renewal: second tranche of the €92 increase, signed 3 March 2022. | [Fillea cooperative 2022/2023 “nuovi minimi” PDF](https://www.filleacgil.net/images/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/TABELLA_SALARIALE_EDILIZIA_COOPERATIVE_2022_2023.pdf), page/row I; [ANCE 3 March 2022 renewal notice](https://ance.it/2022/03/firmato-il-contratto-collettivo-nazionale-di-lavoro-delledilizia/) states the €92 total, €52 from 2022-03-01 and €40 from 2023-07-01. | Level I / parameter 100. | €1,005.21 minimum value in the 2023 column. Contingency, EDR, other national components, monthly total and hourly rate: unavailable. | **Direct** for €1,005.21 and the 2023 tranche; **non-comparable** for component fields. | The PDF's presentation is parameter-based and labelled “nuovi minimi”, not a component-based wage table. The €40 tranche is its second increase, not a separate published total wage component. |
+| 2024-xx-xx | No 2024 adjustment verified in this audit. | Fillea's cooperative table index jumps from 2023 to the 2025/2026/2027 PDF. Fillea, ANCE and Legacoop source searches found no separate cooperative 2024 wage-table PDF or adjustment record. | Level I / parameter 100. | No directly verified minimum or component value. | **Unavailable**. | Absence from the tested official index and source searches is evidence of a source gap, not proof that no payment or correction occurred. |
+| 2025-01-28 | Economic agreement reached for the F012 renewal. | [Legacoop completed-renewal notice](https://www.legacoop.coop/rinnovato-il-ccnl-imprese-edili-e-cooperative/) records economic agreement on 28 January 2025 and normative signature on 21 February 2025. [ANCE 2025 renewal notice](https://ance.it/2025/02/rinnovato-il-contratto-collettivo-nazionale-di-lavoro-delledilizia/) records the €180 parameter-100 increase. | Level I / parameter 100. | First tranche €80 effective 2025-02-01; later €50 tranches effective 2026-03-01 and 2027-03-01. No 2025 table components published in these HTML notices alone. | **Direct** for agreement/increase dates and amount; **unavailable** for a 2025 HTML component total. | This is an agreement and publication date distinct from the 2025-02-01 effective date and 2025-02-21 signing date. |
+| 2025-02-01 | F012 renewed component table; first economic tranche effective. | [Fillea cooperative 2025/2026/2027 PDF](https://www.filleacgil.net/images/DAL-2024/ARCHIVIO-PRECEDENTE/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/Tabelle_salariali_edilizia_COOPERATIVE_2025_2026_2027.pdf), level I row and footnote, under “1 FEBBRAIO 2025”. [Signed F012 renewal](https://www.filleacgil.net/images/DAL-2024/ARCHIVIO-PRECEDENTE/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/20250221_Verbale_accordo_rinnovo-CCNL_EDILIZIA_INDUSTRIA_E_COOPERATIVE_2025_compressed-compresso.pdf), economic and duration clauses. | Level I / parameter 100; signed agreement identifies parameter 100 as *operaio comune*. | Minimum base pay €1,085.21; contingency €513.73; EDR €10.33; monthly total €1,609.27 excluding ITA; hourly rate €9.30. | **Direct** for all listed table components. | The 2025-02-01 state is the first fixture observation. ITA is explicitly excluded and must be added from a territorial table. |
+| 2025-02-21 | Economic and normative renewal signature; publication/confirmation follows later. | [Legacoop 21 February signed-renewal record](https://www.legacoop.coop/rinnovato-il-ccnl-imprese-edili-e-cooperative/); [ANCE renewal notice](https://ance.it/2025/02/rinnovato-il-contratto-collettivo-nazionale-di-lavoro-delledilizia/); [signed verbale](https://www.filleacgil.net/images/DAL-2024/ARCHIVIO-PRECEDENTE/ORGANIZZAZIONE/CONTRATTI_E_TABELLE/EDILIZIA/20250221_Verbale_accordo_rinnovo-CCNL_EDILIZIA_INDUSTRIA_E_COOPERATIVE_2025_compressed-compresso.pdf). | Level I / parameter 100. | No new level-I component value is introduced solely by the signature date. Effective base-pay change remains 2025-02-01. | **Direct** for signature and contract status. | Signature is not a retroactive component observation; it confirms the agreement whose economic tranche was already effective 1 February 2025. |
+| 2026-03-01 | Second 2025-renewal tranche. | Same Fillea 2025/2026/2027 PDF, level I row. | Level I / parameter 100. | Minimum base pay €1,135.21; contingency €513.73; EDR €10.33; monthly total €1,659.27 excluding ITA; hourly rate €9.59. | **Direct**. | This is a fixture endpoint outside the 2023–2025 bridge. |
+| 2027-03-01 | Third 2025-renewal tranche. | Same Fillea 2025/2026/2027 PDF, level I row. | Level I / parameter 100. | Minimum base pay €1,185.21; contingency €513.73; EDR €10.33; monthly total €1,709.27 excluding ITA; hourly rate €9.88. | **Direct**. | This confirms the full €180 parameter-100 schedule only from 2025 onward, not 2023 components. |
+
+The 2023–2025 base-pay arithmetic is consistent in isolation:
+€1,005.21 (2023 “nuovi minimi” value) + €80.00 (2025 first tranche) =
+€1,085.21 (2025 table's minimum base pay). This is a **derived reconciliation**
+only. The 2023 PDF does not label €1,005.21 explicitly as the minimum base-pay
+component, contingency or EDR. It therefore does not prove that contingency,
+EDR or hourly convention remained unchanged. The 2025 renewal states that the
+increase applies to “minimum base pay and salary”; it does not supply the
+2023–2025 intervening state of any other component.
+
+The 2022 agreement establishes the 2023 level-I minimum value and the
+2025 agreement establishes the 2025 value and the €80 base-pay increase.
+However, no official 2024 cooperative wage table or 2024 adjustment was
+located. The 2025 document may overlap the 2022 agreement's expiry
+30 June 2024; the exact 2024 year-end, lapse/renewal and ratification
+transitions are not evidenced.
+
+**2023–2025 continuity decision:** **NO-GO** for a reliable component-based
+bridge. Directly verified are the 2023-07-01 level-I / parameter-100
+“nuovi minimi” value of €1,005.21, the 2025 economic agreement's €80 first
+tranche, and the 2025-02-01 component table. The arithmetic €1,005.21 +
+€80.00 = €1,085.21 is internally consistent, but it is a derived base-pay
+reconciliation only. It does not establish 2023 contingency, EDR, monthly
+total or hourly rate as components of 2025.
+
+The exact unresolved gaps are: (1) a component-based 2023 cooperative table;
+(2) the 2023 PDF's component meaning and exact relation to minimum base pay;
+(3) every 2024 wage observation or adjustment; (4) the 2024 to 2025 contractual
+transition and any lapse interval; (5) classification text proving that level I
+and parameter 100 were equivalent at each agreement; (6) hourly convention
+continuity; and (7) EVR/ITA treatment. No interpolation or extrapolation should
+be used to fill these gaps.
+
 ### First manually verified CCNL + FOI sample
 
 The following two-date sample is a source-validation result, not a personal

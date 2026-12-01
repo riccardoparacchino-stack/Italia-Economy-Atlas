@@ -239,6 +239,47 @@ derive undocumented contingency/EDR totals. PDF extraction automation remains
 untested; no general CNEL feed should be started before manual evidence gates
 are met.
 
+### F012 cooperative 2023–2025 continuity audit — completed
+
+The 2023 “nuovi minimi” presentation and the 2025 component table do not
+establish a complete historical bridge. The 2023-07-01 level-I / parameter-100
+value of €1,005.21 is directly verified. The 2025 economic agreement directly
+verifies an €80.00 parameter-100 first tranche effective 2025-02-01, and the
+2025 component table directly verifies base pay €1,085.21, contingency
+€513.73, EDR €10.33, monthly total €1,609.27 excluding ITA and hourly rate
+€9.30.
+
+The arithmetic €1,005.21 + €80.00 = €1,085.21 is consistent, but it is only
+a **derived base-pay reconciliation**. The 2023 PDF does not label its
+“nuovi minimi” value as a minimum base-pay component or supply contingency,
+EDR, monthly total or hourly rate. No separate 2024 cooperative wage table or
+adjustment was found in the official Fillea, Legacoop or ANCE sources checked.
+The agreement-signature date 2025-02-21 is distinct from the 2025-02-01
+economic effective date and should not be substituted for it.
+
+**Reliability decision: NO-GO** for connecting 2018/2022/2023 historical
+components to the 2025–2027 component fixture as one continuous series.
+The existing 2025–2027 sample remains unchanged. A **CONDITIONAL GO** is
+possible only for a separately labelled parameter-100 base-minimum series
+after official reconciliation proves that €1,005.21 and €1,085.21 use the
+same base-pay convention. It would not become a component or gross-total series.
+
+**Minimum additional evidence before implementation:**
+
+1. A component-based F012 cooperative 2023 table or the 2023 agreement text
+   defining the “nuovi minimi” value and its relation to base pay.
+2. An official 2024 cooperative wage table or adjustment, or a signatory
+   document confirming no separate 2024 economic change.
+3. The complete 2022 agreement and 2025 renewal text establishing level I /
+   parameter 100 equivalence and the scope of each increase.
+4. The 2023 and 2025 contingency/EDR, monthly-total and hourly conventions,
+   including working-time assumptions.
+5. An ITA/EVR and territorial/local-supplement reconciliation, so excluded
+   amounts are not silently inferred.
+
+Do not fill 2024 or 2023 component fields through interpolation or an
+unverified carry-forward of 2025 values.
+
 ### Phase A — Source feasibility and provenance — Partial
 
 - **Completed:** audit five CNEL contract families and classify the accessible
