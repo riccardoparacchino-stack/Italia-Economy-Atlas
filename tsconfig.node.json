@@ -7,10 +7,12 @@
     "skipLibCheck": true,
     "moduleResolution": "bundler",
     "verbatimModuleSyntax": true,
+    "allowJs": true,
+    "checkJs": true,
     "moduleDetection": "force",
     "noEmit": true,
     "strict": true
   },
-  "include": ["vite.config.ts"]
+  "include": ["vite.config.ts", "scripts/fetch-eurostat-gdp.mjs"]
 }
 

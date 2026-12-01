@@ -1,0 +1,3437 @@
+{
+  "indicator": {
+    "id": "gdp-per-capita-eurostat",
+    "name": "GDP per capita (Eurostat, current market prices)",
+    "description": "Gross domestic product per inhabitant at current market prices; annual regional estimates.",
+    "unit": "euro per inhabitant",
+    "source": "Eurostat",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    {
+      "id": "IT",
+      "name": "Italy",
+      "level": "country"
+    },
+    {
+      "id": "ITC1",
+      "name": "Piemonte",
+      "level": "region"
+    },
+    {
+      "id": "ITC2",
+      "name": "Valle d’Aosta/Vallée d’Aoste",
+      "level": "region"
+    },
+    {
+      "id": "ITC3",
+      "name": "Liguria",
+      "level": "region"
+    },
+    {
+      "id": "ITC4",
+      "name": "Lombardia",
+      "level": "region"
+    },
+    {
+      "id": "ITH1",
+      "name": "Provincia Autonoma di Bolzano/Bozen",
+      "level": "autonomous-province"
+    },
+    {
+      "id": "ITH2",
+      "name": "Provincia Autonoma di Trento",
+      "level": "autonomous-province"
+    },
+    {
+      "id": "ITH3",
+      "name": "Veneto",
+      "level": "region"
+    },
+    {
+      "id": "ITH4",
+      "name": "Friuli-Venezia Giulia",
+      "level": "region"
+    },
+    {
+      "id": "ITH5",
+      "name": "Emilia-Romagna",
+      "level": "region"
+    },
+    {
+      "id": "ITI1",
+      "name": "Toscana",
+      "level": "region"
+    },
+    {
+      "id": "ITI2",
+      "name": "Umbria",
+      "level": "region"
+    },
+    {
+      "id": "ITI3",
+      "name": "Marche",
+      "level": "region"
+    },
+    {
+      "id": "ITI4",
+      "name": "Lazio",
+      "level": "region"
+    },
+    {
+      "id": "ITF1",
+      "name": "Abruzzo",
+      "level": "region"
+    },
+    {
+      "id": "ITF2",
+      "name": "Molise",
+      "level": "region"
+    },
+    {
+      "id": "ITF3",
+      "name": "Campania",
+      "level": "region"
+    },
+    {
+      "id": "ITF4",
+      "name": "Puglia",
+      "level": "region"
+    },
+    {
+      "id": "ITF5",
+      "name": "Basilicata",
+      "level": "region"
+    },
+    {
+      "id": "ITF6",
+      "name": "Calabria",
+      "level": "region"
+    },
+    {
+      "id": "ITG1",
+      "name": "Sicilia",
+      "level": "region"
+    },
+    {
+      "id": "ITG2",
+      "name": "Sardegna",
+      "level": "region"
+    }
+  ],
+  "metadata": {
+    "source": "Eurostat Statistics API, dataset nama_10r_2gdp",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?freq=A&unit=EUR_HAB&lang=en&geo=IT&geo=ITC1&geo=ITC2&geo=ITC3&geo=ITC4&geo=ITH1&geo=ITH2&geo=ITH3&geo=ITH4&geo=ITH5&geo=ITI1&geo=ITI2&geo=ITI3&geo=ITI4&geo=ITF1&geo=ITF2&geo=ITF3&geo=ITF4&geo=ITF5&geo=ITF6&geo=ITG1&geo=ITG2&sinceTimePeriod=2000&untilTimePeriod=2024",
+    "retrievedAt": "2026-12-01T18:48:21.798Z",
+    "sourceVersion": "nama_10r_2gdp",
+    "methodologicalNotes": [
+      "This Eurostat dataset is separate from the ISTAT workbook dataset; do not merge their observations.",
+      "The API returns EUR_HAB values in increments of 100 euros per inhabitant in the retrieved dataset.",
+      "The dataset-level update timestamp was 2026-02-10T11:00:00+0100; this endpoint has no edition selector or historical snapshot facility.",
+      "Eurostat regional estimates use harmonized methodology and may be revised across the full time series. The API response has no distinct edition metadata.",
+      "Eurostat NUTS territorial codes are retained as returned. ITH1 and ITH2 are separate autonomous provinces; no territorial aggregation or crosswalk is applied."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2000",
+      "value": 21900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2001",
+      "value": 23000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2002",
+      "value": 23700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2003",
+      "value": 24400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2004",
+      "value": 25200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2005",
+      "value": 25800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2006",
+      "value": 26700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2007",
+      "value": 27600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2008",
+      "value": 27800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2009",
+      "value": 26600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2010",
+      "value": 27000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2011",
+      "value": 27600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2012",
+      "value": 27100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2013",
+      "value": 26900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2014",
+      "value": 27100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2015",
+      "value": 27600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2016",
+      "value": 28400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2017",
+      "value": 29100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2018",
+      "value": 29700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2019",
+      "value": 30200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2020",
+      "value": 28100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2021",
+      "value": 31200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2022",
+      "value": 33900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2023",
+      "value": 36300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "IT",
+      "period": "2024",
+      "value": 37300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2000",
+      "value": 23200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2001",
+      "value": 24300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2002",
+      "value": 25100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2003",
+      "value": 25900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2004",
+      "value": 26700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2005",
+      "value": 27300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2006",
+      "value": 28400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2007",
+      "value": 29100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2008",
+      "value": 28900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2009",
+      "value": 26800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2010",
+      "value": 27800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2011",
+      "value": 28500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2012",
+      "value": 27500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2013",
+      "value": 27800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2014",
+      "value": 27800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2015",
+      "value": 28400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2016",
+      "value": 29300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2017",
+      "value": 30400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2018",
+      "value": 31200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2019",
+      "value": 31400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2020",
+      "value": 29000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2021",
+      "value": 32200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2022",
+      "value": 34500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2023",
+      "value": 37400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC1",
+      "period": "2024",
+      "value": 38600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2000",
+      "value": 28700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2001",
+      "value": 30200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2002",
+      "value": 31300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2003",
+      "value": 33400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2004",
+      "value": 34000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2005",
+      "value": 34800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2006",
+      "value": 35800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2007",
+      "value": 36500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2008",
+      "value": 37600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2009",
+      "value": 35700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2010",
+      "value": 37200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2011",
+      "value": 37900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2012",
+      "value": 38200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2013",
+      "value": 36600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2014",
+      "value": 36200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2015",
+      "value": 36500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2016",
+      "value": 36200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2017",
+      "value": 37700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2018",
+      "value": 38200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2019",
+      "value": 38700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2020",
+      "value": 35700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2021",
+      "value": 38700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2022",
+      "value": 43900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2023",
+      "value": 47200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC2",
+      "period": "2024",
+      "value": 47700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2000",
+      "value": 23000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2001",
+      "value": 24600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2002",
+      "value": 24900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2003",
+      "value": 25900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2004",
+      "value": 26800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2005",
+      "value": 27500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2006",
+      "value": 28400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2007",
+      "value": 29900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2008",
+      "value": 30500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2009",
+      "value": 29000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2010",
+      "value": 28800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2011",
+      "value": 29500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2012",
+      "value": 29000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2013",
+      "value": 28700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2014",
+      "value": 29400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2015",
+      "value": 29900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2016",
+      "value": 30700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2017",
+      "value": 31500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2018",
+      "value": 31800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2019",
+      "value": 32500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2020",
+      "value": 29600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2021",
+      "value": 32700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2022",
+      "value": 35400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2023",
+      "value": 38800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC3",
+      "period": "2024",
+      "value": 39100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2000",
+      "value": 29500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2001",
+      "value": 30900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2002",
+      "value": 32100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2003",
+      "value": 32900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2004",
+      "value": 33600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2005",
+      "value": 34200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2006",
+      "value": 35100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2007",
+      "value": 36300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2008",
+      "value": 37300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2009",
+      "value": 35300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2010",
+      "value": 36700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2011",
+      "value": 37300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2012",
+      "value": 36400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2013",
+      "value": 35800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2014",
+      "value": 36400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2015",
+      "value": 37100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2016",
+      "value": 38100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2017",
+      "value": 39100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2018",
+      "value": 40000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2019",
+      "value": 40400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2020",
+      "value": 37900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2021",
+      "value": 42500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2022",
+      "value": 45900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2023",
+      "value": 49100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITC4",
+      "period": "2024",
+      "value": 50400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2000",
+      "value": 31800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2001",
+      "value": 32700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2002",
+      "value": 33100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2003",
+      "value": 34100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2004",
+      "value": 35900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2005",
+      "value": 36200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2006",
+      "value": 37900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2007",
+      "value": 39200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2008",
+      "value": 40100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2009",
+      "value": 39500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2010",
+      "value": 40500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2011",
+      "value": 41700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2012",
+      "value": 43000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2013",
+      "value": 43300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2014",
+      "value": 43400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2015",
+      "value": 44200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2016",
+      "value": 45000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2017",
+      "value": 46300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2018",
+      "value": 48000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2019",
+      "value": 49100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2020",
+      "value": 45600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2021",
+      "value": 49800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2022",
+      "value": 55900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2023",
+      "value": 61500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH1",
+      "period": "2024",
+      "value": 61400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2000",
+      "value": 28900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2001",
+      "value": 30100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2002",
+      "value": 30700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2003",
+      "value": 31400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2004",
+      "value": 32000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2005",
+      "value": 32400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2006",
+      "value": 33300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2007",
+      "value": 34700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2008",
+      "value": 34800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2009",
+      "value": 33900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2010",
+      "value": 34500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2011",
+      "value": 35100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2012",
+      "value": 34900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2013",
+      "value": 35600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2014",
+      "value": 35300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2015",
+      "value": 35100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2016",
+      "value": 35600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2017",
+      "value": 36300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2018",
+      "value": 37600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2019",
+      "value": 38500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2020",
+      "value": 36300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2021",
+      "value": 39400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2022",
+      "value": 43800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2023",
+      "value": 46800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH2",
+      "period": "2024",
+      "value": 47700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2000",
+      "value": 24900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2001",
+      "value": 25800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2002",
+      "value": 26200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2003",
+      "value": 27200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2004",
+      "value": 28300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2005",
+      "value": 28800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2006",
+      "value": 29700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2007",
+      "value": 30700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2008",
+      "value": 30300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2009",
+      "value": 29000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2010",
+      "value": 29500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2011",
+      "value": 30500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2012",
+      "value": 29900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2013",
+      "value": 29900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2014",
+      "value": 30400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2015",
+      "value": 31000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2016",
+      "value": 32100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2017",
+      "value": 33000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2018",
+      "value": 33700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2019",
+      "value": 34300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2020",
+      "value": 31500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2021",
+      "value": 35000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2022",
+      "value": 37900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2023",
+      "value": 40700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH3",
+      "period": "2024",
+      "value": 41500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2000",
+      "value": 23400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2001",
+      "value": 24600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2002",
+      "value": 25300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2003",
+      "value": 25400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2004",
+      "value": 26100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2005",
+      "value": 27100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2006",
+      "value": 28400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2007",
+      "value": 29500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2008",
+      "value": 29000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2009",
+      "value": 27400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2010",
+      "value": 28400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2011",
+      "value": 29100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2012",
+      "value": 28200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2013",
+      "value": 28400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2014",
+      "value": 28500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2015",
+      "value": 29400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2016",
+      "value": 29900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2017",
+      "value": 30600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2018",
+      "value": 31500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2019",
+      "value": 32300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2020",
+      "value": 30300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2021",
+      "value": 33800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2022",
+      "value": 35800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2023",
+      "value": 37700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH4",
+      "period": "2024",
+      "value": 39000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2000",
+      "value": 27000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2001",
+      "value": 28000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2002",
+      "value": 28600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2003",
+      "value": 29200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2004",
+      "value": 30100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2005",
+      "value": 30600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2006",
+      "value": 32100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2007",
+      "value": 33300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2008",
+      "value": 33300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2009",
+      "value": 31300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2010",
+      "value": 31800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2011",
+      "value": 33000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2012",
+      "value": 32300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2013",
+      "value": 32400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2014",
+      "value": 33000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2015",
+      "value": 33600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2016",
+      "value": 34700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2017",
+      "value": 35600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2018",
+      "value": 36300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2019",
+      "value": 36500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2020",
+      "value": 34200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2021",
+      "value": 38100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2022",
+      "value": 40700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2023",
+      "value": 43700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITH5",
+      "period": "2024",
+      "value": 44500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2000",
+      "value": 23100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2001",
+      "value": 24300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2002",
+      "value": 25100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2003",
+      "value": 25800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2004",
+      "value": 26500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2005",
+      "value": 26900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2006",
+      "value": 28000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2007",
+      "value": 29000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2008",
+      "value": 28900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2009",
+      "value": 28200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2010",
+      "value": 28400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2011",
+      "value": 29000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2012",
+      "value": 28800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2013",
+      "value": 28600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2014",
+      "value": 29100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2015",
+      "value": 29500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2016",
+      "value": 30200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2017",
+      "value": 30900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2018",
+      "value": 31700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2019",
+      "value": 33000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2020",
+      "value": 29300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2021",
+      "value": 32500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2022",
+      "value": 35600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2023",
+      "value": 38100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI1",
+      "period": "2024",
+      "value": 39200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2000",
+      "value": 21200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2001",
+      "value": 22200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2002",
+      "value": 22700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2003",
+      "value": 23200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2004",
+      "value": 23900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2005",
+      "value": 24200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2006",
+      "value": 25300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2007",
+      "value": 26000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2008",
+      "value": 26000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2009",
+      "value": 24300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2010",
+      "value": 24600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2011",
+      "value": 24900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2012",
+      "value": 24200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2013",
+      "value": 23800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2014",
+      "value": 23400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2015",
+      "value": 24200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2016",
+      "value": 24400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2017",
+      "value": 25100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2018",
+      "value": 25900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2019",
+      "value": 26200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2020",
+      "value": 24200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2021",
+      "value": 26700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2022",
+      "value": 28800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2023",
+      "value": 31400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI2",
+      "period": "2024",
+      "value": 32500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2000",
+      "value": 20500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2001",
+      "value": 21700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2002",
+      "value": 22800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2003",
+      "value": 23100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2004",
+      "value": 23900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2005",
+      "value": 24400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2006",
+      "value": 25700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2007",
+      "value": 26600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2008",
+      "value": 26200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2009",
+      "value": 25200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2010",
+      "value": 25200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2011",
+      "value": 25700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2012",
+      "value": 25100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2013",
+      "value": 24800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2014",
+      "value": 25500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2015",
+      "value": 25700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2016",
+      "value": 26300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2017",
+      "value": 27000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2018",
+      "value": 27500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2019",
+      "value": 28100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2020",
+      "value": 26100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2021",
+      "value": 28900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2022",
+      "value": 31200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2023",
+      "value": 33300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI3",
+      "period": "2024",
+      "value": 34100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2000",
+      "value": 27400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2001",
+      "value": 29200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2002",
+      "value": 30600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2003",
+      "value": 31300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2004",
+      "value": 33000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2005",
+      "value": 33700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2006",
+      "value": 34600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2007",
+      "value": 35700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2008",
+      "value": 35400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2009",
+      "value": 34600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2010",
+      "value": 34500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2011",
+      "value": 35000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2012",
+      "value": 33800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2013",
+      "value": 33100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2014",
+      "value": 33000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2015",
+      "value": 32900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2016",
+      "value": 34200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2017",
+      "value": 34700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2018",
+      "value": 35200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2019",
+      "value": 35800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2020",
+      "value": 33200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2021",
+      "value": 35800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2022",
+      "value": 39800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2023",
+      "value": 42200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITI4",
+      "period": "2024",
+      "value": 43200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2000",
+      "value": 19000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2001",
+      "value": 20000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2002",
+      "value": 20400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2003",
+      "value": 20600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2004",
+      "value": 20500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2005",
+      "value": 21400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2006",
+      "value": 22300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2007",
+      "value": 23000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2008",
+      "value": 23400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2009",
+      "value": 22500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2010",
+      "value": 23100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2011",
+      "value": 24100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2012",
+      "value": 24100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2013",
+      "value": 23700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2014",
+      "value": 23800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2015",
+      "value": 24000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2016",
+      "value": 24300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2017",
+      "value": 25000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2018",
+      "value": 25200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2019",
+      "value": 25500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2020",
+      "value": 23700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2021",
+      "value": 26300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2022",
+      "value": 28600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2023",
+      "value": 31100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF1",
+      "period": "2024",
+      "value": 32100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2000",
+      "value": 17100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2001",
+      "value": 18100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2002",
+      "value": 18600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2003",
+      "value": 18900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2004",
+      "value": 19700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2005",
+      "value": 20300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2006",
+      "value": 21700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2007",
+      "value": 22500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2008",
+      "value": 22100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2009",
+      "value": 21600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2010",
+      "value": 21500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2011",
+      "value": 21600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2012",
+      "value": 21000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2013",
+      "value": 19800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2014",
+      "value": 19700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2015",
+      "value": 20100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2016",
+      "value": 20500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2017",
+      "value": 21100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2018",
+      "value": 21700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2019",
+      "value": 22400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2020",
+      "value": 21000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2021",
+      "value": 23400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2022",
+      "value": 25000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2023",
+      "value": 27200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF2",
+      "period": "2024",
+      "value": 27700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2000",
+      "value": 14500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2001",
+      "value": 15300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2002",
+      "value": 16000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2003",
+      "value": 16300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2004",
+      "value": 16700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2005",
+      "value": 17100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2006",
+      "value": 17800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2007",
+      "value": 18400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2008",
+      "value": 18400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2009",
+      "value": 17900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2010",
+      "value": 17700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2011",
+      "value": 17600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2012",
+      "value": 17600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2013",
+      "value": 17300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2014",
+      "value": 17400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2015",
+      "value": 17900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2016",
+      "value": 18200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2017",
+      "value": 18600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2018",
+      "value": 18900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2019",
+      "value": 19400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2020",
+      "value": 18100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2021",
+      "value": 19900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2022",
+      "value": 21800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2023",
+      "value": 23700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF3",
+      "period": "2024",
+      "value": 24600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2000",
+      "value": 14200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2001",
+      "value": 14900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2002",
+      "value": 15300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2003",
+      "value": 15700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2004",
+      "value": 16200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2005",
+      "value": 16500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2006",
+      "value": 17200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2007",
+      "value": 17600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2008",
+      "value": 17300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2009",
+      "value": 16800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2010",
+      "value": 17100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2011",
+      "value": 17500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2012",
+      "value": 17600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2013",
+      "value": 17200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2014",
+      "value": 17400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2015",
+      "value": 17800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2016",
+      "value": 18200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2017",
+      "value": 18500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2018",
+      "value": 18900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2019",
+      "value": 19300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2020",
+      "value": 18200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2021",
+      "value": 20300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2022",
+      "value": 22100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2023",
+      "value": 23600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF4",
+      "period": "2024",
+      "value": 24300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2000",
+      "value": 15700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2001",
+      "value": 16400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2002",
+      "value": 16900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2003",
+      "value": 17000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2004",
+      "value": 17700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2005",
+      "value": 18000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2006",
+      "value": 19100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2007",
+      "value": 20000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2008",
+      "value": 20000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2009",
+      "value": 19000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2010",
+      "value": 18800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2011",
+      "value": 19500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2012",
+      "value": 19400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2013",
+      "value": 20000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2014",
+      "value": 19400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2015",
+      "value": 21000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2016",
+      "value": 21100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2017",
+      "value": 21400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2018",
+      "value": 22600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2019",
+      "value": 22500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2020",
+      "value": 20600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2021",
+      "value": 23900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2022",
+      "value": 25900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2023",
+      "value": 27700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF5",
+      "period": "2024",
+      "value": 28400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2000",
+      "value": 13000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2001",
+      "value": 13800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2002",
+      "value": 14200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2003",
+      "value": 14700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2004",
+      "value": 15400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2005",
+      "value": 15900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2006",
+      "value": 16500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2007",
+      "value": 17000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2008",
+      "value": 17300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2009",
+      "value": 16900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2010",
+      "value": 16900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2011",
+      "value": 17000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2012",
+      "value": 16800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2013",
+      "value": 16500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2014",
+      "value": 16400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2015",
+      "value": 16700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2016",
+      "value": 17000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2017",
+      "value": 17400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2018",
+      "value": 17400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2019",
+      "value": 17700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2020",
+      "value": 16700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2021",
+      "value": 18400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2022",
+      "value": 19800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2023",
+      "value": 21200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITF6",
+      "period": "2024",
+      "value": 21800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2000",
+      "value": 13700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2001",
+      "value": 14500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2002",
+      "value": 15000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2003",
+      "value": 15500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2004",
+      "value": 16000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2005",
+      "value": 16700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2006",
+      "value": 17300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2007",
+      "value": 17700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2008",
+      "value": 17800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2009",
+      "value": 17300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2010",
+      "value": 17300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2011",
+      "value": 17300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2012",
+      "value": 17200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2013",
+      "value": 17000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2014",
+      "value": 16700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2015",
+      "value": 17100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2016",
+      "value": 17300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2017",
+      "value": 17700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2018",
+      "value": 17900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2019",
+      "value": 18200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2020",
+      "value": 17200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2021",
+      "value": 19100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2022",
+      "value": 21200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2023",
+      "value": 22300
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG1",
+      "period": "2024",
+      "value": 23400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2000",
+      "value": 14900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2001",
+      "value": 15900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2002",
+      "value": 16200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2003",
+      "value": 17000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2004",
+      "value": 17800
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2005",
+      "value": 18100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2006",
+      "value": 19000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2007",
+      "value": 19500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2008",
+      "value": 19900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2009",
+      "value": 19500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2010",
+      "value": 19600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2011",
+      "value": 19900
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2012",
+      "value": 20000
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2013",
+      "value": 19500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2014",
+      "value": 19600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2015",
+      "value": 20400
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2016",
+      "value": 20200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2017",
+      "value": 20700
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2018",
+      "value": 21100
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2019",
+      "value": 21600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2020",
+      "value": 20200
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2021",
+      "value": 22500
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2022",
+      "value": 24600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2023",
+      "value": 26600
+    },
+    {
+      "indicatorId": "gdp-per-capita-eurostat",
+      "territoryId": "ITG2",
+      "period": "2024",
+      "value": 27700
+    }
+  ]
+}

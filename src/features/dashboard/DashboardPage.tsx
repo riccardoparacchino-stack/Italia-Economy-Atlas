@@ -1,4 +1,14 @@
-import { useLayoutEffect, useState } from 'react'
+import { useEffect, useLayoutEffect, useState } from 'react'
+import * as echarts from 'echarts/core'
+import { LineChart } from 'echarts/charts'
+import {
+  GridComponent,
+  LegendComponent,
+  TooltipComponent,
+} from 'echarts/components'
+import type { EChartsOption } from 'echarts'
+import ReactEChartsCore from 'echarts-for-react/lib/core'
+import { CanvasRenderer } from 'echarts/renderers'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {
@@ -14,7 +24,19 @@ import {
   TabsList,
   TabsTrigger,
 } from '@/components/ui/tabs'
-import type { Indicator } from '../../data/model'
+import {
+  isNormalizedDataset,
+  type Indicator,
+  type NormalizedDataset,
+} from '../../data/model'
+
+echarts.use([
+  LineChart,
+  GridComponent,
+  LegendComponent,
+  TooltipComponent,
+  CanvasRenderer,
+])
 
 type IndicatorId = 'gdp' | 'employment' | 'unemployment'
 type Theme = 'light' | 'dark'
@@ -27,17 +49,18 @@ interface DashboardIndicator {
 
 const indicators: Record<IndicatorId, DashboardIndicator> = {
   gdp: {
-    label: 'GDP per capita',
+    label: 'GDP per capita (current prices)',
     indicator: {
-      id: 'gdp-per-capita-real-2020',
-      name: 'GDP per capita',
-      description: 'Gross domestic product per inhabitant, chain-linked to 2020.',
-      unit: 'euro per inhabitant',
+      id: 'gdp-per-capita-current-prices',
+      name: 'GDP per capita (current prices)',
+      description:
+        'Gross domestic product per inhabitant at current prices; annual regional estimates.',
+      unit: 'thousand euro per inhabitant',
       source: 'ISTAT',
       nativeFrequency: 'annual',
     },
     regionalNote:
-      'No observations are loaded. The recorded source has 21 territorial units, including Bolzano and Trento separately; current source coverage has not been reverified.',
+      'The official release reports 21 territorial units, with Bolzano (ITD1) and Trento (ITD2) separate. Values are nominal current-price estimates, not the chain-linked L_2020 series.',
   },
   employment: {
     label: 'Employment rate',
@@ -88,11 +111,48 @@ export function DashboardPage() {
   const [selectedIndicatorId, setSelectedIndicatorId] =
     useState<IndicatorId>('gdp')
   const [theme, setTheme] = useState<Theme>(getInitialTheme)
+  const [gdpDataset, setGdpDataset] = useState<NormalizedDataset | null>(null)
+  const [gdpLoadError, setGdpLoadError] = useState<string | null>(null)
   const selectedIndicator = indicators[selectedIndicatorId]
+  const isGdpPoc = selectedIndicatorId === 'gdp'
   const frequency =
     selectedIndicator.indicator.nativeFrequency === 'annual'
       ? 'Annual'
       : 'Quarterly'
+
+  useEffect(() => {
+    const controller = new AbortController()
+
+    async function loadGdpDataset() {
+      try {
+        const response = await fetch('/data/gdp-per-capita.json', {
+          signal: controller.signal,
+        })
+        if (!response.ok) {
+          throw new Error(`Dataset request failed: HTTP ${response.status}`)
+        }
+
+        const dataset: unknown = await response.json()
+        if (
+          !isNormalizedDataset(dataset) ||
+          dataset.indicator.id !== indicators.gdp.indicator.id
+        ) {
+          throw new Error('The GDP dataset does not match the normalized model')
+        }
+        setGdpDataset(dataset)
+      } catch (error) {
+        if (controller.signal.aborted) {
+          return
+        }
+        setGdpLoadError(
+          error instanceof Error ? error.message : 'Unknown dataset error',
+        )
+      }
+    }
+
+    void loadGdpDataset()
+    return () => controller.abort()
+  }, [])
 
   useLayoutEffect(() => {
     const root = document.documentElement
@@ -128,8 +188,17 @@ export function DashboardPage() {
           >
             {theme === 'dark' ? 'Light mode' : 'Dark mode'}
           </Button>
-          <Badge className="w-fit" variant="destructive">
-            ISTAT unavailable
+          <Badge
+            className="w-fit"
+            variant={isGdpPoc && gdpDataset ? 'secondary' : 'destructive'}
+          >
+            {isGdpPoc
+              ? gdpDataset
+                ? 'ISTAT GDP loaded'
+                : gdpLoadError
+                  ? 'ISTAT GDP unavailable'
+                  : 'Loading ISTAT GDP'
+              : 'Indicator data unavailable'}
           </Badge>
         </div>
       </header>
@@ -174,7 +243,11 @@ export function DashboardPage() {
           <TabsContent className="pt-6" value={selectedIndicatorId}>
             <DashboardSections
               frequency={frequency}
+              gdpDataset={isGdpPoc ? gdpDataset : null}
+              gdpLoadError={isGdpPoc ? gdpLoadError : null}
+              isGdpPoc={isGdpPoc}
               selectedIndicator={selectedIndicator}
+              theme={theme}
             />
           </TabsContent>
         </Tabs>
@@ -185,28 +258,62 @@ export function DashboardPage() {
 
 function DashboardSections({
   frequency,
+  gdpDataset,
+  gdpLoadError,
+  isGdpPoc,
   selectedIndicator,
+  theme,
 }: {
   frequency: string
+  gdpDataset: NormalizedDataset | null
+  gdpLoadError: string | null
+  isGdpPoc: boolean
   selectedIndicator: DashboardIndicator
+  theme: Theme
 }) {
+  const nationalLatest = gdpDataset?.observations.find(
+    (observation) =>
+      observation.territoryId === 'IT' && observation.period === '2024',
+  )
+  const nationalPrevious = gdpDataset?.observations.find(
+    (observation) =>
+      observation.territoryId === 'IT' && observation.period === '2023',
+  )
+  const latestChange =
+    nationalLatest && nationalPrevious
+      ? ((nationalLatest.value / nationalPrevious.value - 1) * 100).toFixed(1)
+      : null
   const kpis = [
     {
       label: 'Latest value',
-      value: '—',
-      detail: `Unit: ${selectedIndicator.indicator.unit}`,
+      value:
+        isGdpPoc && nationalLatest
+          ? formatNumber(nationalLatest.value)
+          : isGdpPoc && !gdpLoadError
+            ? 'Loading'
+            : '—',
+      detail: isGdpPoc
+        ? `Italy · ${selectedIndicator.indicator.unit}`
+        : `Unit: ${selectedIndicator.indicator.unit}`,
     },
     {
       label: 'Latest period',
-      value: 'Unavailable',
-      detail: `Expected frequency: ${frequency.toLowerCase()}`,
+      value: isGdpPoc && nationalLatest ? '2024' : 'Unavailable',
+      detail: isGdpPoc
+        ? '2024 is preliminary in this release.'
+        : `Expected frequency: ${frequency.toLowerCase()}`,
     },
     {
       label: 'Change from prior period',
-      value: '—',
-      detail: 'Not calculated without verified observations.',
+      value: isGdpPoc && latestChange ? `${latestChange}%` : '—',
+      detail: isGdpPoc
+        ? 'Nominal change from 2023; not volume-adjusted.'
+        : 'Not calculated without verified observations.',
     },
   ]
+  const chartOption = gdpDataset
+    ? createGdpChartOption(gdpDataset, theme)
+    : null
 
   return (
     <div className="space-y-8">
@@ -216,8 +323,13 @@ function DashboardSections({
             Key indicators
           </h2>
           <p className="text-sm text-muted-foreground">
-            ISTAT data is currently unavailable. No observations or production
-            values are displayed.
+            {isGdpPoc
+              ? gdpDataset
+                ? 'Official ISTAT observations are loaded for Italy and 21 regional or autonomous-province units.'
+                : gdpLoadError
+                  ? `The normalized ISTAT dataset could not be loaded: ${gdpLoadError}`
+                  : 'Loading the normalized ISTAT GDP dataset.'
+              : 'ISTAT data is not loaded for this indicator. No observations or production values are displayed.'}
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -233,7 +345,9 @@ function DashboardSections({
                   {kpi.value}
                 </p>
                 <p className="text-sm text-muted-foreground">{kpi.detail}</p>
-                <Badge variant="secondary">Unavailable</Badge>
+                <Badge variant="secondary">
+                  {isGdpPoc && gdpDataset ? 'Verified source' : 'Unavailable'}
+                </Badge>
               </CardContent>
             </Card>
           ))}
@@ -250,19 +364,28 @@ function DashboardSections({
               Regional comparison
             </h2>
             <p className="text-sm text-muted-foreground">
-              Territory-level values are withheld until verified observations
-              are available.
+              {isGdpPoc && gdpDataset
+                ? 'Select territories in the chart legend to compare their historical series.'
+                : 'Territory-level values are withheld until verified observations are available.'}
             </p>
           </div>
           <Card>
             <CardHeader>
               <CardTitle>
-                <h3 className="text-base font-medium">No regional data</h3>
+                <h3 className="text-base font-medium">
+                  {isGdpPoc ? 'Territorial coverage' : 'No regional data'}
+                </h3>
               </CardTitle>
-              <CardDescription>{selectedIndicator.regionalNote}</CardDescription>
+              <CardDescription>
+                {selectedIndicator.regionalNote}
+              </CardDescription>
             </CardHeader>
             <CardContent>
-              <Badge variant="secondary">No observations</Badge>
+              <Badge variant="secondary">
+                {isGdpPoc && gdpDataset
+                  ? `${gdpDataset.territories.filter((territory) => territory.level !== 'country').length} territories`
+                  : 'No observations'}
+              </Badge>
             </CardContent>
           </Card>
         </section>
@@ -276,22 +399,41 @@ function DashboardSections({
               Historical trend
             </h2>
             <p className="text-sm text-muted-foreground">
-              A chart will appear only after verified historical data is loaded.
+              {isGdpPoc && gdpDataset
+                ? 'Annual observations from the official 2022–2024 release.'
+                : 'A chart will appear only after verified historical data is loaded.'}
             </p>
           </div>
           <Card className="h-full">
             <CardHeader>
               <CardTitle>
-                <h3 className="text-base font-medium">Trend unavailable</h3>
+                <h3 className="text-base font-medium">
+                  {isGdpPoc && gdpDataset
+                    ? 'Regional GDP per inhabitant'
+                    : 'Trend unavailable'}
+                </h3>
               </CardTitle>
               <CardDescription>
-                No verified time series is available for{' '}
-                {selectedIndicator.indicator.name.toLowerCase()}. No chart or
-                sample values are displayed.
+                {isGdpPoc && gdpDataset
+                  ? 'Current-price estimates, thousand euro per inhabitant. Use the legend to compare territories.'
+                  : gdpLoadError && isGdpPoc
+                    ? gdpLoadError
+                    : `No verified time series is available for ${selectedIndicator.indicator.name.toLowerCase()}.`}
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <Badge variant="secondary">No observations</Badge>
+              {chartOption ? (
+                <ReactEChartsCore
+                  aria-label="Regional GDP per inhabitant from 2022 to 2024"
+                  echarts={echarts}
+                  option={chartOption}
+                  style={{ height: 420, width: '100%' }}
+                />
+              ) : (
+                <Badge variant="secondary">
+                  {gdpLoadError && isGdpPoc ? 'Dataset unavailable' : 'No observations'}
+                </Badge>
+              )}
             </CardContent>
           </Card>
         </section>
@@ -306,7 +448,9 @@ function DashboardSections({
             Source and update
           </h2>
           <p className="text-sm text-muted-foreground">
-            Provenance is shown separately from the unavailable data values.
+            {gdpDataset
+              ? 'Source, publication edition, retrieval date, and limitations.'
+              : 'No dataset has been retrieved for this indicator.'}
           </p>
         </div>
         <Card>
@@ -314,34 +458,129 @@ function DashboardSections({
             <dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               <MetadataItem
                 label="Source"
-                value={selectedIndicator.indicator.source}
+                value={
+                  gdpDataset?.metadata.source ??
+                  selectedIndicator.indicator.source
+                }
               />
               <MetadataItem
                 label="Indicator"
                 value={selectedIndicator.indicator.name}
               />
               <MetadataItem
-                label="Last successful update"
-                value="Not available"
+                label={gdpDataset ? 'Source edition' : 'Last successful update'}
+                value={gdpDataset?.metadata.edition ?? 'Not available'}
               />
               <div className="space-y-1">
                 <dt className="text-sm text-muted-foreground">
-                  Latest source check
+                  {gdpDataset ? 'Retrieved' : 'Latest source check'}
                 </dt>
                 <dd className="font-medium">
-                  <time dateTime="2026-12-01">1 December 2026</time>
+                  {gdpDataset ? (
+                    <time dateTime={gdpDataset.metadata.retrievedAt}>
+                      {gdpDataset.metadata.retrievedAt}
+                    </time>
+                  ) : (
+                    'Not available'
+                  )}
                 </dd>
               </div>
             </dl>
-            <p className="text-sm text-muted-foreground">
-              No dataset has been retrieved. The latest ISTAT verification
-              attempt could not access the source endpoints.
-            </p>
+            {gdpDataset ? (
+              <div className="space-y-2 text-sm text-muted-foreground">
+                <p>
+                  <a
+                    className="underline underline-offset-4"
+                    href={gdpDataset.metadata.sourceUrl}
+                    rel="noreferrer"
+                    target="_blank"
+                  >
+                    Download the official ISTAT workbook
+                  </a>
+                  {' · '}
+                  <a
+                    className="underline underline-offset-4"
+                    href="https://www.istat.it/comunicato-stampa/conti-economici-territoriali-2022-2024/"
+                    rel="noreferrer"
+                    target="_blank"
+                  >
+                    Release notes and methodology
+                  </a>
+                </p>
+                {gdpDataset.metadata.methodologicalNotes.map((note) => (
+                  <p key={note}>{note}</p>
+                ))}
+              </div>
+            ) : (
+              <p className="text-sm text-muted-foreground">
+                No dataset has been retrieved for this indicator.
+              </p>
+            )}
           </CardContent>
         </Card>
       </section>
     </div>
   )
+}
+
+function createGdpChartOption(
+  dataset: NormalizedDataset,
+  theme: Theme,
+): EChartsOption {
+  const territories = dataset.territories.filter(
+    (territory) => territory.level !== 'country',
+  )
+  const periods = [
+    ...new Set(dataset.observations.map((observation) => observation.period)),
+  ].sort()
+  const values = new Map(
+    dataset.observations.map((observation) => [
+      `${observation.territoryId}:${observation.period}`,
+      observation.value,
+    ]),
+  )
+  const selected = Object.fromEntries(
+    territories.map((territory) => [
+      territory.name,
+      territory.id === 'ITC1' || territory.id === 'ITC4',
+    ]),
+  )
+
+  return {
+    textStyle: {
+      color: theme === 'dark' ? '#e5e7eb' : '#374151',
+    },
+    tooltip: { trigger: 'axis' },
+    legend: {
+      type: 'scroll',
+      top: 0,
+      selected,
+    },
+    grid: { left: 64, right: 24, top: 56, bottom: 40 },
+    xAxis: {
+      type: 'category',
+      name: 'Year',
+      data: periods,
+    },
+    yAxis: {
+      type: 'value',
+      name: 'Thousand euro / inhabitant',
+    },
+    series: territories.map((territory) => ({
+      name: territory.name,
+      type: 'line',
+      data: periods.map(
+        (period) => values.get(`${territory.id}:${period}`) ?? null,
+      ),
+      showSymbol: true,
+    })),
+  }
+}
+
+function formatNumber(value: number) {
+  return new Intl.NumberFormat('en-GB', {
+    maximumFractionDigits: 2,
+  }).format(value)
 }
 
 function MetadataItem({ label, value }: { label: string; value: string }) {
