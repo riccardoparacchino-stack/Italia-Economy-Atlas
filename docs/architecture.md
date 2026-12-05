@@ -89,13 +89,12 @@ gates, not assumptions that data can already be automated. See
 
 ## UI foundation
 
-The UI uses shadcn/ui preset `b5r8wJ8GP2` with Tailwind CSS v4. The dashboard
-reuses shadcn Button, Card, Tabs, and Badge primitives. `components.json`
-records the preset and component aliases; `@/` resolves to `src/`. Theme
-variables and Tailwind theme mappings live in `src/styles.css`; the header
-toggle applies the `.dark` class to the document root and persists the
-selection in browser storage. Additional components can be added with
-`npx shadcn@latest add <component>` and placed in `src/components/ui/`.
+The dashboard uses shadcn Button, Card, Tabs, and Badge; the other initialized
+primitives are available for future features and are not composed into the
+dashboard automatically. `components.json` records the preset and aliases;
+`src/styles.css` owns theme variables and Tailwind mappings. Component
+inventory, placement rules, and the registry exception are documented in the
+[UI design system](ui/design-system.md).
 
 ## Runtime
 

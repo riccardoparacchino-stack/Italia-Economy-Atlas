@@ -24,7 +24,7 @@
 - Treat `docs/data-sources.md` as the authoritative source-selection document.
 - Do not add an upstream provider or assume regional coverage from a territorial code list.
 - Preserve source frequency and edition/valuation selections; do not normalize periods or mix incompatible series.
-- Do not combine chain-linked and current-price GDP. The documented MVP default is GDP `L_2020`; `V` is current prices.
+- Do not combine chain-linked and current-price GDP. The current dashboard uses Eurostat `nama_10r_2gdp` at current market prices; keep it separate from the ISTAT workbook and any future ISTAT `L_2020` volume series. Prefer `L_2020` only for an explicitly selected real-GDP comparison.
 - National seasonally adjusted labor rates and regional unemployment data are not directly interchangeable.
 - Employment 15-64 has verified national coverage only. Do not describe regional coverage as verified without live observations for the selected regions.
 - Regional unemployment data may use old ISTAT territorial codes, including separate Bolzano `ITD1` and Trento `ITD2`. Do not silently merge or relabel territories.

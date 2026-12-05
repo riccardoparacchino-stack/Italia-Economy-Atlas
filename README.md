@@ -21,6 +21,14 @@ npm run dev
 
 Open the local URL printed by Vite.
 
+## GitHub Pages
+
+The site is built and deployed from `main` by
+`.github/workflows/deploy-pages.yml`. The workflow uses the repository path as
+Vite's base URL; the static app's Dashboard and Projects navigation uses hash
+URLs so refreshes work on GitHub Pages. Enable GitHub Actions as the Pages
+publishing source under **Settings → Pages**.
+
 ## Validation
 
 ```bash
@@ -65,21 +73,26 @@ are in [`docs/data-sources.md`](docs/data-sources.md).
 
 ## UI foundation
 
-The UI foundation uses shadcn/ui with preset `b5r8wJ8GP2`, Tailwind CSS v4,
+The UI foundation uses shadcn/ui with the `base-rhea` style and `mist` base
+color, Tailwind CSS v4,
 and centralized theme variables in `src/styles.css`. Preset configuration and
 component aliases are in `components.json`; the `@/` alias resolves to `src/`.
-The header theme toggle follows the system preference initially and remembers
-an explicit light/dark choice in browser storage. ECharts remains the
-visualization library.
+The existing indicator dashboard's theme toggle follows the system preference
+initially and remembers an explicit light/dark choice in browser storage.
+ECharts remains the visualization library. The installable standard shadcn registry components
+are initialized locally in `src/components/ui/`; the dashboard uses only the
+primitives needed by its current features. Blocks and page compositions remain
+feature-driven. See the [UI design system](docs/ui/design-system.md) for the
+component boundaries and the registry exception.
 
-Add shadcn components only when a feature needs them:
+Add future registry items only when a feature needs them:
 
 ```bash
 npx shadcn@latest add button
 ```
 
-Generated components belong in `src/components/ui/`. Use the shared `cn`
-helper from `@/lib/utils` when composing component classes.
+Use the shared `cn` helper from `@/lib/utils` when composing component
+classes.
 
 ## Project layout
 
@@ -92,12 +105,15 @@ scripts/         Node.js source retrieval, transformation, and validation
 docs/            project documentation
 ```
 
-The dashboard shell includes an indicator selector, KPI cards, regional
-comparison and trend sections, and source/update metadata. GDP per capita is
-the only working dashboard data flow; employment and unemployment remain
-unimplemented. The planned extension covers Italian collective agreement
-minima (CCNL), consumer-price inflation and illustrative gross-to-net
-pay/purchasing-power scenarios. A manually curated C3/FOI fixture and
+The current app shell is a focused adaptation of shadcn's `dashboard-01`
+layout: it exposes empty Dashboard and Projects pages plus an empty Documents
+section. The earlier indicator dashboard remains in the codebase but is not
+mounted while the new screens are being built. That earlier dashboard includes
+an indicator selector, KPI cards, regional comparison and trend sections, and
+source/update metadata. GDP per capita is the only working dashboard data flow;
+employment and unemployment remain unimplemented. The planned extension covers
+Italian collective agreement minima (CCNL), consumer-price inflation and
+illustrative gross-to-net pay/purchasing-power scenarios. A manually curated C3/FOI fixture and
 standalone validator now support source and schema checks; no wage source
 pipeline, calculation engine or wage dashboard is implemented. A separate
 F012 cooperative fixture and standalone validator cover only three

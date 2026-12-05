@@ -39,18 +39,17 @@ the territories listed or the source's overall period constraint.
 
 ## MVP selections and source limits
 
-- **GDP per capita:** the preferred volume series remains chain-linked
-  `L_2020`, in euros per inhabitant, with annual periods. Keep valuation in
-  the indicator definition and edition in metadata; do not combine it with
-  current-price `V`. The first POC dataset is the separate official
-  current-price workbook series, in thousand euro per inhabitant, for
-  2022–2024. The table covers 21 source units, including separate Bolzano
-  (`ITD1`) and Trento (`ITD2`), and provides no Trentino-Alto Adige aggregate.
-  The workbook labels are mapped to the verified ISTAT codes; no modern
-  territory remapping or 20-region aggregation is implied. The separate
-  Eurostat API dataset uses Eurostat's own NUTS 2 codes and euro-per-inhabitant
-  unit; retain it as its own dataset and do not merge its observations with
-  the ISTAT workbook.
+- **GDP per capita:** the dashboard uses Eurostat `nama_10r_2gdp`, an annual
+  current-market-price series for Italy and 21 NUTS 2 units, in euros per
+  inhabitant. Keep it separate from ISTAT's official 2022–2024 workbook, which
+  reports current-price values in thousand euro per inhabitant for 21 source
+  units, including separate Bolzano (`ITD1`) and Trento (`ITD2`), with no
+  Trentino-Alto Adige aggregate. The workbook labels map to verified ISTAT
+  codes; no modern territory remapping or 20-region aggregation is implied.
+  For a future real-GDP view, use ISTAT chain-linked `L_2020` only after
+  verifying its current availability and edition. Do not mix it with
+  current-price series. Eurostat and ISTAT retain their own codes, units,
+  observations and metadata; do not merge them.
 - **Employment rate, ages 15–64:** use the quarterly, seasonally adjusted
   national flow. The verified flow has national and macro-area codes, not a
   verified rate for all 20 regions. Regional employment counts are not a

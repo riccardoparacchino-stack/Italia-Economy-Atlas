@@ -1,7 +1,7 @@
-import { DashboardPage } from './features/dashboard/DashboardPage'
+import { WorkspacePage } from './features/workspace/WorkspacePage'
 
 function App() {
-  return <DashboardPage />
+  return <WorkspacePage />
 }
 
 export default App

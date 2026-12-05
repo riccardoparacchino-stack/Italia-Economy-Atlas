@@ -118,189 +118,42 @@ are in [`docs/calculation-methodology.md`](docs/calculation-methodology.md).
 
 ### Source-validation checkpoint — sample verified
 
-FIM-CISL's June 2023 table records the Federmeccanica–Assistal CCNL C3
-(former level 5) contractual minimum at **€1,993.04 gross per month** from
-1 June 2023. The joint signatories' June 2024 release records a
-**€137.52/month** increase effective 1 June 2024; adding that documented
-increase gives **€2,130.56 gross per month** for the same contractual
-minimum. Preserve this arithmetic as derived provenance. These are
-contractual minima, not actual worker salaries. The increase's 6.9% basis is
-IPCA-NEI, not FOI.
+The manually reviewed C011/FOI fixture is limited to two effective dates; its
+June 2024 minimum is derived from the prior minimum and published adjustment.
+The matching FOI observations share the 2015 base, but the 2026 ECOICOP v2
+break prevents extending this comparison across the base change with the
+linking coefficient alone. Values, provenance and source limitations are
+maintained in [`docs/data-sources.md`](docs/data-sources.md) and
+[`docs/data-model-contracts.md`](docs/data-model-contracts.md). The exact CNEL
+record and broader wage history remain open.
 
-The matching ISTAT FOI-excluding-tobacco observations are **118.6** for June
-2023 and **119.5** for June 2024, both base 2015=100. ISTAT changed the FOI
-base to 2025=100 from January 2026 and publishes a 1.214 linking coefficient
-to the 2015 base. However, the ECOICOP v2 change creates a series-continuity
-break; the coefficient alone is not a historical backcast. Keep the two
-sample observations within their common 2015-base series and do not bridge
-through 2026 until ISTAT's 1996–2025 reconstruction or a specific official
-bridge method is available.
-
-The CNEL historical workbook lists this agreement family under code C011;
-the exact CNEL record for the 5 February 2021 version and a wider historical
-wage table remain open.
-
-**Completed implementation step:** add a narrowly scoped, manually curated
-static JSON fixture containing the two C3 minimum levels, the documented
-adjustment, and the June 2024 FOI observation; add a focused validator and
-tests for required fields, provenance, units, effective dates, derived-value
-consistency and the no-interpolation/no-extrapolation boundary. The fixture
-remains separate from GDP and is not loaded by the dashboard.
+**Completed:** the isolated C3/FOI fixture and validator record this bounded
+sample. They are separate from GDP and are not loaded by the dashboard.
 
 ### CCNL historical coverage audit — completed 1 December 2026
 
-The five-contract audit in [`docs/data-sources.md`](docs/data-sources.md)
-classifies C011 as **B**, A011 as **B**, H011 as **A**, I100 as **B**, and
-F012 as **A**. A means dated table values are directly available to verify for
-the cited periods, not that the whole contract history is complete. B marks
-partial coverage, unresolved versions, or additional geographic/classification
-dimensions. No automated extraction was tested for any contract.
+The source audit rates the five contract families C011 **B**, A011 **B**,
+H011 **A**, I100 **B**, and F012 **A**. These ratings apply only to the tested
+periods; they do not mean complete historical coverage. The detailed evidence
+matrix and rating definitions are maintained in
+[`docs/data-sources.md`](docs/data-sources.md). No automated extraction was
+tested.
 
-**Recommended next CCNL: F012, construction industry/cooperatives.** The
-manual validation has now confirmed one bounded scope: **Edilizia Cooperative,
-level I / parameter 100**, with Fillea tables effective 1 February 2025,
-1 March 2026 and 1 March 2027. The signed 21 February 2025 agreement and
-Legacoop confirmation establish that the renewal is final; Fillea's index
-still carries a stale “ipotesi” label and 29 January date. The CNEL-derived
-record identifies F012, deposit date 10 March 2025, effective date
-1 February 2025 and expiry 30 June 2028. Direct CNEL archive retrieval returned
-HTTP 403, so record metadata was cross-checked through a CNEL-derived listing
-and the signed agreement.
-
-For cooperative level I / parameter 100, Fillea's PDF gives monthly totals
-(excluding the territorial sector allowance, ITA) of €1,609.27 from
-1 February 2025, €1,659.27 from 1 March 2026 and €1,709.27 from
-1 March 2027. The underlying components and source limitations are documented
-in [docs/data-sources.md](docs/data-sources.md). Do not combine these values
-with the industry schedule or local supplements. The signed agreement contains
-a level VIII row absent from Fillea's summary PDF; the selected level I values
-match.
-
-H011 remains the simpler alternative for extraction because Confcommercio
-publishes HTML tables, but its verified period is shorter. C011 remains only
-a two-date C3 sample; I100 has a 2018 table and current 2026 image tables but
-no verified intervening schedule; A011 has national agreements and adjustments
-but local CPL wage-setting and incomplete class-by-date values. The linked-code
-date ranges in CNEL workbooks are not wage-table coverage.
-
-**Completed bounded implementation:** a separate static F012 cooperative
-fixture now records level I / parameter 100 for the three validated effective
-dates, including base pay, contingency, EDR, monthly total, hourly rate and
-source provenance. Its dedicated dependency-free validator and Node tests
-enforce the exact dates, values, arithmetic, source IDs, and exclusion of ITA,
-actual salaries, interpolation and extrapolation. Run
-`npm run data:validate:f012` and `npm run test:f012`. The fixture is not
-loaded by the dashboard and does not alter GDP or the existing C011/FOI sample.
-
-### F012 cooperative 2018–2023 historical audit — completed
-
-The evidence matrix in
-[`docs/data-sources.md`](docs/data-sources.md) shows that 2018, 2019 and 2020
-are directly comparable component tables for cooperative level I, with minimum
-base pay, contingency, EDR, monthly total and hourly rate. The Fillea index
-links only one 2022/2023 PDF for both 2022-03-01 and 2023-07-01; it is a
-“nuovi minimi” parameter table, not a component table. Directly verified
-2022/2023 values are the level-I / parameter-100 base-minimum increases:
-€965.21 from 2022-03-01 and €1,005.21 from 2023-07-01. Contingency, EDR,
-component-based monthly total and hourly rate are unavailable in that
-presentation. No 2024 cooperative wage observation was identified.
-
-The 2025–2027 fixture resumes a component-based presentation: €1,085.21,
-€1,135.21 and €1,185.21 base pay, with contingency €513.73 and EDR €10.33
-at all three dates, excluding ITA. It therefore does not have a verified
-2024 bridge or a 2022/2023 contingency/EDR/total series. The stable
-same-date base-pay sequence is direct only for selected observations:
-€878.21 (2018), €888.21 (2019), €913.21 (2020), €965.21 (2022),
-€1,005.21 (2023) and €1,085.21 (2025), but 2021 and 2024 observations remain
-missing and the 2022/2023 PDF does not supply the full components.
-
-**Recommendation: NO-GO** for extending the existing F012 component fixture
-with 2018–2023 without a separate, documented data type or verified
-component-table source. The current 2025–2027 fixture is valid as a bounded
-three-date component sample. A **CONDITIONAL GO** would require a distinct
-“base-minimum only” series and should not claim one continuous component or
-gross-total series.
-
-**Minimum evidence required before implementation:**
-
-1. The separate F012 cooperative agreement texts for 2018, 2022 and 2025,
-   with the exact level-I / parameter-100 definitions and effective clauses.
-2. Component-based cooperative wage tables for 2022-03-01 and 2023-07-01,
-   or an authoritative component reconciliation showing the exact relationship
-   between “nuovi minimi” and base pay, contingency, EDR and monthly total.
-3. A verified 2024- or 2025-pre-February observation, as applicable, and
-   confirmation that no renewal took effect with a different date in between.
-4. One authoritative statement of hourly working-time/convention continuity
-   across 2018–2025 and confirmation of what the published hourly rates include.
-5. A complete local ITA/EVR scope decision, including whether any are national
-   or territorial and whether they are intentionally excluded.
-
-Until these gates are met, keep 2018–2023 out of the existing component
-fixture. Do not interpolate or use the 2022 increase to fill 2021/2024 or
-derive undocumented contingency/EDR totals. PDF extraction automation remains
-untested; no general CNEL feed should be started before manual evidence gates
-are met.
-
-### F012 cooperative 2023–2025 continuity audit — completed
-
-The 2023 “nuovi minimi” presentation and the 2025 component table do not
-establish a complete historical bridge. The 2023-07-01 level-I / parameter-100
-value of €1,005.21 is directly verified. The 2025 economic agreement directly
-verifies an €80.00 parameter-100 first tranche effective 2025-02-01, and the
-2025 component table directly verifies base pay €1,085.21, contingency
-€513.73, EDR €10.33, monthly total €1,609.27 excluding ITA and hourly rate
-€9.30.
-
-The arithmetic €1,005.21 + €80.00 = €1,085.21 is consistent, but it is only
-a **derived base-pay reconciliation**. The 2023 PDF does not label its
-“nuovi minimi” value as a minimum base-pay component or supply contingency,
-EDR, monthly total or hourly rate. No separate 2024 cooperative wage table or
-adjustment was found in the official Fillea, Legacoop or ANCE sources checked.
-The agreement-signature date 2025-02-21 is distinct from the 2025-02-01
-economic effective date and should not be substituted for it.
-
-**Reliability decision: NO-GO** for connecting 2018/2022/2023 historical
-components to the 2025–2027 component fixture as one continuous series.
-The existing 2025–2027 sample remains unchanged. A **CONDITIONAL GO** is
-possible only for a separately labelled parameter-100 base-minimum series
-after official reconciliation proves that €1,005.21 and €1,085.21 use the
-same base-pay convention. It would not become a component or gross-total series.
-
-**Minimum additional evidence before implementation:**
-
-1. A component-based F012 cooperative 2023 table or the 2023 agreement text
-   defining the “nuovi minimi” value and its relation to base pay.
-2. An official 2024 cooperative wage table or adjustment, or a signatory
-   document confirming no separate 2024 economic change.
-3. The complete 2022 agreement and 2025 renewal text establishing level I /
-   parameter 100 equivalence and the scope of each increase.
-4. The 2023 and 2025 contingency/EDR, monthly-total and hourly conventions,
-   including working-time assumptions.
-5. An ITA/EVR and territorial/local-supplement reconciliation, so excluded
-   amounts are not silently inferred.
-
-Do not fill 2024 or 2023 component fields through interpolation or an
-unverified carry-forward of 2025 values.
+**Recommended bounded scope: F012 Edilizia Cooperative, level I / parameter
+100.** A separate fixture validates the 2025–2027 component tables and is not
+loaded by the dashboard. The source audit finds no verified 2024 observation;
+the 2022–2023 table lacks full component totals, and the 2023–2025 arithmetic
+reconciliation establishes base pay only. Therefore, extending the component
+fixture into a continuous historical series remains **NO-GO**. Detailed dates,
+values, provenance, and evidence gates stay in the source audit.
 
 ### Phase A — Source feasibility and provenance — Partial
 
-- **Completed:** audit five CNEL contract families and classify the accessible
-  historical wage evidence (C011 B, A011 B, H011 A, I100 B, F012 A). Manually
-  validate F012 cooperative level I / parameter 100 for the three effective
-  dates 2025-02-01, 2026-03-01 and 2027-03-01. The 2025 renewal is final;
-  its exact agreement identity is corroborated by the signed text and a
-  CNEL-derived public record, while direct CNEL-host retrieval returned 403.
-  Complete the 2018–2023 cooperative evidence audit: 2018–2020 component
-  tables are verified, while the 2022/2023 PDF is a parameter-based “nuovi
-  minimi” presentation with missing components and no 2024 observation. Keep
-  2018–2023 out of the component fixture: NO-GO pending the evidence gates
-  documented in this section. The 2023–2025 continuity audit is also NO-GO:
-  base-pay values reconcile only as a derived arithmetic step, while 2024
-  observations and the 2023 component structure remain missing.
-- **Sample verified:** C3 minimums effective June 2023 and June 2024 are
-  documented from FIM-CISL materials; the latter is derived from the prior
-  minimum plus the reported tranche. The exact CNEL version record and wider
-  wage history remain open.
+- **Completed:** the five-family coverage audit and bounded F012 validation
+  are recorded in the source audit. No general CNEL feed or automatic PDF
+  extraction is ready.
+- **Sample verified:** the C011/FOI sample is bounded; its exact CNEL version
+  and wider wage history remain open.
 - Confirm archive records, source document access, rights/terms, version
   history, wage-table components and effective dates. Do not proceed to a
   general automated CNEL feed unless a stable bulk source and schema are
@@ -375,16 +228,8 @@ unverified carry-forward of 2025 values.
 - Track deployment/update timestamps and display source vintages, rule versions,
   limitations and model assumptions.
 
-**Current status:** the C011 two-date minimum sample and June 2024 FOI
-observation remain source-verified, with the 2024 minimum explicitly derived.
-The separate F012 cooperative level-I sample covers three published dates
-(2025–2027) and has a dedicated fixture validator and focused Node tests.
-Neither sample has an automated source refresh; PDF extraction is untested.
-The F012 2018–2023 component history has a NO-GO extension decision, and the
-F012 2023–2025 component bridge also has a NO-GO decision. Missing 2024
-components, 2023 component reconciliation and exact classification/effective
-transitions remain open. Direct CNEL archive retrieval, the exact C011 CNEL
-version, repeatable FOI refresh and cross-2026 FOI continuity also remain open.
-No CCNL/FOI, MEF tax-rule or INPS contribution pipeline, wage model
-implementation, calculation engine or dashboard integration exists. Existing
-GDP data and pipelines remain unchanged.
+**Current status:** the C011/FOI and F012 fixtures are bounded, manually
+curated samples; neither has an automated source refresh. No production CCNL,
+FOI, tax-rule or contribution pipeline, calculation engine, or wage dashboard
+exists. The source and continuity gates above remain open; GDP data and
+pipelines are unchanged.

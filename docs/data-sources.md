@@ -253,7 +253,7 @@ The dataflow name is **per capita values**, and ISTAT labels the selected aggreg
 - `L_2020`: volume/real series with 2020 as the reference year. It removes the inflation/current-price component and is preferable for comparing living standards over time or for ranking regions over several years.
 - `V`: current-price/nominal series. It reflects both real production changes and price changes and is preferable only for a nominal-current-euro view.
 
-**Recommendation:** use `L_2020` for the MVP, because the dashboard's most useful default is a cross-year real comparison. Keep `V` available as a clearly labelled nominal alternative only if a product requirement is identified. Do not compare or combine raw `L_2020` and `V` values.
+**Methodological preference:** use `L_2020` for an explicitly selected real-GDP comparison across years. The current dashboard instead uses Eurostat `nama_10r_2gdp` at current market prices because the ISTAT SDMX endpoint was unavailable in the audit run; do not describe that series as real GDP. Keep Eurostat, the ISTAT workbook, and any future ISTAT `L_2020` series separate, and never compare or combine their raw values as one series.
 
 National and regional observations use the same dataflow, DSD, aggregate, valuation and annual frequency; therefore they share the same national-accounts definition.
 
