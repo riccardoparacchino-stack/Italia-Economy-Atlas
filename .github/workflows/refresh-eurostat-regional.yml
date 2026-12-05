@@ -1,0 +1,47 @@
+name: Refresh Eurostat regional benchmarks
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 1 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: eurostat-regional-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh static Eurostat datasets
+        run: npm run data:refresh:eurostat:regional
+
+      - name: Open or update data review pull request
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          base: main
+          branch: codex/eurostat-regional-refresh
+          delete-branch: true
+          commit-message: "chore(data): refresh Eurostat regional benchmarks"
+          title: "Refresh Eurostat regional benchmarks"
+          body: |
+            Automated refresh of the static Italian NUTS 2 and EU27 NUTS 1 Eurostat benchmark datasets (NUTS 2024).
+
+            Please review source update timestamps, periods, territory coverage, missing values, geographic edition, and methodological notes before merging. Household income and employee compensation are separate indicators; neither is an individual net-salary estimate.

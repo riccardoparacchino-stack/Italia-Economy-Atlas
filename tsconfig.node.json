@@ -16,6 +16,7 @@
   "include": [
     "vite.config.ts",
     "scripts/fetch-eurostat-gdp.mjs",
+    "scripts/fetch-eurostat-regional-benchmarks.mjs",
     "scripts/ccnl-foi-validator.mjs",
     "scripts/validate-ccnl-foi-sample.mjs"
   ]

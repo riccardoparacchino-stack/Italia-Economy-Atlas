@@ -34,6 +34,7 @@ publishing source under **Settings → Pages**.
 ```bash
 npm run data:refresh
 npm run data:refresh:eurostat
+npm run data:refresh:eurostat:regional
 npm run data:validate:ccnl-foi
 npm run test:ccnl-foi
 npm run data:validate:f012
@@ -55,6 +56,18 @@ territories for 2000–2024 and is the dashboard's primary GDP source. It remain
 separate from the ISTAT workbook dataset; observations are never combined.
 Source and coverage limits are displayed in the dashboard and documented in
 [`docs/data-sources.md`](docs/data-sources.md).
+
+`npm run data:refresh:eurostat:regional` refreshes separate static Eurostat
+datasets for net disposable household income per inhabitant
+(`nama_10r_2hhinc`) and compensation per employee (`nama_10r_2lp10`). It keeps
+Italy's 21 NUTS 2 units and adds the EU27's 92 NUTS 1 macroregions under NUTS
+2024. The Italian files are complete through 2024 for household income and
+2023 for compensation. The EU files are complete through 2023 for both
+indicators; earlier missing observations remain omitted. Compensation includes
+employer social contributions and is not an individual gross or net salary.
+The files are not loaded by the UI. The `Refresh Eurostat regional benchmarks`
+workflow can be started manually and also checks monthly; it opens or updates a
+review pull request only when source or normalized data changes.
 
 `npm run data:validate:ccnl-foi` validates the manually curated
 `public/data/ccnl-foi-sample.json`; `npm run test:ccnl-foi` runs focused
@@ -113,14 +126,13 @@ that compares a selected territory's latest available GDP-per-capita value
 (currently 2024) with Italy's national value and reports its position among the
 21 Eurostat territorial units. This is a GDP comparison POC, not a wage
 calculation. Employment and unemployment remain unimplemented. The planned
-wage extension covers Italian collective
-agreement minima (CCNL), consumer-price inflation and illustrative
-gross-to-net pay/purchasing-power scenarios. A manually curated C3/FOI fixture
-and standalone validator support source and schema checks; no wage source
-pipeline, wage calculation engine or wage dashboard is implemented. A separate
-F012 cooperative fixture and standalone validator cover only three
-2025–2027 component-table observations. Neither fixture is consumed by the
-dashboard or Projects POC.
+wage extension covers Italian collective agreement minima (CCNL), consumer-
+price inflation and illustrative gross-to-net pay/purchasing-power scenarios.
+A manually curated C3/FOI fixture and an F012 cooperative fixture have
+standalone validators, but there is no automated CCNL/FOI source refresh, wage
+calculation engine or wage dashboard. The Eurostat regional benchmark refresh
+is separate and does not estimate an individual's salary. Neither fixture is
+consumed by the dashboard or Projects POC.
 
 The extension retains Vite + React + TypeScript and the static JSON pipeline.
 Source retrieval and normalization belong in scripts; browser code remains a

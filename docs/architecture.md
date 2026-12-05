@@ -18,7 +18,11 @@ Eurostat API retrieval scripts produce separate normalized GDP datasets; the
 Dashboard and Projects POC consume the Eurostat dataset. Employment and
 unemployment remain unimplemented. CCNL, inflation, fiscal and contribution
 models described in the linked documents are planned wage extensions, not
-existing application functionality. One manually curated C3/FOI sample and a
+existing application functionality. Separate Eurostat household-income and
+employee-compensation datasets are also refreshed into `public/data/`, but
+remain unconsumed by the UI. These include Italian NUTS 2 data and EU27 NUTS 1
+macroregional data under NUTS 2024; they do not implement a salary calculator. One
+manually curated C3/FOI sample and a
 standalone validator exist for source/schema validation; neither the Dashboard
 nor Projects POC loads that sample. A separate F012 Edilizia Cooperative fixture and
 standalone validator cover three 2025–2027 component observations; the
@@ -39,6 +43,10 @@ application does not load it either.
 - `scripts/fetch-eurostat-gdp.mjs` retrieves and validates Eurostat
   `nama_10r_2gdp` and writes the distinct
   `public/data/gdp-per-capita-eurostat.json`.
+- `scripts/fetch-eurostat-regional-benchmarks.mjs` retrieves Eurostat household
+  income and employee-compensation datasets separately and writes normalized
+  static files. Its refresh workflow proposes changes through a PR; React
+  continues to consume only datasets explicitly connected to a feature.
 - `public/data/ccnl-foi-sample.json` contains the bounded, manually curated
   C3/FOI validation sample. `scripts/ccnl-foi-validator.mjs` validates its
   records and provenance; `scripts/validate-ccnl-foi-sample.mjs` is its

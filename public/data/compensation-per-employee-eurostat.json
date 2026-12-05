@@ -1,0 +1,3309 @@
+{
+  "indicator": {
+    "id": "compensation-per-employee-eurostat",
+    "name": "Compensation per employee (Eurostat national accounts)",
+    "description": "Annual compensation of employees per employee for all NACE activities; includes employer social contributions and is not take-home pay or an individual gross salary.",
+    "unit": "euro per employee",
+    "source": "Eurostat",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    {
+      "id": "IT",
+      "name": "Italy",
+      "level": "country"
+    },
+    {
+      "id": "ITC1",
+      "name": "Piemonte",
+      "level": "region"
+    },
+    {
+      "id": "ITC2",
+      "name": "Valle d’Aosta/Vallée d’Aoste",
+      "level": "region"
+    },
+    {
+      "id": "ITC3",
+      "name": "Liguria",
+      "level": "region"
+    },
+    {
+      "id": "ITC4",
+      "name": "Lombardia",
+      "level": "region"
+    },
+    {
+      "id": "ITH1",
+      "name": "Provincia Autonoma di Bolzano/Bozen",
+      "level": "autonomous-province"
+    },
+    {
+      "id": "ITH2",
+      "name": "Provincia Autonoma di Trento",
+      "level": "autonomous-province"
+    },
+    {
+      "id": "ITH3",
+      "name": "Veneto",
+      "level": "region"
+    },
+    {
+      "id": "ITH4",
+      "name": "Friuli-Venezia Giulia",
+      "level": "region"
+    },
+    {
+      "id": "ITH5",
+      "name": "Emilia-Romagna",
+      "level": "region"
+    },
+    {
+      "id": "ITI1",
+      "name": "Toscana",
+      "level": "region"
+    },
+    {
+      "id": "ITI2",
+      "name": "Umbria",
+      "level": "region"
+    },
+    {
+      "id": "ITI3",
+      "name": "Marche",
+      "level": "region"
+    },
+    {
+      "id": "ITI4",
+      "name": "Lazio",
+      "level": "region"
+    },
+    {
+      "id": "ITF1",
+      "name": "Abruzzo",
+      "level": "region"
+    },
+    {
+      "id": "ITF2",
+      "name": "Molise",
+      "level": "region"
+    },
+    {
+      "id": "ITF3",
+      "name": "Campania",
+      "level": "region"
+    },
+    {
+      "id": "ITF4",
+      "name": "Puglia",
+      "level": "region"
+    },
+    {
+      "id": "ITF5",
+      "name": "Basilicata",
+      "level": "region"
+    },
+    {
+      "id": "ITF6",
+      "name": "Calabria",
+      "level": "region"
+    },
+    {
+      "id": "ITG1",
+      "name": "Sicilia",
+      "level": "region"
+    },
+    {
+      "id": "ITG2",
+      "name": "Sardegna",
+      "level": "region"
+    }
+  ],
+  "metadata": {
+    "source": "Eurostat Statistics API, dataset nama_10r_2lp10",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2lp10?freq=A&nace_r2=TOTAL&na_item=D1_SAL_PER&unit=EUR&geo=IT&geo=ITC1&geo=ITC2&geo=ITC3&geo=ITC4&geo=ITH1&geo=ITH2&geo=ITH3&geo=ITH4&geo=ITH5&geo=ITI1&geo=ITI2&geo=ITI3&geo=ITI4&geo=ITF1&geo=ITF2&geo=ITF3&geo=ITF4&geo=ITF5&geo=ITF6&geo=ITG1&geo=ITG2&sinceTimePeriod=2000&lang=en",
+    "retrievedAt": "2026-12-05T21:03:21.579Z",
+    "sourceVersion": "2026-06-26T23:00:00+0200",
+    "edition": "NUTS 2024",
+    "methodologicalNotes": [
+      "Eurostat dataset nama_10r_2lp10; API dataset update timestamp: 2026-06-26T23:00:00+0200.",
+      "Geographic classification: NUTS 2024.",
+      "Geographic scope: Italy and its 21 NUTS 2 units.",
+      "ESA 2010 compensation of employees includes wages and salaries and employer social contributions; it is not an individual gross salary, net pay, or CCNL minimum.",
+      "Eurostat can revise the full historical series. The API has no edition selector or historical snapshot facility.",
+      "Includes the Italian national observation and 21 Eurostat NUTS 2 units; Bolzano (ITH1) and Trento (ITH2) remain separate.",
+      "Latest common-complete year: 2023. 528 observations across 22 territories, 2000–2023; partial earlier years: none.",
+      "Null source observations are omitted; they are not converted to zero. Years newer than the latest common-complete year are excluded."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2000",
+      "value": 28100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2001",
+      "value": 28900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2002",
+      "value": 29600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2003",
+      "value": 30400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2004",
+      "value": 31400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2005",
+      "value": 32200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2006",
+      "value": 32900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2007",
+      "value": 33700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2008",
+      "value": 34600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2009",
+      "value": 34800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2010",
+      "value": 35600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2011",
+      "value": 36000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2012",
+      "value": 35500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2013",
+      "value": 35800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2014",
+      "value": 35900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2015",
+      "value": 36300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2016",
+      "value": 36400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2017",
+      "value": 36500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2018",
+      "value": 37100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2019",
+      "value": 37600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2020",
+      "value": 36100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2021",
+      "value": 38600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2022",
+      "value": 40000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "IT",
+      "period": "2023",
+      "value": 41100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2000",
+      "value": 29200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2001",
+      "value": 30000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2002",
+      "value": 30700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2003",
+      "value": 31200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2004",
+      "value": 32600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2005",
+      "value": 33200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2006",
+      "value": 33900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2007",
+      "value": 34600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2008",
+      "value": 35300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2009",
+      "value": 34600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2010",
+      "value": 36100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2011",
+      "value": 36500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2012",
+      "value": 35800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2013",
+      "value": 36200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2014",
+      "value": 36500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2015",
+      "value": 37300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2016",
+      "value": 37400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2017",
+      "value": 37700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2018",
+      "value": 38400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2019",
+      "value": 38700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2020",
+      "value": 37000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2021",
+      "value": 40100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2022",
+      "value": 41300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC1",
+      "period": "2023",
+      "value": 42600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2000",
+      "value": 28200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2001",
+      "value": 29500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2002",
+      "value": 30500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2003",
+      "value": 31300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2004",
+      "value": 32800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2005",
+      "value": 34200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2006",
+      "value": 34700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2007",
+      "value": 35000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2008",
+      "value": 36700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2009",
+      "value": 36200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2010",
+      "value": 36600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2011",
+      "value": 37200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2012",
+      "value": 36500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2013",
+      "value": 36500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2014",
+      "value": 36000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2015",
+      "value": 36900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2016",
+      "value": 37400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2017",
+      "value": 37900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2018",
+      "value": 38200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2019",
+      "value": 38700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2020",
+      "value": 36800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2021",
+      "value": 38400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2022",
+      "value": 39600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC2",
+      "period": "2023",
+      "value": 41200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2000",
+      "value": 28100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2001",
+      "value": 29100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2002",
+      "value": 29700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2003",
+      "value": 31000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2004",
+      "value": 32200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2005",
+      "value": 32600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2006",
+      "value": 33200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2007",
+      "value": 34300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2008",
+      "value": 35400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2009",
+      "value": 35700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2010",
+      "value": 35800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2011",
+      "value": 35800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2012",
+      "value": 35400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2013",
+      "value": 36000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2014",
+      "value": 36100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2015",
+      "value": 36300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2016",
+      "value": 36100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2017",
+      "value": 37000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2018",
+      "value": 37500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2019",
+      "value": 37700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2020",
+      "value": 36700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2021",
+      "value": 39400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2022",
+      "value": 41000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC3",
+      "period": "2023",
+      "value": 41900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2000",
+      "value": 31100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2001",
+      "value": 32200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2002",
+      "value": 33000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2003",
+      "value": 33700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2004",
+      "value": 34700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2005",
+      "value": 35600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2006",
+      "value": 36100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2007",
+      "value": 36700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2008",
+      "value": 37900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2009",
+      "value": 38300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2010",
+      "value": 39500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2011",
+      "value": 40200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2012",
+      "value": 39800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2013",
+      "value": 40300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2014",
+      "value": 40600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2015",
+      "value": 40900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2016",
+      "value": 41200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2017",
+      "value": 41300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2018",
+      "value": 42100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2019",
+      "value": 42300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2020",
+      "value": 41000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2021",
+      "value": 44100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2022",
+      "value": 46000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITC4",
+      "period": "2023",
+      "value": 47200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2000",
+      "value": 30100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2001",
+      "value": 31000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2002",
+      "value": 32200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2003",
+      "value": 33400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2004",
+      "value": 35000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2005",
+      "value": 35400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2006",
+      "value": 36000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2007",
+      "value": 36500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2008",
+      "value": 38400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2009",
+      "value": 38900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2010",
+      "value": 39600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2011",
+      "value": 39900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2012",
+      "value": 40300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2013",
+      "value": 40600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2014",
+      "value": 40900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2015",
+      "value": 41400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2016",
+      "value": 41700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2017",
+      "value": 42400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2018",
+      "value": 42500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2019",
+      "value": 43200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2020",
+      "value": 42900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2021",
+      "value": 45900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2022",
+      "value": 47100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH1",
+      "period": "2023",
+      "value": 49500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2000",
+      "value": 29400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2001",
+      "value": 30500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2002",
+      "value": 30900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2003",
+      "value": 32300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2004",
+      "value": 33200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2005",
+      "value": 33600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2006",
+      "value": 34300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2007",
+      "value": 34500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2008",
+      "value": 35900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2009",
+      "value": 36300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2010",
+      "value": 36900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2011",
+      "value": 37900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2012",
+      "value": 36900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2013",
+      "value": 37600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2014",
+      "value": 36900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2015",
+      "value": 37100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2016",
+      "value": 37300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2017",
+      "value": 37200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2018",
+      "value": 37100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2019",
+      "value": 37800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2020",
+      "value": 37500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2021",
+      "value": 39200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2022",
+      "value": 40500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH2",
+      "period": "2023",
+      "value": 42200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2000",
+      "value": 27600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2001",
+      "value": 28300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2002",
+      "value": 29100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2003",
+      "value": 30100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2004",
+      "value": 31100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2005",
+      "value": 31800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2006",
+      "value": 32500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2007",
+      "value": 33100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2008",
+      "value": 34000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2009",
+      "value": 34100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2010",
+      "value": 35100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2011",
+      "value": 35600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2012",
+      "value": 35200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2013",
+      "value": 35600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2014",
+      "value": 35900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2015",
+      "value": 36500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2016",
+      "value": 36800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2017",
+      "value": 36900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2018",
+      "value": 37400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2019",
+      "value": 38100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2020",
+      "value": 36100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2021",
+      "value": 38900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2022",
+      "value": 40400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH3",
+      "period": "2023",
+      "value": 41400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2000",
+      "value": 28800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2001",
+      "value": 29600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2002",
+      "value": 30400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2003",
+      "value": 31800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2004",
+      "value": 33200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2005",
+      "value": 33600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2006",
+      "value": 34100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2007",
+      "value": 35000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2008",
+      "value": 35700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2009",
+      "value": 35800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2010",
+      "value": 36700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2011",
+      "value": 37400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2012",
+      "value": 36600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2013",
+      "value": 36900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2014",
+      "value": 36600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2015",
+      "value": 37200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2016",
+      "value": 37900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2017",
+      "value": 37800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2018",
+      "value": 38300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2019",
+      "value": 39400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2020",
+      "value": 38000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2021",
+      "value": 40500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2022",
+      "value": 41400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH4",
+      "period": "2023",
+      "value": 42900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2000",
+      "value": 28800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2001",
+      "value": 29500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2002",
+      "value": 30300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2003",
+      "value": 31300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2004",
+      "value": 32500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2005",
+      "value": 33300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2006",
+      "value": 33700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2007",
+      "value": 34500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2008",
+      "value": 35400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2009",
+      "value": 35500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2010",
+      "value": 36500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2011",
+      "value": 36900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2012",
+      "value": 36800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2013",
+      "value": 37000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2014",
+      "value": 37500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2015",
+      "value": 38100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2016",
+      "value": 38400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2017",
+      "value": 38800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2018",
+      "value": 39300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2019",
+      "value": 39400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2020",
+      "value": 38400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2021",
+      "value": 41000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2022",
+      "value": 42200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITH5",
+      "period": "2023",
+      "value": 43200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2000",
+      "value": 28000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2001",
+      "value": 28700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2002",
+      "value": 29200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2003",
+      "value": 29900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2004",
+      "value": 31200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2005",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2006",
+      "value": 32600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2007",
+      "value": 33400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2008",
+      "value": 34200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2009",
+      "value": 34200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2010",
+      "value": 34900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2011",
+      "value": 35300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2012",
+      "value": 34700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2013",
+      "value": 34900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2014",
+      "value": 34800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2015",
+      "value": 35200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2016",
+      "value": 35200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2017",
+      "value": 35300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2018",
+      "value": 36000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2019",
+      "value": 36600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2020",
+      "value": 34700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2021",
+      "value": 37200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2022",
+      "value": 38700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI1",
+      "period": "2023",
+      "value": 39600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2000",
+      "value": 25700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2001",
+      "value": 26400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2002",
+      "value": 27000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2003",
+      "value": 27800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2004",
+      "value": 28700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2005",
+      "value": 29700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2006",
+      "value": 30300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2007",
+      "value": 30700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2008",
+      "value": 31900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2009",
+      "value": 31900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2010",
+      "value": 32400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2011",
+      "value": 32800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2012",
+      "value": 32200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2013",
+      "value": 32600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2014",
+      "value": 32600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2015",
+      "value": 32600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2016",
+      "value": 32800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2017",
+      "value": 32800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2018",
+      "value": 33500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2019",
+      "value": 34000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2020",
+      "value": 32500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2021",
+      "value": 34500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2022",
+      "value": 35600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI2",
+      "period": "2023",
+      "value": 37000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2000",
+      "value": 25300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2001",
+      "value": 26100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2002",
+      "value": 26700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2003",
+      "value": 27400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2004",
+      "value": 28400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2005",
+      "value": 29200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2006",
+      "value": 30100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2007",
+      "value": 30400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2008",
+      "value": 31400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2009",
+      "value": 31300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2010",
+      "value": 32100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2011",
+      "value": 32700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2012",
+      "value": 32700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2013",
+      "value": 32900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2014",
+      "value": 33200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2015",
+      "value": 33900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2016",
+      "value": 33900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2017",
+      "value": 33700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2018",
+      "value": 34200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2019",
+      "value": 34900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2020",
+      "value": 33000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2021",
+      "value": 35300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2022",
+      "value": 36600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI3",
+      "period": "2023",
+      "value": 37400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2000",
+      "value": 31400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2001",
+      "value": 32400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2002",
+      "value": 33000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2003",
+      "value": 34100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2004",
+      "value": 34400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2005",
+      "value": 35200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2006",
+      "value": 36300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2007",
+      "value": 36900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2008",
+      "value": 37900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2009",
+      "value": 38100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2010",
+      "value": 38500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2011",
+      "value": 38600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2012",
+      "value": 38000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2013",
+      "value": 38000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2014",
+      "value": 37900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2015",
+      "value": 38100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2016",
+      "value": 37900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2017",
+      "value": 38000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2018",
+      "value": 38600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2019",
+      "value": 38900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2020",
+      "value": 37700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2021",
+      "value": 40300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2022",
+      "value": 42100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITI4",
+      "period": "2023",
+      "value": 43400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2000",
+      "value": 25300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2001",
+      "value": 26300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2002",
+      "value": 26600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2003",
+      "value": 27600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2004",
+      "value": 28900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2005",
+      "value": 29700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2006",
+      "value": 30700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2007",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2008",
+      "value": 32400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2009",
+      "value": 32900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2010",
+      "value": 33300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2011",
+      "value": 34000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2012",
+      "value": 33000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2013",
+      "value": 32900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2014",
+      "value": 33200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2015",
+      "value": 33500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2016",
+      "value": 33200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2017",
+      "value": 33500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2018",
+      "value": 34000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2019",
+      "value": 34500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2020",
+      "value": 32700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2021",
+      "value": 34400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2022",
+      "value": 35600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF1",
+      "period": "2023",
+      "value": 36500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2000",
+      "value": 25800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2001",
+      "value": 26900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2002",
+      "value": 27200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2003",
+      "value": 28500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2004",
+      "value": 29700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2005",
+      "value": 30300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2006",
+      "value": 31900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2007",
+      "value": 32400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2008",
+      "value": 32800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2009",
+      "value": 33100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2010",
+      "value": 34000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2011",
+      "value": 33700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2012",
+      "value": 32700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2013",
+      "value": 32800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2014",
+      "value": 32500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2015",
+      "value": 32900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2016",
+      "value": 33000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2017",
+      "value": 32300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2018",
+      "value": 32900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2019",
+      "value": 33100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2020",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2021",
+      "value": 33500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2022",
+      "value": 34300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF2",
+      "period": "2023",
+      "value": 35000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2000",
+      "value": 24300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2001",
+      "value": 25100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2002",
+      "value": 25300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2003",
+      "value": 25700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2004",
+      "value": 26700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2005",
+      "value": 28100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2006",
+      "value": 29100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2007",
+      "value": 30200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2008",
+      "value": 30800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2009",
+      "value": 31300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2010",
+      "value": 31800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2011",
+      "value": 31600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2012",
+      "value": 31000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2013",
+      "value": 31300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2014",
+      "value": 30900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2015",
+      "value": 31100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2016",
+      "value": 31200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2017",
+      "value": 31200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2018",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2019",
+      "value": 32400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2020",
+      "value": 30300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2021",
+      "value": 32000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2022",
+      "value": 33500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF3",
+      "period": "2023",
+      "value": 34300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2000",
+      "value": 23700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2001",
+      "value": 24700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2002",
+      "value": 25500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2003",
+      "value": 26700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2004",
+      "value": 27800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2005",
+      "value": 28500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2006",
+      "value": 28900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2007",
+      "value": 29600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2008",
+      "value": 30000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2009",
+      "value": 30100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2010",
+      "value": 31300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2011",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2012",
+      "value": 31100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2013",
+      "value": 31300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2014",
+      "value": 31200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2015",
+      "value": 31200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2016",
+      "value": 31200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2017",
+      "value": 31000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2018",
+      "value": 31600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2019",
+      "value": 32400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2020",
+      "value": 30600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2021",
+      "value": 32100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2022",
+      "value": 33300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF4",
+      "period": "2023",
+      "value": 34100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2000",
+      "value": 25500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2001",
+      "value": 26100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2002",
+      "value": 26900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2003",
+      "value": 27400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2004",
+      "value": 28700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2005",
+      "value": 29800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2006",
+      "value": 30700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2007",
+      "value": 31400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2008",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2009",
+      "value": 32000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2010",
+      "value": 32600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2011",
+      "value": 32200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2012",
+      "value": 31000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2013",
+      "value": 31200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2014",
+      "value": 31900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2015",
+      "value": 32900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2016",
+      "value": 32700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2017",
+      "value": 32300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2018",
+      "value": 32700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2019",
+      "value": 33400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2020",
+      "value": 31500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2021",
+      "value": 33000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2022",
+      "value": 33800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF5",
+      "period": "2023",
+      "value": 35100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2000",
+      "value": 24000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2001",
+      "value": 24000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2002",
+      "value": 24400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2003",
+      "value": 24800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2004",
+      "value": 25300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2005",
+      "value": 26500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2006",
+      "value": 27200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2007",
+      "value": 28100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2008",
+      "value": 29000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2009",
+      "value": 29200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2010",
+      "value": 29200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2011",
+      "value": 29300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2012",
+      "value": 28800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2013",
+      "value": 29100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2014",
+      "value": 29100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2015",
+      "value": 29000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2016",
+      "value": 29400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2017",
+      "value": 29600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2018",
+      "value": 30000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2019",
+      "value": 30700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2020",
+      "value": 29400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2021",
+      "value": 30900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2022",
+      "value": 31800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITF6",
+      "period": "2023",
+      "value": 32400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2000",
+      "value": 25100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2001",
+      "value": 26200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2002",
+      "value": 26800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2003",
+      "value": 27300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2004",
+      "value": 28600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2005",
+      "value": 29000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2006",
+      "value": 30100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2007",
+      "value": 30800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2008",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2009",
+      "value": 31800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2010",
+      "value": 32000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2011",
+      "value": 32000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2012",
+      "value": 31400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2013",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2014",
+      "value": 31400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2015",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2016",
+      "value": 31600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2017",
+      "value": 32000
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2018",
+      "value": 32300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2019",
+      "value": 32900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2020",
+      "value": 31400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2021",
+      "value": 32900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2022",
+      "value": 33900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG1",
+      "period": "2023",
+      "value": 34700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2000",
+      "value": 25800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2001",
+      "value": 26500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2002",
+      "value": 26900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2003",
+      "value": 27700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2004",
+      "value": 28600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2005",
+      "value": 29500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2006",
+      "value": 30100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2007",
+      "value": 30700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2008",
+      "value": 31500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2009",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2010",
+      "value": 32100
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2011",
+      "value": 31900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2012",
+      "value": 31700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2013",
+      "value": 31800
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2014",
+      "value": 31500
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2015",
+      "value": 31600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2016",
+      "value": 31400
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2017",
+      "value": 31300
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2018",
+      "value": 31900
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2019",
+      "value": 32600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2020",
+      "value": 31200
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2021",
+      "value": 32600
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2022",
+      "value": 33700
+    },
+    {
+      "indicatorId": "compensation-per-employee-eurostat",
+      "territoryId": "ITG2",
+      "period": "2023",
+      "value": 34500
+    }
+  ]
+}

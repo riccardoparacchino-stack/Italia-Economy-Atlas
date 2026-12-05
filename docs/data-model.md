@@ -52,6 +52,17 @@ the territories listed or the source's overall period constraint.
   verifying its current availability and edition. Do not mix it with
   current-price series. Eurostat and ISTAT retain their own codes, units,
   observations and metadata; do not merge them.
+- **Regional household income and compensation:** two additional Eurostat
+  indicators use this same normalized observation model but remain separate
+  files. `nama_10r_2hhinc` stores net disposable household income per
+  inhabitant in EUR_HAB; `nama_10r_2lp10` stores ESA 2010 compensation per
+  employee in EUR for all NACE activities. The files cover Italy's 21 NUTS 2
+  units and a separate EU27 NUTS 1 edition with 92 macroregions. Italy's latest
+  complete periods are 2024 and 2023 respectively; the European datasets are
+  complete through 2023. Within the included period, source observations that
+  are missing for some territories remain omitted; no zero is inferred. The
+  classification is pinned to NUTS 2024. Compensation includes employer social
+  contributions and is not an individual salary or net-pay estimate.
 - **Employment rate, ages 15–64:** use the quarterly, seasonally adjusted
   national flow. The verified flow has national and macro-area codes, not a
   verified rate for all 20 regions. Regional employment counts are not a

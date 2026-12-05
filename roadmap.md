@@ -121,6 +121,35 @@ the latest year available in the dataset; the current file ends in 2024.
 This POC adds no data pipeline or upstream browser request. It consumes the
 existing `public/data/gdp-per-capita-eurostat.json` static dataset.
 
+### Eurostat regional and EU macroregional benchmarks — Refresh implemented
+
+The separate `npm run data:refresh:eurostat:regional` pipeline retrieves
+Eurostat `nama_10r_2hhinc` (net disposable household income per inhabitant) and
+`nama_10r_2lp10` (compensation per employee), validates their selections and
+actual coverage, and writes separate normalized JSON files for Italy's 21
+NUTS 2 units and the EU27's 92 NUTS 1 macroregions. Italy keeps Bolzano and
+Trento separate. The EU series use the official NUTS 2024 code list and are
+distinct from the Italian NUTS 2 files. None of these files are loaded by
+Dashboard or Projects or change the GDP POC.
+
+The Italian extracts contain 550 income observations through 2024 and 528
+compensation observations through 2023. The EU NUTS 1 extracts contain 1,976
+income observations and 2,199 compensation observations through 2023. Both EU
+selections have complete coverage across all 92 macroregions in 2023; 2024 is
+not complete. Earlier missing cells are omitted, not converted to zero. The
+monthly GitHub Actions workflow can also be started manually; it opens or
+updates a review PR only when a source vintage or normalized data changes.
+
+Geography is pinned to NUTS 2024. The code list and crosswalk need review when
+Eurostat's NUTS 2027 classification takes effect; do not silently mix NUTS
+editions. These series are macroeconomic benchmarks, not personal salaries.
+
+These are regional economic benchmarks, not personal salary estimates:
+household disposable income is per inhabitant, while ESA 2010 compensation per
+employee includes employer social contributions. Neither should be presented
+as net pay, an individual's gross salary, or a CCNL minimum. UI integration and
+any salary comparison remain separate product decisions.
+
 ## Out of scope
 
 Employment and unemployment remain unimplemented. Do not mix the POC's
@@ -255,7 +284,9 @@ values, provenance, and evidence gates stay in the source audit.
   limitations and model assumptions.
 
 **Current status:** the C011/FOI and F012 fixtures are bounded, manually
-curated samples; neither has an automated source refresh. No production CCNL,
-FOI, tax-rule or contribution pipeline, calculation engine, or wage dashboard
-exists. The source and continuity gates above remain open; GDP data and
-pipelines are unchanged.
+curated samples; neither has an automated source refresh. The Eurostat regional
+income and compensation datasets have a separate static refresh script and
+monthly/manual pull-request workflow; they are macro benchmarks and are not
+used by the app. No production CCNL, FOI, tax-rule or contribution pipeline,
+personal salary calculation engine, or wage dashboard exists. The source and
+continuity gates above remain open; GDP data and pipelines are unchanged.

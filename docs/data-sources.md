@@ -137,6 +137,83 @@ each refresh may reflect revisions and overwrites the previous generated file;
 archive copies separately if vintage history is required. Keep the ISTAT
 workbook dataset separate. The dashboard consumes the Eurostat dataset.
 
+### Regional household income and employee compensation benchmarks
+
+**API extraction verified 5 December 2026.** A read-only extraction queried
+Italy plus the 21 Italian NUTS 2 units for 2000 onward, preserving Eurostat's
+codes and separate Bolzano (`ITH1`) and Trento (`ITH2`) units. The response was
+JSON-stat; source timestamps and selected dimensions are recorded in each
+generated file.
+
+| Dataset | Exact selection | Definition and unit | Verified coverage |
+|---|---|---|---|
+| [`nama_10r_2hhinc`](https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_2hhinc) | `freq=A`, `unit=EUR_HAB`, `direct=BAL`, `na_item=B6N` | Net disposable income of private households, euro per inhabitant | 550/550 observations: 22 territories × 25 years, 2000–2024; no missing observations in this selection. API update timestamp: 20 May 2026. |
+| [`nama_10r_2lp10`](https://ec.europa.eu/eurostat/databrowser/view/NAMA_10R_2LP10%24DEFAULTVIEW/default/table) | `freq=A`, `nace_r2=TOTAL`, `na_item=D1_SAL_PER`, `unit=EUR` | ESA 2010 compensation per employee, euro; total economy | 528/550 observations: 22 territories × 24 years, 2000–2023. All 22 values for 2024 are missing even though 2024 appears in the time dimension. API update timestamp: 26 June 2026. |
+
+For 2024, the selected household-income values include Italy at €22,000 per
+inhabitant, Bolzano at €30,300 and Calabria at €16,200. For 2023, compensation
+per employee includes Italy at €41,100, Bolzano at €49,500 and Calabria at
+€32,400. These values are validation examples, not salary thresholds or
+personal estimates. Eurostat ESA 2010 compensation of employees (D.1) includes
+wages and salaries plus employer social contributions; it is not take-home
+pay or an employee's gross salary. [Eurostat definition](https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/13746.pdf#page=1)
+
+The separate SES source provides harmonized gross earnings but is collected
+every four years; its 2022 metadata says only a limited set of indicators is
+published at NUTS 1 level. It remains a possible separate gross-earnings
+benchmark for macroregions, but does not replace the annual national-accounts
+income and compensation series above. [SES 2022 metadata](https://ec.europa.eu/eurostat/cache/metadata/en/earn_ses2022_esms.htm)
+
+#### EU27 macroregional extraction — NUTS 1
+
+The European outputs select the **92 NUTS 1 codes for the EU27 under NUTS
+2024**, taken from Eurostat GISCO's official
+[`NUTS_AT_2024.csv`](https://gisco-services.ec.europa.eu/distribution/v2/nuts/csv/NUTS_AT_2024.csv)
+code table. The Eurostat API returns all 92 requested geo codes for both
+indicators. Codes are explicitly listed in the refresh script; they are not
+inferred from arbitrary geo-code prefixes. The files retain the API's English
+labels and `NUTS 2024` edition metadata.
+
+| Dataset | Selection | Latest common-complete year | Extracted observations | Coverage notes |
+|---|---|---:|---:|---|
+| `nama_10r_2hhinc` | `freq=A`, `unit=EUR_HAB`, `direct=BAL`, `na_item=B6N` | 2023 | 1,976 | 92/92 regions complete in 2023; 2024 has values for only 20/92. Some older years are also incomplete. |
+| `nama_10r_2lp10` | `freq=A`, `nace_r2=TOTAL`, `na_item=D1_SAL_PER`, `unit=EUR` | 2023 | 2,199 | 92/92 regions complete in 2023; 2024 has values for only 34/92. Nine historical cells are missing through 2023. |
+
+The two outputs cover 2000 through 2023 and preserve available historical
+observations even when a year is incomplete. Null cells remain absent; the
+latest year is chosen only when all 92 NUTS 1 regions have values. This permits
+charts to show gaps without disguising them as zero. The first comparable
+EU27 snapshot is therefore 2023 for both indicators, though the Italian
+NUTS 2 income file reaches 2024.
+
+NUTS 2024 is pinned so territorial codes do not silently shift during refresh.
+The classification changes to NUTS 2027 on 1 January 2027; a future upgrade
+must review the code list and correspondence tables, then generate a distinct
+geographic vintage rather than mixing editions. [Eurostat NUTS overview](https://ec.europa.eu/eurostat/web/nuts)
+
+`npm run data:refresh:eurostat:regional` runs
+`scripts/fetch-eurostat-regional-benchmarks.mjs` and writes
+`public/data/household-disposable-income-per-capita-eurostat.json` and
+`public/data/compensation-per-employee-eurostat.json`, plus the EU NUTS 1 files
+`public/data/household-disposable-income-per-capita-eurostat-eu-nuts1.json` and
+`public/data/compensation-per-employee-eurostat-eu-nuts1.json`. It validates the
+dataset identity, dimension order and labels, selected categories, exact geo
+codes, and observations. For each scope, the latest period is derived from
+actual numeric observations and must be complete for every requested
+territory; newer partial periods are excluded. Earlier missing cells are
+omitted rather than replaced with zero. Each file records its exact query,
+retrieval timestamp, Eurostat update timestamp and geographic edition.
+Re-running the script leaves a file untouched when its source vintage and
+normalized data have not changed.
+
+The `Refresh Eurostat regional benchmarks` GitHub Actions workflow runs
+monthly and on manual dispatch. It opens or updates the branch/PR
+`codex/eurostat-regional-refresh` only when generated snapshots change. Review
+the source timestamps, coverage and definitions before merging; refreshes do
+not update `main` directly. Repository Actions settings must allow workflows
+to create pull requests. These datasets are not loaded by the UI and remain
+separate from GDP, ISTAT data, CCNL minima and personal salary calculations.
+
 **Indicator:** GDP per capita (PIL pro capite)
 
 **Selected official dataflow:** `93_1227_DF_DCCN_TNA1_6`
@@ -726,5 +803,7 @@ open.
 | Indicator | Regional coverage | Frequency | Selected dataflow | Readiness | Open issues |
 |---|---|---|---|---|---|
 | GDP per capita | Primary dashboard: Italy and 21 NUTS 2 units; separate ISTAT workbook: Italy and 21 source units | Annual | Eurostat `nama_10r_2gdp`; ISTAT workbook; ISTAT SDMX `93_1227_DF_DCCN_TNA1_6` | Eurostat refresh implemented, 2000–2024; workbook POC complete, 2022–2024; ISTAT SDMX transport failed | Keep Eurostat and ISTAT sources and `L_2020` separate; account for Eurostat precision, codes, and revisions |
+| Net disposable household income per inhabitant | Italy and 21 NUTS 2 units; EU27 NUTS 1 (92 macroregions) | Annual | Eurostat `nama_10r_2hhinc` | Static refresh implemented; Italy through 2024, EU27 complete through 2023 with earlier omissions | Household-income benchmark, not an individual wage; revisions and NUTS edition |
+| Compensation per employee | Italy and 21 NUTS 2 units; EU27 NUTS 1 (92 macroregions) | Annual | Eurostat `nama_10r_2lp10`, all NACE activities, `D1_SAL_PER` | Static refresh implemented; Italy and EU27 complete through 2023; latest-year holes excluded and earlier omissions retained | Includes employer social contributions; not gross/net salary; use latest common complete year |
 | Employment rate, 15–64 | No verified regional 15–64 rate flow | Quarterly, seasonally adjusted nationally | National: `150_883` / `DCCV_TAXOCCUDE1` | Blocked for a 20-region dashboard; national ready | Official regional employment-rate source; comparability of regional derivation |
 | Unemployment rate, 15–64 | Verified regional/province observations for 21 old territorial units in recorded responses | Quarterly | National: `151_884` / `DCCV_TAXDISOCCUDE1`; regional: `151_914_DF_DCCV_TAXDISOCCU1_7` / `DCCV_TAXDISOCCU1` | Keep national SA and regional non-SA data separate; direct comparability is not established | Methodological relationship/revisions; pre-2018 back-casting; territory presentation |
