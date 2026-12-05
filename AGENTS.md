@@ -14,6 +14,8 @@
 - `public/data/`: static normalized JSON served by Vite.
 - `scripts/`: source retrieval and transformation scripts, if and when implementation starts.
 - `docs/architecture.md`: intended architecture and responsibility boundaries.
+- `docs/ui/design-system.md`: UI tokens, component conventions, and design-system boundaries.
+- `.agents/skills/ui-design-system/SKILL.md`: reusable workflow for AI agents creating or changing UI components.
 - `docs/data-sources.md`: authoritative ISTAT flow, DSD, dimensions, coverage, query, and caveat research.
 - `README.md`: setup, commands, layout, and current implementation scope.
 
@@ -35,6 +37,9 @@
 - Prefer existing patterns and TypeScript types; avoid casts and raw upstream objects crossing the data boundary.
 - Missing source observations are not zero. Flag or omit missing territories/periods according to the existing normalized model.
 - Preserve source metadata needed for reliability: territory, period, frequency, unit, valuation/edition, and known revisions where relevant.
+- For UI work, follow `docs/ui/design-system.md`; use existing shadcn primitives and centralized CSS variables before introducing new visual patterns.
+- Keep generated shadcn primitives in `src/components/ui/`; keep shared compositions in `src/components/` and feature-specific compositions in `src/features/`.
+- Keep UI tokens independent of a particular shadcn preset so the preset or theme can be changed without rewriting feature components.
 
 ## Workflow
 
