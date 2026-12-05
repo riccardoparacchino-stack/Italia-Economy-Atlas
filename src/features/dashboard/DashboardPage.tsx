@@ -327,8 +327,8 @@ export function DashboardPage() {
       }).format(new Date(dataset.metadata.retrievedAt))
     : null
 
-  const palette = [1, 2, 3, 4, 5].map((index) =>
-    getChartColor('--chart-' + index),
+  const palette = Array.from({ length: 12 }, (_, index) =>
+    getChartColor('--chart-' + (index + 1)),
   )
   const foreground = getChartColor('--muted-foreground')
   const border = getChartColor('--border')
@@ -392,7 +392,7 @@ export function DashboardPage() {
   const rankedRows = [...yearRows].sort((a, b) => b.value - a.value)
   const rankingOption: EChartsOption = {
     animationDuration: 250,
-    color: [palette[1] || palette[0]],
+    color: palette,
     grid: { top: 8, right: 20, bottom: 28, left: 132 },
     tooltip: {
       trigger: 'axis',
@@ -424,9 +424,21 @@ export function DashboardPage() {
     series: [
       {
         type: 'bar',
-        data: rankedRows.map((row) => row.value),
+        data: rankedRows.map((row) => {
+          const sourceIndex = dataset
+            ? dataset.territories.findIndex(
+                (territory) => territory.id === row.territory.id,
+              )
+            : 0
+          return {
+            value: row.value,
+            itemStyle: {
+              color: palette[sourceIndex % palette.length],
+              borderRadius: [0, 4, 4, 0],
+            },
+          }
+        }),
         barMaxWidth: 14,
-        itemStyle: { borderRadius: [0, 4, 4, 0] },
         emphasis: { focus: 'self' },
       },
     ],
@@ -689,8 +701,8 @@ export function DashboardPage() {
             )}
             {selectedTerritoryIds.length > palette.length ? (
               <p className="mt-3 text-xs text-muted-foreground" role="status">
-                For clearly distinct line colors, compare up to five
-                territories at a time.
+                The 12-color palette repeats after twelve territories; compare
+                fewer lines for a clearer trend.
               </p>
             ) : null}
           </CardContent>
