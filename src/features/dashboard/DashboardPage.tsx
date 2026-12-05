@@ -1,6 +1,6 @@
-import { useEffect, useLayoutEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import * as echarts from 'echarts/core'
-import { LineChart } from 'echarts/charts'
+import { BarChart, LineChart } from 'echarts/charts'
 import {
   GridComponent,
   LegendComponent,
@@ -9,28 +9,63 @@ import {
 import type { EChartsOption } from 'echarts'
 import ReactEChartsCore from 'echarts-for-react/lib/core'
 import { CanvasRenderer } from 'echarts/renderers'
+import {
+  ArrowCounterClockwise,
+  ArrowDown,
+  ArrowUp,
+  ArrowsDownUp,
+  DownloadSimple,
+} from '@phosphor-icons/react'
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '@/components/ui/accordion'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {
   Card,
+  CardAction,
   CardContent,
   CardDescription,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card'
 import {
-  Tabs,
-  TabsContent,
-  TabsList,
-  TabsTrigger,
-} from '@/components/ui/tabs'
+  Combobox,
+  ComboboxChip,
+  ComboboxChips,
+  ComboboxChipsInput,
+  ComboboxContent,
+  ComboboxEmpty,
+  ComboboxItem,
+  ComboboxList,
+} from '@/components/ui/combobox'
+import { Label } from '@/components/ui/label'
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@/components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '@/components/ui/table'
 import {
   isNormalizedDataset,
-  type Indicator,
   type NormalizedDataset,
-} from '../../data/model'
+  type Territory,
+} from '@/data/model'
 
 echarts.use([
+  BarChart,
   LineChart,
   GridComponent,
   LegendComponent,
@@ -38,558 +73,773 @@ echarts.use([
   CanvasRenderer,
 ])
 
-type IndicatorId = 'gdp' | 'employment' | 'unemployment'
-type Theme = 'light' | 'dark'
+const defaultTerritoryIds = ['IT', 'ITC1', 'ITC4']
+const dataPath = new URL(
+  'data/gdp-per-capita-eurostat.json',
+  document.baseURI,
+).toString()
+const euroFormat = new Intl.NumberFormat('it-IT', {
+  style: 'currency',
+  currency: 'EUR',
+  maximumFractionDigits: 0,
+})
+const numberFormat = new Intl.NumberFormat('it-IT', {
+  maximumFractionDigits: 1,
+})
 
-interface DashboardIndicator {
+type SortKey = 'name' | 'value'
+type SortDirection = 'ascending' | 'descending'
+
+function formatEuro(value: number | null | undefined) {
+  return value === null || value === undefined ? '—' : euroFormat.format(value)
+}
+
+function formatCompactEuro(value: number) {
+  return new Intl.NumberFormat('it-IT', {
+    style: 'currency',
+    currency: 'EUR',
+    notation: 'compact',
+    maximumFractionDigits: 1,
+  }).format(value)
+}
+
+function getChartColor(token: string) {
+  return getComputedStyle(document.documentElement)
+    .getPropertyValue(token)
+    .trim()
+}
+
+function getObservation(
+  dataset: NormalizedDataset,
+  territoryId: string,
+  year: number,
+) {
+  return dataset.observations.find(
+    (observation) =>
+      observation.territoryId === territoryId &&
+      observation.period === String(year),
+  )?.value
+}
+
+function toCsvCell(value: string | number) {
+  const text = String(value)
+  return '"' + text.replaceAll('"', '""') + '"'
+}
+
+function downloadCsv(
+  dataset: NormalizedDataset,
+  territoryIds: string[],
+  startYear: number,
+  endYear: number,
+) {
+  const territories = new Map(
+    dataset.territories.map((territory) => [territory.id, territory.name]),
+  )
+  const rows = dataset.observations
+    .filter((observation) => {
+      const year = Number(observation.period)
+      return (
+        territoryIds.includes(observation.territoryId) &&
+        year >= startYear &&
+        year <= endYear
+      )
+    })
+    .sort(
+      (a, b) =>
+        a.territoryId.localeCompare(b.territoryId) ||
+        a.period.localeCompare(b.period),
+    )
+
+  const content = [
+    ['Territory', 'Year', 'GDP per capita', 'Unit', 'Source'],
+    ...rows.map((row) => [
+      territories.get(row.territoryId) ?? row.territoryId,
+      row.period,
+      row.value,
+      dataset.indicator.unit,
+      dataset.metadata.source,
+    ]),
+  ]
+    .map((row) => row.map(toCsvCell).join(','))
+    .join('\r\n')
+  const blob = new Blob(['\ufeff' + content], {
+    type: 'text/csv;charset=utf-8',
+  })
+  const url = URL.createObjectURL(blob)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = 'italia-gdp-per-capita-' + startYear + '-' + endYear + '.csv'
+  link.click()
+  URL.revokeObjectURL(url)
+}
+
+function ChartLoading({ label }: { label: string }) {
+  return (
+    <div
+      aria-label={label}
+      className="flex h-80 items-center justify-center rounded-xl border border-dashed text-sm text-muted-foreground"
+      role="status"
+    >
+      Loading chart…
+    </div>
+  )
+}
+
+function SortButton({
+  label,
+  active,
+  direction,
+  onClick,
+}: {
   label: string
-  indicator: Indicator
-  regionalNote: string
-}
+  active: boolean
+  direction: SortDirection
+  onClick: () => void
+}) {
+  const Icon = active
+    ? direction === 'ascending'
+      ? ArrowUp
+      : ArrowDown
+    : ArrowsDownUp
 
-const indicators: Record<IndicatorId, DashboardIndicator> = {
-  gdp: {
-    label: 'GDP per capita (Eurostat)',
-    indicator: {
-      id: 'gdp-per-capita-eurostat',
-      name: 'GDP per capita (Eurostat, current market prices)',
-      description:
-        'Gross domestic product per inhabitant at current market prices; annual NUTS 2 estimates.',
-      unit: 'euro per inhabitant',
-      source: 'Eurostat',
-      nativeFrequency: 'annual',
-    },
-    regionalNote:
-      'Eurostat reports Italy and 21 NUTS 2 units. Trentino-Alto Adige is represented by ITH1 and ITH2 as separate units; no aggregation is applied.',
-  },
-  employment: {
-    label: 'Employment rate',
-    indicator: {
-      id: 'employment-rate-15-64',
-      name: 'Employment rate, ages 15–64',
-      description:
-        'Employment rate for the population aged 15–64; the selected national series is seasonally adjusted.',
-      unit: 'percent',
-      source: 'ISTAT',
-      nativeFrequency: 'quarterly',
-    },
-    regionalNote:
-      'No regional observations are shown. An official regional 15–64 rate has not been verified; values will not be inferred from counts.',
-  },
-  unemployment: {
-    label: 'Unemployment rate',
-    indicator: {
-      id: 'unemployment-rate-15-64',
-      name: 'Unemployment rate, ages 15–64',
-      description:
-        'Unemployment rate for the population aged 15–64; national and regional source series are distinct.',
-      unit: 'percent',
-      source: 'ISTAT',
-      nativeFrequency: 'quarterly',
-    },
-    regionalNote:
-      'No observations are loaded. The national series is seasonally adjusted and the regional series is not; they are not combined.',
-  },
-}
-
-function isIndicatorId(value: string | null): value is IndicatorId {
-  return value === 'gdp' || value === 'employment' || value === 'unemployment'
-}
-
-function getInitialTheme(): Theme {
-  const savedTheme = window.localStorage.getItem('italia-economy-atlas-theme')
-  if (savedTheme === 'light' || savedTheme === 'dark') {
-    return savedTheme
-  }
-
-  return window.matchMedia('(prefers-color-scheme: dark)').matches
-    ? 'dark'
-    : 'light'
+  return (
+    <button
+      aria-label={'Sort by ' + label.toLowerCase()}
+      className="inline-flex items-center gap-1 rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      onClick={onClick}
+      type="button"
+    >
+      {label}
+      <Icon aria-hidden="true" className="size-3.5 text-muted-foreground" />
+    </button>
+  )
 }
 
 export function DashboardPage() {
-  const [selectedIndicatorId, setSelectedIndicatorId] =
-    useState<IndicatorId>('gdp')
-  const [theme, setTheme] = useState<Theme>(getInitialTheme)
-  const [gdpDataset, setGdpDataset] = useState<NormalizedDataset | null>(null)
-  const [gdpLoadError, setGdpLoadError] = useState<string | null>(null)
-  const selectedIndicator = indicators[selectedIndicatorId]
-  const isGdpPoc = selectedIndicatorId === 'gdp'
-  const frequency =
-    selectedIndicator.indicator.nativeFrequency === 'annual'
-      ? 'Annual'
-      : 'Quarterly'
+  const [dataset, setDataset] = useState<NormalizedDataset | null>(null)
+  const [loadError, setLoadError] = useState<string | null>(null)
+  const [selectedTerritoryIds, setSelectedTerritoryIds] =
+    useState<string[]>(defaultTerritoryIds)
+  const [startYear, setStartYear] = useState(2000)
+  const [endYear, setEndYear] = useState(2024)
+  const [sortKey, setSortKey] = useState<SortKey>('value')
+  const [sortDirection, setSortDirection] =
+    useState<SortDirection>('descending')
 
   useEffect(() => {
     const controller = new AbortController()
 
-    async function loadGdpDataset() {
+    async function loadDataset() {
       try {
-        const response = await fetch('/data/gdp-per-capita-eurostat.json', {
-          signal: controller.signal,
-        })
+        const response = await fetch(dataPath, { signal: controller.signal })
         if (!response.ok) {
-          throw new Error(`Dataset request failed: HTTP ${response.status}`)
+          throw new Error('Dataset request failed: HTTP ' + response.status)
         }
-
-        const dataset: unknown = await response.json()
+        const payload: unknown = await response.json()
         if (
-          !isNormalizedDataset(dataset) ||
-          dataset.indicator.id !== indicators.gdp.indicator.id
+          !isNormalizedDataset(payload) ||
+          payload.indicator.id !== 'gdp-per-capita-eurostat'
         ) {
-          throw new Error('The GDP dataset does not match the normalized model')
+          throw new Error('The GDP dataset does not match the expected model')
         }
-        setGdpDataset(dataset)
+        setDataset(payload)
+        setLoadError(null)
       } catch (error) {
-        if (controller.signal.aborted) {
-          return
-        }
-        setGdpLoadError(
+        if (controller.signal.aborted) return
+        setLoadError(
           error instanceof Error ? error.message : 'Unknown dataset error',
         )
       }
     }
 
-    void loadGdpDataset()
+    void loadDataset()
     return () => controller.abort()
   }, [])
 
-  useLayoutEffect(() => {
-    const root = document.documentElement
-    root.classList.toggle('dark', theme === 'dark')
-    root.style.colorScheme = theme
-    window.localStorage.setItem('italia-economy-atlas-theme', theme)
-  }, [theme])
+  const years = useMemo(() => {
+    if (!dataset) return []
+    return Array.from(
+      new Set(dataset.observations.map((observation) => Number(observation.period))),
+    ).sort((a, b) => a - b)
+  }, [dataset])
 
-  return (
-    <main className="mx-auto max-w-6xl space-y-8 px-4 py-8 sm:px-6 lg:py-12">
-      <header className="flex flex-col gap-4 border-b pb-6 sm:flex-row sm:items-start sm:justify-between">
-        <div className="space-y-2">
-          <p className="text-sm font-medium text-muted-foreground">
-            Official data · transparent limitations
-          </p>
-          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-            Italia Economy Atlas
-          </h1>
-          <p className="max-w-2xl text-muted-foreground">
-            Explore Italian economic indicators with their source, frequency,
-            and coverage clearly stated.
-          </p>
-        </div>
-        <div className="flex items-center gap-2">
-          <Button
-            aria-pressed={theme === 'dark'}
-            onClick={() =>
-              setTheme((currentTheme) =>
-                currentTheme === 'dark' ? 'light' : 'dark',
-              )
-            }
-            variant="outline"
-          >
-            {theme === 'dark' ? 'Light mode' : 'Dark mode'}
-          </Button>
-          <Badge
-            className="w-fit"
-            variant={isGdpPoc && gdpDataset ? 'secondary' : 'destructive'}
-          >
-            {isGdpPoc
-              ? gdpDataset
-                ? 'Eurostat GDP loaded'
-                : gdpLoadError
-                  ? 'Eurostat GDP unavailable'
-                  : 'Loading Eurostat GDP'
-              : 'Indicator data unavailable'}
-          </Badge>
-        </div>
-      </header>
+  const territories = useMemo(() => {
+    if (!dataset) return []
+    return [...dataset.territories].sort((a, b) => {
+      if (a.level === 'country') return -1
+      if (b.level === 'country') return 1
+      return a.name.localeCompare(b.name, 'it')
+    })
+  }, [dataset])
 
-      <section
-        aria-labelledby="indicator-selector-heading"
-        className="space-y-3"
-      >
-        <div>
-          <h2
-            className="text-lg font-semibold tracking-tight"
-            id="indicator-selector-heading"
-          >
-            Select an indicator
-          </h2>
-          <p className="text-sm text-muted-foreground">
-            {selectedIndicator.indicator.description}
-          </p>
-        </div>
-        <Tabs
-          value={selectedIndicatorId}
-          onValueChange={(value) => {
-            if (isIndicatorId(value)) {
-              setSelectedIndicatorId(value)
-            }
-          }}
-        >
-          <TabsList
-            aria-label="Economic indicator"
-            className="grid h-auto w-full grid-cols-3 sm:inline-grid sm:w-auto"
-          >
-            <TabsTrigger className="px-3 py-2" value="gdp">
-              GDP
-            </TabsTrigger>
-            <TabsTrigger className="px-3 py-2" value="employment">
-              Employment
-            </TabsTrigger>
-            <TabsTrigger className="px-3 py-2" value="unemployment">
-              Unemployment
-            </TabsTrigger>
-          </TabsList>
-          <TabsContent className="pt-6" value={selectedIndicatorId}>
-            <DashboardSections
-              frequency={frequency}
-              gdpDataset={isGdpPoc ? gdpDataset : null}
-              gdpLoadError={isGdpPoc ? gdpLoadError : null}
-              isGdpPoc={isGdpPoc}
-              selectedIndicator={selectedIndicator}
-              theme={theme}
-            />
-          </TabsContent>
-        </Tabs>
-      </section>
-    </main>
+  const territoryById = useMemo(
+    () => new Map(territories.map((territory) => [territory.id, territory])),
+    [territories],
   )
-}
 
-function DashboardSections({
-  frequency,
-  gdpDataset,
-  gdpLoadError,
-  isGdpPoc,
-  selectedIndicator,
-  theme,
-}: {
-  frequency: string
-  gdpDataset: NormalizedDataset | null
-  gdpLoadError: string | null
-  isGdpPoc: boolean
-  selectedIndicator: DashboardIndicator
-  theme: Theme
-}) {
-  const nationalObservations =
-    gdpDataset?.observations
-      .filter((observation) => observation.territoryId === 'IT')
-      .sort((a, b) => b.period.localeCompare(a.period)) ?? []
-  const nationalLatest = nationalObservations[0]
-  const nationalPrevious = nationalObservations[1]
-  const earliestPeriod = gdpDataset
-    ? [...new Set(gdpDataset.observations.map((observation) => observation.period))]
-        .sort()[0]
-    : null
-  const latestChange =
-    nationalLatest && nationalPrevious
-      ? ((nationalLatest.value / nationalPrevious.value - 1) * 100).toFixed(1)
-      : null
-  const kpis = [
-    {
-      label: 'Latest value',
-      value:
-        isGdpPoc && nationalLatest
-          ? formatNumber(nationalLatest.value)
-          : isGdpPoc && !gdpLoadError
-            ? 'Loading'
-            : '—',
-      detail: isGdpPoc
-        ? `Italy · ${selectedIndicator.indicator.unit}`
-        : `Unit: ${selectedIndicator.indicator.unit}`,
-    },
-    {
-      label: 'Latest period',
-      value: isGdpPoc && nationalLatest ? nationalLatest.period : 'Unavailable',
-      detail: isGdpPoc
-        ? 'Latest period available in the Eurostat dataset.'
-        : `Expected frequency: ${frequency.toLowerCase()}`,
-    },
-    {
-      label: 'Change from prior period',
-      value: isGdpPoc && latestChange ? `${latestChange}%` : '—',
-      detail: isGdpPoc
-        ? `Nominal change from ${nationalPrevious?.period ?? 'the prior period'}; not volume-adjusted.`
-        : 'Not calculated without verified observations.',
-    },
-  ]
-  const chartOption = gdpDataset
-    ? createGdpChartOption(gdpDataset, theme)
+  const selectedYearList = useMemo(
+    () => years.filter((year) => year >= startYear && year <= endYear),
+    [years, startYear, endYear],
+  )
+
+  const yearRows = useMemo(() => {
+    if (!dataset) return []
+    return territories
+      .filter((territory) => territory.level !== 'country')
+      .map((territory) => ({
+        territory,
+        value: getObservation(dataset, territory.id, endYear),
+      }))
+      .filter((row): row is { territory: Territory; value: number } =>
+        row.value !== undefined,
+      )
+  }, [dataset, endYear, territories])
+
+  const sortedRows = useMemo(() => {
+    return [...yearRows].sort((a, b) => {
+      const comparison =
+        sortKey === 'name'
+          ? a.territory.name.localeCompare(b.territory.name, 'it')
+          : a.value - b.value
+      return sortDirection === 'ascending' ? comparison : -comparison
+    })
+  }, [yearRows, sortKey, sortDirection])
+
+  const nationalValue = dataset
+    ? getObservation(dataset, 'IT', endYear)
+    : undefined
+  const nationalPreviousValue = dataset
+    ? getObservation(dataset, 'IT', endYear - 1)
+    : undefined
+  const annualChange =
+    nationalValue !== undefined &&
+    nationalPreviousValue !== undefined &&
+    nationalPreviousValue !== 0
+      ? ((nationalValue - nationalPreviousValue) / nationalPreviousValue) * 100
+      : undefined
+  const territoryValues = yearRows.map((row) => row.value)
+  const territorialSpread = territoryValues.length
+    ? Math.max(...territoryValues) - Math.min(...territoryValues)
+    : undefined
+  const dateRetrieved = dataset
+    ? new Intl.DateTimeFormat('en-GB', {
+        dateStyle: 'medium',
+      }).format(new Date(dataset.metadata.retrievedAt))
     : null
 
-  return (
-    <div className="space-y-8">
-      <section aria-labelledby="kpi-heading" className="space-y-4">
-        <div>
-          <h2 className="text-xl font-semibold tracking-tight" id="kpi-heading">
-            Key indicators
-          </h2>
-          <p className="text-sm text-muted-foreground">
-            {isGdpPoc
-              ? gdpDataset
-                ? 'Eurostat observations are loaded for Italy and 21 NUTS 2 units.'
-                : gdpLoadError
-                  ? `The normalized Eurostat dataset could not be loaded: ${gdpLoadError}`
-                  : 'Loading the normalized Eurostat GDP dataset.'
-              : 'ISTAT data is not loaded for this indicator. No observations or production values are displayed.'}
-          </p>
-        </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {kpis.map((kpi) => (
-            <Card key={kpi.label}>
-              <CardHeader>
-                <CardTitle>
-                  <h3 className="text-sm font-medium">{kpi.label}</h3>
-                </CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-2">
-                <p className="text-2xl font-semibold tracking-tight">
-                  {kpi.value}
-                </p>
-                <p className="text-sm text-muted-foreground">{kpi.detail}</p>
-                <Badge variant="secondary">
-                  {isGdpPoc && gdpDataset ? 'Verified source' : 'Unavailable'}
-                </Badge>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-      </section>
-
-      <div className="grid gap-6 lg:grid-cols-2">
-        <section aria-labelledby="regional-heading" className="space-y-4">
-          <div>
-            <h2
-              className="text-xl font-semibold tracking-tight"
-              id="regional-heading"
-            >
-              Regional comparison
-            </h2>
-            <p className="text-sm text-muted-foreground">
-              {isGdpPoc && gdpDataset
-                ? 'Select territories in the chart legend to compare their historical series.'
-                : 'Territory-level values are withheld until verified observations are available.'}
-            </p>
-          </div>
-          <Card>
-            <CardHeader>
-              <CardTitle>
-                <h3 className="text-base font-medium">
-                  {isGdpPoc ? 'Territorial coverage' : 'No regional data'}
-                </h3>
-              </CardTitle>
-              <CardDescription>
-                {selectedIndicator.regionalNote}
-              </CardDescription>
-            </CardHeader>
-            <CardContent>
-              <Badge variant="secondary">
-                {isGdpPoc && gdpDataset
-                  ? `${gdpDataset.territories.filter((territory) => territory.level !== 'country').length} territories`
-                  : 'No observations'}
-              </Badge>
-            </CardContent>
-          </Card>
-        </section>
-
-        <section aria-labelledby="trend-heading" className="space-y-4">
-          <div>
-            <h2
-              className="text-xl font-semibold tracking-tight"
-              id="trend-heading"
-            >
-              Historical trend
-            </h2>
-            <p className="text-sm text-muted-foreground">
-              {isGdpPoc && gdpDataset
-                ? `Annual observations from ${earliestPeriod ?? 'the earliest available period'} to ${nationalLatest?.period ?? 'the latest available period'}`
-                : 'A chart will appear only after verified historical data is loaded.'}
-            </p>
-          </div>
-          <Card className="h-full">
-            <CardHeader>
-              <CardTitle>
-                <h3 className="text-base font-medium">
-                  {isGdpPoc && gdpDataset
-                    ? 'Regional GDP per inhabitant'
-                    : 'Trend unavailable'}
-                </h3>
-              </CardTitle>
-              <CardDescription>
-                {isGdpPoc && gdpDataset
-                  ? 'Current-market-price estimates, euro per inhabitant. Use the legend to compare territories.'
-                  : gdpLoadError && isGdpPoc
-                    ? gdpLoadError
-                    : `No verified time series is available for ${selectedIndicator.indicator.name.toLowerCase()}.`}
-              </CardDescription>
-            </CardHeader>
-            <CardContent>
-              {chartOption ? (
-                <ReactEChartsCore
-                  aria-label={`Regional GDP per inhabitant from ${earliestPeriod ?? 'the earliest available period'} to ${nationalLatest?.period ?? 'the latest available period'}`}
-                  echarts={echarts}
-                  option={chartOption}
-                  style={{ height: 420, width: '100%' }}
-                />
-              ) : (
-                <Badge variant="secondary">
-                  {gdpLoadError && isGdpPoc ? 'Dataset unavailable' : 'No observations'}
-                </Badge>
-              )}
-            </CardContent>
-          </Card>
-        </section>
-      </div>
-
-      <section aria-labelledby="source-heading" className="space-y-4">
-        <div>
-          <h2
-            className="text-xl font-semibold tracking-tight"
-            id="source-heading"
-          >
-            Source and update
-          </h2>
-          <p className="text-sm text-muted-foreground">
-            {gdpDataset
-              ? 'Source, publication edition, retrieval date, and limitations.'
-              : 'No dataset has been retrieved for this indicator.'}
-          </p>
-        </div>
-        <Card>
-          <CardContent className="space-y-4 pt-5">
-            <dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              <MetadataItem
-                label="Source"
-                value={
-                  gdpDataset?.metadata.source ??
-                  selectedIndicator.indicator.source
-                }
-              />
-              <MetadataItem
-                label="Indicator"
-                value={selectedIndicator.indicator.name}
-              />
-              <MetadataItem
-                label={gdpDataset ? 'Source edition' : 'Last successful update'}
-                value={gdpDataset?.metadata.edition ?? 'Not available'}
-              />
-              <div className="space-y-1">
-                <dt className="text-sm text-muted-foreground">
-                  {gdpDataset ? 'Retrieved' : 'Latest source check'}
-                </dt>
-                <dd className="font-medium">
-                  {gdpDataset ? (
-                    <time dateTime={gdpDataset.metadata.retrievedAt}>
-                      {gdpDataset.metadata.retrievedAt}
-                    </time>
-                  ) : (
-                    'Not available'
-                  )}
-                </dd>
-              </div>
-            </dl>
-            {gdpDataset ? (
-              <div className="space-y-2 text-sm text-muted-foreground">
-                <p>
-                  <a
-                    className="underline underline-offset-4"
-                    href={gdpDataset.metadata.sourceUrl}
-                    rel="noreferrer"
-                    target="_blank"
-                  >
-                    Open the Eurostat Statistics API query
-                  </a>
-                  {' · '}
-                  <a
-                    className="underline underline-offset-4"
-                    href="https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table"
-                    rel="noreferrer"
-                    target="_blank"
-                  >
-                    Eurostat dataset documentation
-                  </a>
-                </p>
-                {gdpDataset.metadata.methodologicalNotes.map((note) => (
-                  <p key={note}>{note}</p>
-                ))}
-              </div>
-            ) : (
-              <p className="text-sm text-muted-foreground">
-                No dataset has been retrieved for this indicator.
-              </p>
-            )}
-          </CardContent>
-        </Card>
-      </section>
-    </div>
+  const palette = [1, 2, 3, 4, 5].map((index) =>
+    getChartColor('--chart-' + index),
   )
-}
+  const foreground = getChartColor('--muted-foreground')
+  const border = getChartColor('--border')
 
-function createGdpChartOption(
-  dataset: NormalizedDataset,
-  theme: Theme,
-): EChartsOption {
-  const territories = dataset.territories.filter(
-    (territory) => territory.level !== 'country',
-  )
-  const periods = [
-    ...new Set(dataset.observations.map((observation) => observation.period)),
-  ].sort()
-  const values = new Map(
-    dataset.observations.map((observation) => [
-      `${observation.territoryId}:${observation.period}`,
-      observation.value,
-    ]),
-  )
-  const selected = Object.fromEntries(
-    territories.map((territory) => [
-      territory.name,
-      territory.id === 'ITC1' || territory.id === 'ITC4',
-    ]),
-  )
-
-  return {
-    textStyle: {
-      color: theme === 'dark' ? '#e5e7eb' : '#374151',
-    },
-    tooltip: { trigger: 'axis' },
+  const lineOption: EChartsOption = {
+    animationDuration: 250,
+    color: palette,
+    grid: { top: 24, right: 24, bottom: 56, left: 76 },
     legend: {
+      bottom: 0,
+      left: 'center',
+      textStyle: { color: foreground },
       type: 'scroll',
-      top: 0,
-      selected,
     },
-    grid: { left: 64, right: 24, top: 56, bottom: 40 },
+    tooltip: {
+      trigger: 'axis',
+      valueFormatter: (value) => formatEuro(Number(value)),
+    },
     xAxis: {
       type: 'category',
-      name: 'Year',
-      data: periods,
+      data: selectedYearList.map(String),
+      boundaryGap: false,
+      axisLabel: { color: foreground },
+      axisLine: { lineStyle: { color: border } },
+      axisTick: { show: false },
     },
     yAxis: {
       type: 'value',
-      name: 'Euro / inhabitant',
+      scale: true,
+      axisLabel: {
+        color: foreground,
+        formatter: (value: number) => formatCompactEuro(value),
+      },
+      axisLine: { show: false },
+      axisTick: { show: false },
+      splitLine: { lineStyle: { color: border, type: 'dashed' } },
     },
-    series: territories.map((territory) => ({
-      name: territory.name,
-      type: 'line',
-      data: periods.map(
-        (period) => values.get(`${territory.id}:${period}`) ?? null,
-      ),
-      showSymbol: true,
-    })),
+    series: selectedTerritoryIds.flatMap((territoryId) => {
+      const territory = territoryById.get(territoryId)
+      if (!territory || !dataset) return []
+      return [
+        {
+          name: territory.name,
+          type: 'line' as const,
+          showSymbol: false,
+          emphasis: { focus: 'series' as const },
+          data: selectedYearList.map((year) =>
+            getObservation(dataset, territoryId, year) ?? null,
+          ),
+        },
+      ]
+    }),
   }
-}
 
-function formatNumber(value: number) {
-  return new Intl.NumberFormat('en-GB', {
-    maximumFractionDigits: 2,
-  }).format(value)
-}
+  const rankedRows = [...yearRows].sort((a, b) => b.value - a.value)
+  const rankingOption: EChartsOption = {
+    animationDuration: 250,
+    color: [palette[1] || palette[0]],
+    grid: { top: 8, right: 20, bottom: 28, left: 132 },
+    tooltip: {
+      trigger: 'axis',
+      axisPointer: { type: 'shadow' },
+      valueFormatter: (value) => formatEuro(Number(value)),
+    },
+    xAxis: {
+      type: 'value',
+      axisLabel: {
+        color: foreground,
+        formatter: (value: number) => formatCompactEuro(value),
+      },
+      axisLine: { show: false },
+      axisTick: { show: false },
+      splitLine: { lineStyle: { color: border, type: 'dashed' } },
+    },
+    yAxis: {
+      type: 'category',
+      inverse: true,
+      data: rankedRows.map((row) => row.territory.name),
+      axisLabel: {
+        color: foreground,
+        width: 120,
+        overflow: 'truncate',
+      },
+      axisLine: { show: false },
+      axisTick: { show: false },
+    },
+    series: [
+      {
+        type: 'bar',
+        data: rankedRows.map((row) => row.value),
+        barMaxWidth: 14,
+        itemStyle: { borderRadius: [0, 4, 4, 0] },
+        emphasis: { focus: 'self' },
+      },
+    ],
+  }
 
-function MetadataItem({ label, value }: { label: string; value: string }) {
+  const rankingEvents = {
+    click: (params: { name?: string }) => {
+      const clickedTerritory = rankedRows.find(
+        (row) => row.territory.name === params.name,
+      )?.territory
+      if (!clickedTerritory) return
+      setSelectedTerritoryIds((current) =>
+        current.includes(clickedTerritory.id)
+          ? current.filter((id) => id !== clickedTerritory.id)
+          : [...current, clickedTerritory.id],
+      )
+    },
+  }
+
+  function updateSort(nextKey: SortKey) {
+    if (sortKey === nextKey) {
+      setSortDirection((current) =>
+        current === 'ascending' ? 'descending' : 'ascending',
+      )
+    } else {
+      setSortKey(nextKey)
+      setSortDirection(nextKey === 'name' ? 'ascending' : 'descending')
+    }
+  }
+
+  function resetFilters() {
+    setSelectedTerritoryIds(defaultTerritoryIds)
+    if (years.length) {
+      setStartYear(years[0])
+      setEndYear(years[years.length - 1])
+    }
+  }
+
+  function changeStartYear(value: string | null) {
+    if (value === null) return
+    const nextYear = Number(value)
+    setStartYear(nextYear)
+    if (nextYear > endYear) setEndYear(nextYear)
+  }
+
+  function changeEndYear(value: string | null) {
+    if (value === null) return
+    const nextYear = Number(value)
+    setEndYear(nextYear)
+    if (nextYear < startYear) setStartYear(nextYear)
+  }
+
+  if (!dataset) {
+    return (
+      <div className="mx-auto w-full max-w-[1600px] space-y-6 p-4 md:p-6 lg:p-8">
+        <div>
+          <p className="text-sm text-muted-foreground">Economic indicators</p>
+          <h1 className="mt-1 text-2xl font-semibold tracking-tight">
+            GDP per capita
+          </h1>
+        </div>
+        {loadError ? (
+          <Card role="alert">
+            <CardHeader>
+              <CardTitle>GDP data could not be loaded</CardTitle>
+              <CardDescription>{loadError}</CardDescription>
+            </CardHeader>
+          </Card>
+        ) : (
+          <ChartLoading label="Loading GDP data" />
+        )}
+      </div>
+    )
+  }
+
   return (
-    <div className="space-y-1">
-      <dt className="text-sm text-muted-foreground">{label}</dt>
-      <dd className="font-medium">{value}</dd>
+    <div className="mx-auto w-full max-w-[1600px] space-y-6 p-4 md:p-6 lg:p-8">
+      <section className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="space-y-2">
+          <p className="text-sm font-medium text-muted-foreground">
+            Economic indicators
+          </p>
+          <h1 className="text-3xl font-semibold tracking-tight">
+            GDP per capita
+          </h1>
+          <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+            <span>Annual · euro per inhabitant</span>
+            <span aria-hidden="true">·</span>
+            <Badge variant="outline">Current market prices</Badge>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <Badge variant="secondary">Eurostat</Badge>
+          <span className="text-sm text-muted-foreground">
+            {years[0]}–{years[years.length - 1]}
+          </span>
+        </div>
+      </section>
+
+      <Card className="overflow-visible">
+        <CardContent className="grid gap-4 pt-5 md:grid-cols-[minmax(0,1.5fr)_minmax(260px,1fr)_auto] md:items-end">
+          <div className="min-w-0 space-y-2">
+            <Label htmlFor="territory-filter-input">Territories</Label>
+            <Combobox
+              autoHighlight
+              multiple
+              value={selectedTerritoryIds}
+              onValueChange={(value) => setSelectedTerritoryIds(value)}
+              itemToStringLabel={(id) => territoryById.get(id)?.name ?? id}
+            >
+              <ComboboxChips className="min-h-9 bg-background">
+                {selectedTerritoryIds.map((id) => {
+                  const territory = territoryById.get(id)
+                  return territory ? (
+                    <ComboboxChip key={id}>
+                      {territory.name}
+                    </ComboboxChip>
+                  ) : null
+                })}
+                <ComboboxChipsInput
+                  aria-label="Search and add territories"
+                  id="territory-filter-input"
+                  placeholder="Search or add…"
+                />
+              </ComboboxChips>
+              <ComboboxContent>
+                <ComboboxList>
+                  {territories.map((territory) => (
+                    <ComboboxItem key={territory.id} value={territory.id}>
+                      <span>{territory.name}</span>
+                      {territory.level === 'country' ? (
+                        <span className="ml-auto text-xs text-muted-foreground">
+                          Country
+                        </span>
+                      ) : territory.level === 'autonomous-province' ? (
+                        <span className="ml-auto text-xs text-muted-foreground">
+                          Autonomous province
+                        </span>
+                      ) : null}
+                    </ComboboxItem>
+                  ))}
+                  <ComboboxEmpty>No territories found.</ComboboxEmpty>
+                </ComboboxList>
+              </ComboboxContent>
+            </Combobox>
+          </div>
+
+          <fieldset className="grid min-w-0 grid-cols-2 gap-3">
+            <legend className="sr-only">Year range</legend>
+            <div className="space-y-2">
+              <Label htmlFor="start-year">From</Label>
+              <Select value={String(startYear)} onValueChange={changeStartYear}>
+                <SelectTrigger aria-label="Start year" className="w-full" id="start-year">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {years.map((year) => (
+                    <SelectItem key={year} value={String(year)}>
+                      {year}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="end-year">To</Label>
+              <Select value={String(endYear)} onValueChange={changeEndYear}>
+                <SelectTrigger aria-label="End year" className="w-full" id="end-year">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {years.map((year) => (
+                    <SelectItem key={year} value={String(year)}>
+                      {year}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+          </fieldset>
+
+          <Button onClick={resetFilters} variant="outline">
+            <ArrowCounterClockwise aria-hidden="true" />
+            Reset
+          </Button>
+        </CardContent>
+      </Card>
+
+      <section aria-label="Key figures" className="grid gap-4 sm:grid-cols-3">
+        <Card>
+          <CardHeader>
+            <CardDescription>Italy · {endYear}</CardDescription>
+            <CardTitle className="text-2xl tabular-nums">
+              {formatEuro(nationalValue)}
+            </CardTitle>
+          </CardHeader>
+          <CardContent className="text-xs text-muted-foreground">
+            GDP per inhabitant
+          </CardContent>
+        </Card>
+        <Card>
+          <CardHeader>
+            <CardDescription>Annual change · nominal</CardDescription>
+            <CardTitle className="text-2xl tabular-nums">
+              {annualChange === undefined
+                ? '—'
+                : (annualChange > 0 ? '+' : '') +
+                  numberFormat.format(annualChange) +
+                  '%'}
+            </CardTitle>
+          </CardHeader>
+          <CardContent className="text-xs text-muted-foreground">
+            Italy, compared with {endYear - 1}
+          </CardContent>
+        </Card>
+        <Card>
+          <CardHeader>
+            <CardDescription>Territorial spread · {endYear}</CardDescription>
+            <CardTitle className="text-2xl tabular-nums">
+              {formatEuro(territorialSpread)}
+            </CardTitle>
+          </CardHeader>
+          <CardContent className="text-xs text-muted-foreground">
+            Difference between the highest and lowest of 21 units
+          </CardContent>
+        </Card>
+      </section>
+
+      <section
+        aria-label="GDP per capita charts"
+        className="grid min-w-0 gap-4 lg:grid-cols-[minmax(0,1.7fr)_minmax(340px,1fr)]"
+      >
+        <Card className="min-w-0">
+          <CardHeader>
+            <CardTitle>GDP per capita over time</CardTitle>
+            <CardDescription>
+              Select territories above or click a territory in the ranking to
+              compare its annual values.
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            {selectedTerritoryIds.length ? (
+              <div
+                aria-label="GDP per capita trend chart"
+                className="h-[360px] w-full sm:h-[420px]"
+                role="img"
+              >
+                <ReactEChartsCore
+                  echarts={echarts}
+                  option={lineOption}
+                  notMerge
+                  lazyUpdate
+                  style={{ height: '100%', width: '100%' }}
+                />
+              </div>
+            ) : (
+              <div className="flex h-[360px] items-center justify-center rounded-xl border border-dashed px-6 text-center text-sm text-muted-foreground">
+                Add at least one territory to show the trend.
+              </div>
+            )}
+          </CardContent>
+        </Card>
+
+        <Card className="min-w-0">
+          <CardHeader>
+            <CardTitle>Territorial comparison · {endYear}</CardTitle>
+            <CardDescription>
+              All 21 source units, highest to lowest. Select a bar to add or
+              remove it from the trend chart.
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <div
+              aria-label="Territorial GDP per capita ranking chart"
+              className="h-[500px] w-full"
+              role="img"
+            >
+              <ReactEChartsCore
+                echarts={echarts}
+                option={rankingOption}
+                onEvents={rankingEvents}
+                notMerge
+                lazyUpdate
+                style={{ height: '100%', width: '100%' }}
+              />
+            </div>
+          </CardContent>
+        </Card>
+      </section>
+
+      <Card>
+        <CardHeader>
+          <CardTitle>Territorial data · {endYear}</CardTitle>
+          <CardDescription>
+            Click a territory name to include or remove it from the trend chart.
+            Values are in euros per inhabitant.
+          </CardDescription>
+          <CardAction>
+            <Button
+              onClick={() =>
+                downloadCsv(dataset, selectedTerritoryIds, startYear, endYear)
+              }
+              size="sm"
+              variant="outline"
+            >
+              <DownloadSimple aria-hidden="true" />
+              <span className="hidden sm:inline">Export CSV</span>
+              <span className="sr-only sm:hidden">Export filtered data as CSV</span>
+            </Button>
+          </CardAction>
+        </CardHeader>
+        <CardContent>
+          <Table>
+            <TableHeader>
+              <TableRow>
+                <TableHead aria-sort={
+                  sortKey === 'name' ? sortDirection : 'none'
+                }>
+                  <SortButton
+                    active={sortKey === 'name'}
+                    direction={sortDirection}
+                    label="Territory"
+                    onClick={() => updateSort('name')}
+                  />
+                </TableHead>
+                <TableHead className="text-right" aria-sort={
+                  sortKey === 'value' ? sortDirection : 'none'
+                }>
+                  <span className="flex justify-end">
+                    <SortButton
+                      active={sortKey === 'value'}
+                      direction={sortDirection}
+                      label="GDP per capita"
+                      onClick={() => updateSort('value')}
+                    />
+                  </span>
+                </TableHead>
+                <TableHead className="w-28 text-right">Trend</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              {sortedRows.map(({ territory, value }) => {
+                const isSelected = selectedTerritoryIds.includes(territory.id)
+                return (
+                  <TableRow key={territory.id}>
+                    <TableCell>
+                      <button
+                        aria-pressed={isSelected}
+                        className="rounded-sm text-left outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring"
+                        onClick={() =>
+                          setSelectedTerritoryIds((current) =>
+                            isSelected
+                              ? current.filter((id) => id !== territory.id)
+                              : [...current, territory.id],
+                          )
+                        }
+                        type="button"
+                      >
+                        {territory.name}
+                      </button>
+                      {territory.level === 'autonomous-province' ? (
+                        <span className="ml-2 text-xs text-muted-foreground">
+                          Autonomous province
+                        </span>
+                      ) : null}
+                    </TableCell>
+                    <TableCell className="text-right font-medium tabular-nums">
+                      {formatEuro(value)}
+                    </TableCell>
+                    <TableCell className="text-right">
+                      {isSelected ? (
+                        <Badge variant="secondary">In chart</Badge>
+                      ) : (
+                        <span className="text-xs text-muted-foreground">—</span>
+                      )}
+                    </TableCell>
+                  </TableRow>
+                )
+              })}
+            </TableBody>
+          </Table>
+        </CardContent>
+      </Card>
+
+      <Accordion>
+        <AccordionItem value="source-methodology">
+          <AccordionTrigger>Source and methodology</AccordionTrigger>
+          <AccordionContent>
+            <div className="space-y-3 text-muted-foreground">
+              <p>
+                Source: {dataset.metadata.source}. Dataset{' '}
+                <a
+                  href={dataset.metadata.sourceUrl}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  nama_10r_2gdp on Eurostat
+                </a>
+                . Snapshot retrieved {dateRetrieved}.
+              </p>
+              <p>
+                This is GDP per inhabitant at current market prices. It is a
+                nominal series and is not adjusted for inflation. Eurostat
+                regional estimates may be revised across the time series.
+              </p>
+              <p>
+                The comparison preserves 21 source units: 19 regions and the
+                autonomous provinces of Bolzano and Trento. No aggregation is
+                applied.
+              </p>
+              <ul className="list-disc space-y-1 pl-5">
+                {dataset.metadata.methodologicalNotes.map((note) => (
+                  <li key={note}>{note}</li>
+                ))}
+              </ul>
+            </div>
+          </AccordionContent>
+        </AccordionItem>
+      </Accordion>
     </div>
   )
 }

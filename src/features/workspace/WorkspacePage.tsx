@@ -4,6 +4,7 @@ import {
   CircleNotch,
   FolderSimple,
 } from '@phosphor-icons/react'
+import { DashboardPage } from '@/features/dashboard/DashboardPage'
 import {
   Sidebar,
   SidebarContent,
@@ -125,7 +126,9 @@ export function WorkspacePage() {
         <main
           aria-label={currentPage === 'dashboard' ? 'Dashboard' : 'Projects'}
           className="flex min-h-0 flex-1 flex-col"
-        />
+        >
+          {currentPage === 'dashboard' ? <DashboardPage /> : null}
+        </main>
       </SidebarInset>
     </SidebarProvider>
   )
