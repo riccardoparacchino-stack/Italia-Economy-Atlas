@@ -1,6 +1,6 @@
 # Italia Economy Atlas
 
-A lightweight, open-source static dashboard foundation for visualising public Italian economic data.
+A lightweight, open-source static dashboard foundation for exploring public European economic data.
 
 ## Requirements
 
@@ -52,10 +52,10 @@ chain-linked `L_2020` series.
 `npm run data:refresh:eurostat` retrieves the separate Eurostat
 `nama_10r_2gdp` API dataset and writes
 `public/data/gdp-per-capita-eurostat.json`. It covers Italy and 21 NUTS 2
-territories for 2000–2024 and is the dashboard's primary GDP source. It remains
-separate from the ISTAT workbook dataset; observations are never combined.
-Source and coverage limits are displayed in the dashboard and documented in
-[`docs/data-sources.md`](docs/data-sources.md).
+territories for 2000–2024 and remains the source for the Italian GDP comparison
+project and its retained legacy dashboard component. It remains separate from
+the ISTAT workbook dataset; observations are never combined.
+Source and coverage limits are documented in [`docs/data-sources.md`](docs/data-sources.md).
 
 `npm run data:refresh:eurostat:regional` refreshes separate static Eurostat
 datasets for net disposable household income per inhabitant
@@ -65,7 +65,8 @@ Italy's 21 NUTS 2 units and adds the EU27's 92 NUTS 1 macroregions under NUTS
 2023 for compensation. The EU files are complete through 2023 for both
 indicators; earlier missing observations remain omitted. Compensation includes
 employer social contributions and is not an individual gross or net salary.
-The files are not loaded by the UI. The `Refresh Eurostat regional benchmarks`
+The EU NUTS 1 files feed the European Dashboard; Italian NUTS 2 files remain
+available for future features. The `Refresh Eurostat regional benchmarks`
 workflow can be started manually and also checks monthly; it opens or updates a
 review pull request only when source or normalized data changes.
 
@@ -121,7 +122,10 @@ docs/            project documentation
 
 The current app shell is a focused adaptation of shadcn's `dashboard-01`
 layout with Dashboard, Projects and an empty Documents section. Dashboard
-visualizes the Eurostat GDP-per-capita dataset. Projects contains a working POC
+visualizes EU27 NUTS 1 household disposable income and employee compensation
+through a choropleth map, rankings, a selected-region time series and a data
+table. The Italian GDP dataset remains available but its previous dashboard
+composition is retained as unrouted legacy code. Projects contains a working POC
 that compares a selected territory's latest available GDP-per-capita value
 (currently 2024) with Italy's national value and reports its position among the
 21 Eurostat territorial units. This is a GDP comparison POC, not a wage
@@ -130,9 +134,9 @@ wage extension covers Italian collective agreement minima (CCNL), consumer-
 price inflation and illustrative gross-to-net pay/purchasing-power scenarios.
 A manually curated C3/FOI fixture and an F012 cooperative fixture have
 standalone validators, but there is no automated CCNL/FOI source refresh, wage
-calculation engine or wage dashboard. The Eurostat regional benchmark refresh
-is separate and does not estimate an individual's salary. Neither fixture is
-consumed by the dashboard or Projects POC.
+calculation engine or wage dashboard. The regional benchmark refresh does not
+estimate an individual's salary. Neither fixture is consumed by the dashboard
+or Projects POC.
 
 The extension retains Vite + React + TypeScript and the static JSON pipeline.
 Source retrieval and normalization belong in scripts; browser code remains a

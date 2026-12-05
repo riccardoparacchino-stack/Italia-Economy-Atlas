@@ -41,7 +41,8 @@ labels to the documented ISTAT codes, validates the table, and writes
 `npm run data:refresh:eurostat` independently retrieves Eurostat dataset
 `nama_10r_2gdp` and writes
 `public/data/gdp-per-capita-eurostat.json`. The two source datasets remain
-separate, and the dashboard now uses the Eurostat file as its primary GDP source.
+separate. The Eurostat dataset powered the original Italian GDP dashboard and
+continues to support the Projects POC.
 
 ### 3. Validate data and coverage — Done
 
@@ -57,12 +58,10 @@ expected finite positive observations before writing the normalized file.
 
 ### 4. Visualize the POC — Done
 
-The dashboard loads `public/data/gdp-per-capita-eurostat.json` and uses ECharts
-to display the Eurostat 2000–2024 regional series. Piemonte and Lombardia are
-selected initially; the legend enables comparison with all other NUTS 2 units.
-The ISTAT workbook remains available as a separate static dataset but is not
-loaded into the dashboard. Source links, unit, update information, and
-limitations are visible.
+The original Italian GDP dashboard loads `public/data/gdp-per-capita-eurostat.json`
+and displays the Eurostat 2000–2024 series. Its composition is retained as
+unrouted legacy code after the European dashboard was introduced. The ISTAT
+workbook remains a separate static dataset.
 
 ### 5. Evaluate POC viability — Partial
 
@@ -129,8 +128,9 @@ Eurostat `nama_10r_2hhinc` (net disposable household income per inhabitant) and
 actual coverage, and writes separate normalized JSON files for Italy's 21
 NUTS 2 units and the EU27's 92 NUTS 1 macroregions. Italy keeps Bolzano and
 Trento separate. The EU series use the official NUTS 2024 code list and are
-distinct from the Italian NUTS 2 files. None of these files are loaded by
-Dashboard or Projects or change the GDP POC.
+distinct from the Italian NUTS 2 files. The EU NUTS 1 files now feed the
+European Dashboard; the Italian files remain available for future features.
+These benchmarks do not replace or change the GDP comparison POC.
 
 The Italian extracts contain 550 income observations through 2024 and 528
 compensation observations through 2023. The EU NUTS 1 extracts contain 1,976
@@ -147,8 +147,17 @@ editions. These series are macroeconomic benchmarks, not personal salaries.
 These are regional economic benchmarks, not personal salary estimates:
 household disposable income is per inhabitant, while ESA 2010 compensation per
 employee includes employer social contributions. Neither should be presented
-as net pay, an individual's gross salary, or a CCNL minimum. UI integration and
-any salary comparison remain separate product decisions.
+as net pay, an individual's gross salary, or a CCNL minimum.
+
+### European macroregional dashboard — Implemented
+
+Dashboard consumes the two EU27 NUTS 1 benchmark files and displays a GISCO
+NUTS 2024 choropleth, indicator and year filters, coverage and range summaries,
+a top/bottom comparison, a selected macroregion's time series, and a table with
+CSV export. The map geometry is stored locally and filtered to the 92 EU27
+NUTS 1 units; the browser makes no Eurostat or GISCO requests. The previous
+Italy-only GDP dashboard remains as unrouted legacy code. GDP remains available
+to Projects but is not yet a European Dashboard indicator.
 
 ## Out of scope
 
@@ -277,8 +286,9 @@ values, provenance, and evidence gates stay in the source audit.
 
 - Only after the data and calculation gates pass, add an opt-in wage/purchasing
   power view using validated static JSON.
-- Preserve the current GDP view and its source-specific units, periods, codes
-  and metadata, along with the Projects GDP comparison POC. No new framework,
+- Preserve the European macroregional dashboard and the Projects GDP
+  comparison POC, along with GDP datasets and their source-specific units,
+  periods, codes and metadata. No new framework,
   backend, database or upstream browser access.
 - Track deployment/update timestamps and display source vintages, rule versions,
   limitations and model assumptions.
@@ -286,7 +296,8 @@ values, provenance, and evidence gates stay in the source audit.
 **Current status:** the C011/FOI and F012 fixtures are bounded, manually
 curated samples; neither has an automated source refresh. The Eurostat regional
 income and compensation datasets have a separate static refresh script and
-monthly/manual pull-request workflow; they are macro benchmarks and are not
-used by the app. No production CCNL, FOI, tax-rule or contribution pipeline,
+monthly/manual pull-request workflow; they are macro benchmarks used by the
+European Dashboard. No production CCNL, FOI, tax-rule or contribution pipeline,
 personal salary calculation engine, or wage dashboard exists. The source and
-continuity gates above remain open; GDP data and pipelines are unchanged.
+continuity gates above remain open; existing GDP data and pipelines are
+unchanged.

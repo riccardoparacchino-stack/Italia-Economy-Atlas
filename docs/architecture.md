@@ -2,11 +2,12 @@
 
 ## Current scope
 
-This repository contains a static React dashboard for Eurostat GDP per capita
-and a Projects POC that compares one territory's latest available GDP per
-capita value (currently 2024) with the Italy national value. The comparison
-reports percentage deviation, a status within a documented ±5% band, and rank
-among the 21 source territorial units.
+This repository contains a static React dashboard for EU27 NUTS 1 Eurostat
+household disposable income and employee compensation, plus a Projects POC
+that compares one Italian territory's latest available GDP per capita
+(currently 2024) with Italy's national value. The comparison reports
+percentage deviation, a status within a documented ±5% band, and rank among
+the 21 source territorial units.
 The Projects index has one card that opens a form; the form selects a region or
 autonomous province and reads that unit's GDP value from the static dataset.
 Monthly-installment and CCNL controls are disabled wage-feature placeholders
@@ -15,13 +16,15 @@ benchmark; the 21 territorial values are not averaged without population
 weights. The top percentage is the selected unit's descending rank divided by
 the 21 units. This POC does not calculate wages. The ISTAT workbook and
 Eurostat API retrieval scripts produce separate normalized GDP datasets; the
-Dashboard and Projects POC consume the Eurostat dataset. Employment and
+Projects POC consumes the Eurostat GDP dataset. The previous Italy-only GDP
+dashboard composition is retained as unrouted legacy code. Employment and
 unemployment remain unimplemented. CCNL, inflation, fiscal and contribution
 models described in the linked documents are planned wage extensions, not
 existing application functionality. Separate Eurostat household-income and
-employee-compensation datasets are also refreshed into `public/data/`, but
-remain unconsumed by the UI. These include Italian NUTS 2 data and EU27 NUTS 1
-macroregional data under NUTS 2024; they do not implement a salary calculator. One
+employee-compensation datasets are refreshed into `public/data/`; the EU27
+NUTS 1 files feed the Dashboard, while Italian NUTS 2 files remain available
+for future features. These NUTS 2024 benchmarks do not implement a salary
+calculator. One
 manually curated C3/FOI sample and a
 standalone validator exist for source/schema validation; neither the Dashboard
 nor Projects POC loads that sample. A separate F012 Edilizia Cooperative fixture and
@@ -32,7 +35,8 @@ application does not load it either.
 
 - `src/components/` contains reusable presentation components.
 - `src/components/ui/` contains shadcn/ui primitives used by the dashboard shell.
-- `src/features/dashboard/` loads the static Eurostat dataset and composes the dashboard charts, table, filters and source notes.
+- `src/features/dashboard/DashboardPage.tsx` loads the two EU27 NUTS 1 benchmark datasets and composes the European map, regional comparisons, selected-region trend, filters, table and source notes.
+- `src/features/dashboard/ItalyDashboardLegacyPage.tsx` retains the previous Italy-only GDP dashboard code; it is not routed by the app shell.
 - `src/features/projects/` contains the Projects index and GDP comparison POC. The project reads the same normalized Eurostat dataset; it does not call an upstream provider.
 - `src/data/` contains the normalized application model and its runtime
   validator, rather than exposing ISTAT response objects. See [the data
@@ -62,8 +66,9 @@ application does not load it either.
   C3/FOI sample. `npm run data:validate:f012` and `npm run test:f012` operate
   on the F012 sample. These scripts are validation tooling, not dashboard
   features or source refresh pipelines.
-- `src/features/dashboard/` fetches the generated Eurostat JSON and presents it
-  with ECharts; browser code never calls Eurostat or ISTAT.
+- `src/features/dashboard/` fetches generated normalized Eurostat JSON and the
+  local NUTS GeoJSON map asset, then presents them with ECharts. Browser code
+  never calls Eurostat, ISTAT or GISCO.
 - Future source-specific scripts may produce separate normalized static
   contract, FOI, fiscal-rule and contribution-rule datasets. Their proposed
   contracts are documented in [contract data models](data-model-contracts.md),
@@ -77,10 +82,11 @@ application does not load it either.
 ## Data boundary
 
 Each retrieval script maps one source to the stable normalized model and
-rejects missing territories, periods, or invalid values. Source datasets stay
-separate; the Dashboard and Projects POC load the Eurostat static JSON and
-validate its model shape. No backend, database, authentication, or client-side
-upstream request is used.
+rejects invalid data. Source datasets stay separate; the Dashboard validates
+and loads the EU NUTS 1 income and compensation JSON, while the Projects POC
+loads Italy's Eurostat GDP JSON. Map geometry is derived from the official
+GISCO NUTS 2024 level-1 GeoJSON and stored in `public/maps/`. No backend,
+database, authentication, or client-side upstream request is used.
 
 ## Planned CCNL and purchasing-power extension
 
@@ -117,8 +123,8 @@ inventory, placement rules, and the registry exception are documented in the
 ## Runtime
 
 Vite serves and builds the application. React owns UI rendering, shadcn/ui
-provides the component foundation, and ECharts renders the GDP trend and
-territorial ranking. The browser makes a same-origin request for normalized
-static JSON only. No backend, database, authentication, or client state
-library is used.
+provides the component foundation, and ECharts renders the EU NUTS 1
+choropleth, ranking and selected-region trend. The browser makes same-origin
+requests for normalized static JSON and local map geometry only. No backend,
+database, authentication, or client state library is used.
 

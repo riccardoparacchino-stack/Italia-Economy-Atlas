@@ -39,7 +39,7 @@ the territories listed or the source's overall period constraint.
 
 ## MVP selections and source limits
 
-- **GDP per capita:** the Dashboard and Projects POC use Eurostat
+- **GDP per capita:** the Projects POC uses Eurostat
   `nama_10r_2gdp`, an annual current-market-price series for Italy and 21 NUTS 2
   units, in euros per inhabitant. The Projects POC uses the latest available
   period, currently 2024. Keep this dataset separate from ISTAT's official
@@ -61,8 +61,9 @@ the territories listed or the source's overall period constraint.
   complete periods are 2024 and 2023 respectively; the European datasets are
   complete through 2023. Within the included period, source observations that
   are missing for some territories remain omitted; no zero is inferred. The
-  classification is pinned to NUTS 2024. Compensation includes employer social
-  contributions and is not an individual salary or net-pay estimate.
+  classification is pinned to NUTS 2024. The Dashboard consumes the two EU27
+  NUTS 1 files. Compensation includes employer social contributions and is not
+  an individual salary or net-pay estimate.
 - **Employment rate, ages 15–64:** use the quarterly, seasonally adjusted
   national flow. The verified flow has national and macro-area codes, not a
   verified rate for all 20 regions. Regional employment counts are not a
