@@ -369,10 +369,16 @@ export function DashboardPage() {
     series: selectedTerritoryIds.flatMap((territoryId) => {
       const territory = territoryById.get(territoryId)
       if (!territory || !dataset) return []
+      const sourceIndex = dataset.territories.findIndex(
+        (item) => item.id === territoryId,
+      )
+      const seriesColor = palette[sourceIndex % palette.length]
       return [
         {
           name: territory.name,
           type: 'line' as const,
+          lineStyle: { color: seriesColor, width: 2 },
+          itemStyle: { color: seriesColor },
           showSymbol: false,
           emphasis: { focus: 'series' as const },
           data: selectedYearList.map((year) =>
@@ -681,6 +687,12 @@ export function DashboardPage() {
                 Add at least one territory to show the trend.
               </div>
             )}
+            {selectedTerritoryIds.length > palette.length ? (
+              <p className="mt-3 text-xs text-muted-foreground" role="status">
+                For clearly distinct line colors, compare up to five
+                territories at a time.
+              </p>
+            ) : null}
           </CardContent>
         </Card>
 
