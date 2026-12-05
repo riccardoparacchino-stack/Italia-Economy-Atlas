@@ -67,7 +67,7 @@ export function WorkspacePage() {
         '--header-height': 'calc(var(--spacing) * 12)',
       } as React.CSSProperties}
     >
-      <Sidebar variant="inset" collapsible="offcanvas">
+      <Sidebar variant="inset" collapsible="icon">
         <SidebarHeader>
           <SidebarMenu>
             <SidebarMenuItem>
