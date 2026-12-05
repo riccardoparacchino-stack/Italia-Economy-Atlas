@@ -3,17 +3,24 @@
 ## Current scope
 
 This repository contains a static React dashboard for Eurostat GDP per capita
-and a Projects POC that compares one territory's 2024 GDP per capita with the
-Italy national value. The comparison reports percentage deviation, a status
-within a documented ±5% band, and rank among the 21 source territorial units.
-It does not calculate wages. The ISTAT workbook and Eurostat API retrieval
-scripts produce separate normalized GDP datasets; the Dashboard and Projects
-POC consume the Eurostat dataset. Employment and unemployment remain
-unimplemented. CCNL, inflation, fiscal and contribution models described in
-the linked documents are planned wage extensions, not existing application
-functionality. One manually curated C3/FOI sample and a standalone validator
-exist for source/schema validation; neither the Dashboard nor Projects POC
-loads that sample. A separate F012 Edilizia Cooperative fixture and
+and a Projects POC that compares one territory's latest available GDP per
+capita value (currently 2024) with the Italy national value. The comparison
+reports percentage deviation, a status within a documented ±5% band, and rank
+among the 21 source territorial units.
+The Projects index has one card that opens a form; the form selects a region or
+autonomous province and reads that unit's GDP value from the static dataset.
+Monthly-installment and CCNL controls are disabled wage-feature placeholders
+and do not affect the result. The national Eurostat observation is the
+benchmark; the 21 territorial values are not averaged without population
+weights. The top percentage is the selected unit's descending rank divided by
+the 21 units. This POC does not calculate wages. The ISTAT workbook and
+Eurostat API retrieval scripts produce separate normalized GDP datasets; the
+Dashboard and Projects POC consume the Eurostat dataset. Employment and
+unemployment remain unimplemented. CCNL, inflation, fiscal and contribution
+models described in the linked documents are planned wage extensions, not
+existing application functionality. One manually curated C3/FOI sample and a
+standalone validator exist for source/schema validation; neither the Dashboard
+nor Projects POC loads that sample. A separate F012 Edilizia Cooperative fixture and
 standalone validator cover three 2025–2027 component observations; the
 application does not load it either.
 
@@ -21,8 +28,8 @@ application does not load it either.
 
 - `src/components/` contains reusable presentation components.
 - `src/components/ui/` contains shadcn/ui primitives used by the dashboard shell.
-- `src/features/dashboard/` composes the dashboard sections and indicator-specific coverage notes. It contains no data-loading logic.
-- `src/features/projects/` contains the Projects index and GDP comparison POC. The project reads the shared normalized Eurostat dataset; it does not call an upstream provider.
+- `src/features/dashboard/` loads the static Eurostat dataset and composes the dashboard charts, table, filters and source notes.
+- `src/features/projects/` contains the Projects index and GDP comparison POC. The project reads the same normalized Eurostat dataset; it does not call an upstream provider.
 - `src/data/` contains the normalized application model and its runtime
   validator, rather than exposing ISTAT response objects. See [the data
   model](data-model.md).
@@ -63,9 +70,9 @@ application does not load it either.
 
 Each retrieval script maps one source to the stable normalized model and
 rejects missing territories, periods, or invalid values. Source datasets stay
-separate; the browser loads only the Eurostat static JSON, validates its model
-shape, and passes it to the dashboard. No backend, database, authentication,
-or client-side upstream request is used.
+separate; the Dashboard and Projects POC load the Eurostat static JSON and
+validate its model shape. No backend, database, authentication, or client-side
+upstream request is used.
 
 ## Planned CCNL and purchasing-power extension
 
@@ -102,7 +109,8 @@ inventory, placement rules, and the registry exception are documented in the
 ## Runtime
 
 Vite serves and builds the application. React owns UI rendering, shadcn/ui
-provides the component foundation, and ECharts renders the GDP trend. The
-browser makes a same-origin request for normalized static JSON only. No
-backend, database, authentication, or client state library is used.
+provides the component foundation, and ECharts renders the GDP trend and
+territorial ranking. The browser makes a same-origin request for normalized
+static JSON only. No backend, database, authentication, or client state
+library is used.
 

@@ -39,10 +39,12 @@ the territories listed or the source's overall period constraint.
 
 ## MVP selections and source limits
 
-- **GDP per capita:** the dashboard uses Eurostat `nama_10r_2gdp`, an annual
-  current-market-price series for Italy and 21 NUTS 2 units, in euros per
-  inhabitant. Keep it separate from ISTAT's official 2022–2024 workbook, which
-  reports current-price values in thousand euro per inhabitant for 21 source
+- **GDP per capita:** the Dashboard and Projects POC use Eurostat
+  `nama_10r_2gdp`, an annual current-market-price series for Italy and 21 NUTS 2
+  units, in euros per inhabitant. The Projects POC uses the latest available
+  period, currently 2024. Keep this dataset separate from ISTAT's official
+  2022–2024 workbook, which reports current-price values in thousand euro per
+  inhabitant for 21 source
   units, including separate Bolzano (`ITD1`) and Trento (`ITD2`), with no
   Trentino-Alto Adige aggregate. The workbook labels map to verified ISTAT
   codes; no modern territory remapping or 20-region aggregation is implied.

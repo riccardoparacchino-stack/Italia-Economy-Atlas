@@ -25,7 +25,7 @@ Open the local URL printed by Vite.
 
 The site is built and deployed from `main` by
 `.github/workflows/deploy-pages.yml`. The workflow uses the repository path as
-Vite's base URL; the static app's Dashboard and Projects navigation uses hash
+Vite's base URL; Dashboard, Projects, and the GDP comparison project use hash
 URLs so refreshes work on GitHub Pages. Enable GitHub Actions as the Pages
 publishing source under **Settings → Pages**.
 
@@ -77,13 +77,14 @@ The UI foundation uses shadcn/ui with the `base-rhea` style and `mist` base
 color, Tailwind CSS v4,
 and centralized theme variables in `src/styles.css`. Preset configuration and
 component aliases are in `components.json`; the `@/` alias resolves to `src/`.
-The existing indicator dashboard's theme toggle follows the system preference
-initially and remembers an explicit light/dark choice in browser storage.
-ECharts remains the visualization library. The installable standard shadcn registry components
-are initialized locally in `src/components/ui/`; the dashboard uses only the
-primitives needed by its current features. Blocks and page compositions remain
-feature-driven. See the [UI design system](docs/ui/design-system.md) for the
-component boundaries and the registry exception.
+The workspace currently uses the dark theme; centralized variables define both
+light and dark tokens. Dashboard charts use ECharts. The shadcn `ChartContainer`
+primitive is also installed and is backed by Recharts. Standard shadcn
+components are initialized locally in `src/components/ui/`; Dashboard and
+Projects compose only the primitives their features need. Blocks and page
+compositions remain feature-driven. See the [UI design
+system](docs/ui/design-system.md) for component boundaries and the registry
+exception.
 
 Add future registry items only when a feature needs them:
 
@@ -99,7 +100,7 @@ classes.
 ```text
 src/components/  reusable UI, shadcn components, and chart components
 src/data/        normalized data model and validation
-src/features/    dashboard-specific functionality
+src/features/    dashboard and projects compositions
 public/data/     normalized static JSON datasets
 scripts/         Node.js source retrieval, transformation, and validation
 docs/            project documentation
@@ -108,11 +109,11 @@ docs/            project documentation
 The current app shell is a focused adaptation of shadcn's `dashboard-01`
 layout with Dashboard, Projects and an empty Documents section. Dashboard
 visualizes the Eurostat GDP-per-capita dataset. Projects contains a working POC
-that compares a selected 2024 territorial GDP-per-capita value with Italy's
-national value and reports its relative position among the 21 Eurostat
-territorial units. Its disabled monthly-payments and CCNL controls are
-placeholders and do not affect the GDP comparison. Employment and unemployment
-remain unimplemented. The planned wage extension covers Italian collective
+that compares a selected territory's latest available GDP-per-capita value
+(currently 2024) with Italy's national value and reports its position among the
+21 Eurostat territorial units. This is a GDP comparison POC, not a wage
+calculation. Employment and unemployment remain unimplemented. The planned
+wage extension covers Italian collective
 agreement minima (CCNL), consumer-price inflation and illustrative
 gross-to-net pay/purchasing-power scenarios. A manually curated C3/FOI fixture
 and standalone validator support source and schema checks; no wage source

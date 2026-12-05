@@ -2,14 +2,14 @@
 
 ## Purpose
 
-This document records the current UI foundation and the rules for extending it. It is the project reference for contributors and AI agents creating or changing UI. The dashboard is not being redesigned as part of this foundation work.
+This document records the current UI foundation and the rules for extending it. It is the project reference for contributors and AI agents creating or changing UI.
 
 ## Current foundation
 
 - The application uses React 19, Vite, TypeScript, Tailwind CSS v4, and shadcn/ui.
 - `components.json` currently selects the `base-rhea` style, the `mist` base color, and Phosphor icons. Treat these as the current starting preset, not as permanent design-system constraints.
 - `src/styles.css` is the source of truth for theme CSS variables and Tailwind token mappings. It currently defines light and dark themes, typography (`Raleway Variable` and `Oxanium Variable`), semantic surface/foreground colors, chart colors, sidebar colors, and radii.
-- `src/components/ui/` currently contains 60 locally-owned component files, including the four primitives already used by the dashboard. The configured `@shadcn` registry listed 61 UI items during initialization; its `form` item returned no files from the CLI and was not generated. The current shadcn [form guidance](https://ui.shadcn.com/docs/forms/react-hook-form) uses `Field` with a selected form library; `field.tsx` is present.
+- `src/components/ui/` contains the locally-owned shadcn primitives. Dashboard and Projects compose the primitives required by their features. The configured `@shadcn` registry listed 61 UI items during initialization; its `form` item returned no files from the CLI and was not generated. The current shadcn [form guidance](https://ui.shadcn.com/docs/forms/react-hook-form) uses `Field` with a selected form library; `field.tsx` is present.
 - These files are project source code and may be adapted when required; do not assume future upstream preset changes will update them automatically. Recheck the registry before adding more items because its catalog can change.
 - `src/lib/utils.ts` exports `cn` for composing class names.
 

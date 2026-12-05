@@ -9,7 +9,8 @@ models are documented separately.
 
 A user can explore one real indicator, compare at least two territories over
 multiple periods, and trace the observations to an official source. No
-fabricated production data is allowed.
+fabricated production data is allowed. A Projects POC also compares a selected
+territory's GDP per inhabitant with Italy's reported national value.
 
 ## Delivery sequence
 
@@ -98,11 +99,35 @@ source, precision, current codes, and revision policy are acceptable. Keep it
 separate from the ISTAT workbook data. An ISTAT-only API pipeline remains
 blocked until ISTAT SDMX access is restored.
 
+### 7. Regional GDP comparison project — Done
+
+Projects contains one working POC that reads the normalized Eurostat dataset
+and compares a selected 2024 territorial GDP-per-inhabitant observation with
+Eurostat's Italy observation for the same year. The project automatically uses
+the latest year available in the dataset; the current file ends in 2024.
+
+- The reference is Italy's reported national GDP per inhabitant, not an
+  unweighted arithmetic average of the 21 NUTS 2 units.
+- The result reports the value, percentage deviation from the national figure,
+  a status (`above`, `below`, or `within`), and rank-derived top percentage.
+- `Within average` means within ±5% of the national value. The threshold is a
+  presentation rule for this POC, not a Eurostat classification.
+- Rank and top percentage use the 21 source territorial units. Bolzano and
+  Trento remain separate; no 20-region aggregation is inferred.
+- Disabled monthly-installment and CCNL fields are future wage-feature
+  placeholders and do not affect the GDP result. No wage calculation is
+  implemented by this project.
+
+This POC adds no data pipeline or upstream browser request. It consumes the
+existing `public/data/gdp-per-capita-eurostat.json` static dataset.
+
 ## Out of scope
 
 Employment and unemployment remain unimplemented. Do not mix the POC's
 current-price GDP with chain-linked `L_2020` values, infer missing
-observations, or aggregate Bolzano and Trento without an explicit rule.
+observations, average the 21 per-capita figures without population weights, or
+aggregate Bolzano and Trento without an explicit rule. The regional GDP
+comparison POC does not calculate wages.
 
 ## Planned extension — CCNL and purchasing power
 
@@ -224,7 +249,8 @@ values, provenance, and evidence gates stay in the source audit.
 - Only after the data and calculation gates pass, add an opt-in wage/purchasing
   power view using validated static JSON.
 - Preserve the current GDP view and its source-specific units, periods, codes
-  and metadata. No new framework, backend, database or upstream browser access.
+  and metadata, along with the Projects GDP comparison POC. No new framework,
+  backend, database or upstream browser access.
 - Track deployment/update timestamps and display source vintages, rule versions,
   limitations and model assumptions.
 
