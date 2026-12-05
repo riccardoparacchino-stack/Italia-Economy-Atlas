@@ -2,23 +2,27 @@
 
 ## Current scope
 
-This repository contains a static React dashboard with an indicator selector,
-GDP KPI values, a regional historical trend, and source/update metadata. The
-ISTAT workbook and Eurostat API retrieval scripts produce separate normalized
-GDP datasets. The dashboard consumes the Eurostat API dataset;
-other indicators remain unavailable. CCNL, inflation, fiscal and contribution
-models described in the linked documents are planned extensions, not existing
-application functionality. One manually curated C3/FOI sample and a
-standalone validator exist for source/schema validation; the dashboard does
-not load that sample. A separate F012 Edilizia Cooperative fixture and
+This repository contains a static React dashboard for Eurostat GDP per capita
+and a Projects POC that compares one territory's 2024 GDP per capita with the
+Italy national value. The comparison reports percentage deviation, a status
+within a documented ±5% band, and rank among the 21 source territorial units.
+It does not calculate wages. The ISTAT workbook and Eurostat API retrieval
+scripts produce separate normalized GDP datasets; the Dashboard and Projects
+POC consume the Eurostat dataset. Employment and unemployment remain
+unimplemented. CCNL, inflation, fiscal and contribution models described in
+the linked documents are planned wage extensions, not existing application
+functionality. One manually curated C3/FOI sample and a standalone validator
+exist for source/schema validation; neither the Dashboard nor Projects POC
+loads that sample. A separate F012 Edilizia Cooperative fixture and
 standalone validator cover three 2025–2027 component observations; the
-dashboard does not load it either.
+application does not load it either.
 
 ## Responsibilities
 
 - `src/components/` contains reusable presentation components.
 - `src/components/ui/` contains shadcn/ui primitives used by the dashboard shell.
 - `src/features/dashboard/` composes the dashboard sections and indicator-specific coverage notes. It contains no data-loading logic.
+- `src/features/projects/` contains the Projects index and GDP comparison POC. The project reads the shared normalized Eurostat dataset; it does not call an upstream provider.
 - `src/data/` contains the normalized application model and its runtime
   validator, rather than exposing ISTAT response objects. See [the data
   model](data-model.md).
@@ -89,9 +93,8 @@ gates, not assumptions that data can already be automated. See
 
 ## UI foundation
 
-The dashboard uses shadcn Button, Card, Tabs, and Badge; the other initialized
-primitives are available for future features and are not composed into the
-dashboard automatically. `components.json` records the preset and aliases;
+Dashboard and Projects compositions use the initialized shadcn primitives and
+centralized tokens. `components.json` records the preset and aliases;
 `src/styles.css` owns theme variables and Tailwind mappings. Component
 inventory, placement rules, and the registry exception are documented in the
 [UI design system](ui/design-system.md).

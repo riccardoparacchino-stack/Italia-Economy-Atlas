@@ -5,6 +5,8 @@ import {
   FolderSimple,
 } from '@phosphor-icons/react'
 import { DashboardPage } from '@/features/dashboard/DashboardPage'
+import { GdpComparisonProjectPage } from '@/features/projects/GdpComparisonProjectPage'
+import { ProjectsPage } from '@/features/projects/ProjectsPage'
 import {
   Sidebar,
   SidebarContent,
@@ -20,10 +22,11 @@ import {
   SidebarTrigger,
 } from '@/components/ui/sidebar'
 
-type WorkspacePageId = 'dashboard' | 'projects'
+type WorkspacePageId = 'dashboard' | 'projects' | 'gdp-comparison'
+type NavigationPageId = 'dashboard' | 'projects'
 
 const pages: Array<{
-  id: WorkspacePageId
+  id: NavigationPageId
   label: string
   href: string
   icon: typeof ChartLineUp
@@ -43,9 +46,21 @@ const pages: Array<{
 ]
 
 function getCurrentPage(): WorkspacePageId {
-  return window.location.hash === '#/projects'
-    ? 'projects'
-    : 'dashboard'
+  if (window.location.hash === '#/projects') return 'projects'
+  if (window.location.hash === '#/projects/gdp-comparison') {
+    return 'gdp-comparison'
+  }
+  return 'dashboard'
+}
+
+function isNavigationPageActive(
+  currentPage: WorkspacePageId,
+  navigationPage: NavigationPageId,
+) {
+  return (
+    currentPage === navigationPage ||
+    (navigationPage === 'projects' && currentPage === 'gdp-comparison')
+  )
 }
 
 export function WorkspacePage() {
@@ -92,8 +107,12 @@ export function WorkspacePage() {
                   <SidebarMenuItem key={id}>
                     <SidebarMenuButton
                       render={<a href={href} />}
-                      isActive={currentPage === id}
-                      aria-current={currentPage === id ? 'page' : undefined}
+                      isActive={isNavigationPageActive(currentPage, id)}
+                      aria-current={
+                        isNavigationPageActive(currentPage, id)
+                          ? 'page'
+                          : undefined
+                      }
                       className="data-active:bg-sidebar-foreground data-active:text-sidebar"
                     >
                       <Icon aria-hidden="true" weight="regular" />
@@ -124,10 +143,20 @@ export function WorkspacePage() {
           </div>
         </header>
         <main
-          aria-label={currentPage === 'dashboard' ? 'Dashboard' : 'Projects'}
+          aria-label={
+            currentPage === 'dashboard'
+              ? 'Dashboard'
+              : currentPage === 'projects'
+                ? 'Projects'
+                : 'GDP comparison project'
+          }
           className="flex min-h-0 flex-1 flex-col"
         >
           {currentPage === 'dashboard' ? <DashboardPage /> : null}
+          {currentPage === 'projects' ? <ProjectsPage /> : null}
+          {currentPage === 'gdp-comparison' ? (
+            <GdpComparisonProjectPage />
+          ) : null}
         </main>
       </SidebarInset>
     </SidebarProvider>

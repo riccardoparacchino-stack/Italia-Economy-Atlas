@@ -106,19 +106,20 @@ docs/            project documentation
 ```
 
 The current app shell is a focused adaptation of shadcn's `dashboard-01`
-layout: it exposes empty Dashboard and Projects pages plus an empty Documents
-section. The earlier indicator dashboard remains in the codebase but is not
-mounted while the new screens are being built. That earlier dashboard includes
-an indicator selector, KPI cards, regional comparison and trend sections, and
-source/update metadata. GDP per capita is the only working dashboard data flow;
-employment and unemployment remain unimplemented. The planned extension covers
-Italian collective agreement minima (CCNL), consumer-price inflation and
-illustrative gross-to-net pay/purchasing-power scenarios. A manually curated C3/FOI fixture and
-standalone validator now support source and schema checks; no wage source
-pipeline, calculation engine or wage dashboard is implemented. A separate
+layout with Dashboard, Projects and an empty Documents section. Dashboard
+visualizes the Eurostat GDP-per-capita dataset. Projects contains a working POC
+that compares a selected 2024 territorial GDP-per-capita value with Italy's
+national value and reports its relative position among the 21 Eurostat
+territorial units. Its disabled monthly-payments and CCNL controls are
+placeholders and do not affect the GDP comparison. Employment and unemployment
+remain unimplemented. The planned wage extension covers Italian collective
+agreement minima (CCNL), consumer-price inflation and illustrative
+gross-to-net pay/purchasing-power scenarios. A manually curated C3/FOI fixture
+and standalone validator support source and schema checks; no wage source
+pipeline, wage calculation engine or wage dashboard is implemented. A separate
 F012 cooperative fixture and standalone validator cover only three
 2025–2027 component-table observations. Neither fixture is consumed by the
-dashboard.
+dashboard or Projects POC.
 
 The extension retains Vite + React + TypeScript and the static JSON pipeline.
 Source retrieval and normalization belong in scripts; browser code remains a
