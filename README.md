@@ -88,17 +88,16 @@ are in [`docs/data-sources.md`](docs/data-sources.md).
 ## UI foundation
 
 The UI foundation uses shadcn/ui with the `base-rhea` style and `mist` base
-color, Tailwind CSS v4,
-and centralized theme variables in `src/styles.css`. Preset configuration and
-component aliases are in `components.json`; the `@/` alias resolves to `src/`.
-The workspace currently uses the dark theme; centralized variables define both
-light and dark tokens. Dashboard charts use ECharts. The shadcn `ChartContainer`
-primitive is also installed and is backed by Recharts. Standard shadcn
-components are initialized locally in `src/components/ui/`; Dashboard and
-Projects compose only the primitives their features need. Blocks and page
-compositions remain feature-driven. See the [UI design
-system](docs/ui/design-system.md) for component boundaries and the registry
-exception.
+color, Tailwind CSS v4, and centralized global styles, semantic theme variables,
+Atlas typography, and Tailwind mappings in `src/styles.css`. `components.json`
+records shadcn CLI settings and component aliases; Vite resolves `@/` to `src/`.
+The app currently uses the dark theme while both light and dark semantic tokens
+are defined. Dashboard visualizations use ECharts; the separately installed
+shadcn `ChartContainer` wraps Recharts. Locally owned shadcn primitives live in
+`src/components/ui/`; product screens and feature-specific compositions live
+under `src/features/`. `src/components/` is reserved for domain-neutral shared
+compositions and currently has none. See the [UI design
+system](docs/ui/design-system.md) for ownership, token, and registry guidance.
 
 Add future registry items only when a feature needs them:
 
@@ -112,9 +111,11 @@ classes.
 ## Project layout
 
 ```text
-src/components/  reusable UI, shadcn components, and chart components
+src/components/ui/ locally owned shadcn primitives
+src/components/  domain-neutral shared compositions (none currently)
 src/data/        normalized data model and validation
-src/features/    dashboard and projects compositions
+src/features/    product screens and feature-specific compositions
+src/styles.css   global styles, semantic tokens, Atlas theme, Tailwind mappings
 public/data/     normalized static JSON datasets
 scripts/         Node.js source retrieval, transformation, and validation
 docs/            project documentation

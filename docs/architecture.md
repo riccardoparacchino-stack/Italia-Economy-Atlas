@@ -114,11 +114,15 @@ gates, not assumptions that data can already be automated. See
 
 ## UI foundation
 
-Dashboard and Projects compositions use the initialized shadcn primitives and
-centralized tokens. `components.json` records the preset and aliases;
-`src/styles.css` owns theme variables and Tailwind mappings. Component
-inventory, placement rules, and the registry exception are documented in the
-[UI design system](ui/design-system.md).
+The UI keeps a small ownership boundary within the product:
+
+- `src/components/ui/` contains locally owned shadcn primitives.
+- `src/components/` is reserved for shared, domain-neutral compositions; it is currently empty.
+- `src/features/<feature>/` contains product screens, feature layouts, domain concepts, and business logic.
+- `src/styles.css` owns global styles, semantic light/dark CSS variables, Atlas typography choices, and Tailwind v4 theme mappings.
+- `components.json` configures shadcn CLI output and aliases; Vite resolves `@/` to `src/`.
+
+Dashboard and Projects compose the primitives they need. The Dashboard's charts use ECharts; the installed shadcn `ChartContainer` is a Recharts primitive and is not part of those Dashboard visualizations. Local shadcn files are project code, not automatically synchronized registry output. Reusable patterns should first prove useful in product features before anyone considers promoting them to a future shared Design System. No separate Design System package or token layer exists. See the [UI design system](ui/design-system.md) for detailed placement and contribution rules.
 
 ## Runtime
 
