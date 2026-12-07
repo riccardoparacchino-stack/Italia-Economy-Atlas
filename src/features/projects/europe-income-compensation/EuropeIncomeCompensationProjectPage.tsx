@@ -7,7 +7,8 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from '@/components/ui/breadcrumb'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent } from '@/components/ui/card'
+import { Separator } from '@/components/ui/separator'
 import { MacroregionList } from './MacroregionList'
 import { MacroregionProjectFilters } from './MacroregionProjectFilters'
 import { MacroregionTrendChart } from './MacroregionTrendChart'
@@ -27,8 +28,6 @@ export function EuropeIncomeCompensationProjectPage() {
   const [datasets, setDatasets] = useState<BenchmarkDatasets | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
   const [sortBy, setSortBy] = useState<BenchmarkIndicator>('householdIncome')
-  const [chartIndicator, setChartIndicator] =
-    useState<BenchmarkIndicator>('householdIncome')
   const [yearRange, setYearRange] = useState<YearRange>({ from: 2000, to: 2023 })
   const [selectedTerritoryId, setSelectedTerritoryId] = useState<string | null>(null)
 
@@ -75,24 +74,22 @@ export function EuropeIncomeCompensationProjectPage() {
   const selectedTerritory = sortedTerritories.find(
     (territory) => territory.id === effectiveTerritoryId,
   )
-  const activeDataset =
-    chartIndicator === 'householdIncome' ? datasets?.income : datasets?.compensation
   const trendPoints = useMemo(
     () =>
-      activeDataset && effectiveTerritoryId
+      datasets && effectiveTerritoryId
         ? getTrendPoints(
-            activeDataset,
+            datasets,
             effectiveTerritoryId,
             effectiveYearRange.from,
             effectiveYearRange.to,
           )
         : [],
-    [activeDataset, effectiveTerritoryId, effectiveYearRange.from, effectiveYearRange.to],
+    [datasets, effectiveTerritoryId, effectiveYearRange.from, effectiveYearRange.to],
   )
 
   return (
     <div className="mx-auto grid min-h-0 w-full max-w-[1600px] grid-cols-1 gap-4 p-4 md:p-6 lg:flex-1 lg:grid-cols-[minmax(19rem,0.78fr)_minmax(0,1.52fr)] lg:gap-5 lg:p-6">
-      <section className="flex min-w-0 flex-col gap-4">
+      <section className="flex min-h-0 min-w-0 flex-col gap-4 lg:min-h-0">
         <Breadcrumb>
           <BreadcrumbList>
             <BreadcrumbItem>
@@ -115,8 +112,8 @@ export function EuropeIncomeCompensationProjectPage() {
           </p>
         </header>
 
-        <Card>
-          <CardContent className="pt-5">
+        <Card className="flex min-h-0 min-w-0 flex-1 flex-col">
+          <CardContent className="flex min-h-0 min-w-0 flex-1 flex-col gap-5 pt-5">
             <MacroregionProjectFilters
               availableYears={availableYears}
               onSortByChange={setSortBy}
@@ -124,36 +121,35 @@ export function EuropeIncomeCompensationProjectPage() {
               sortBy={sortBy}
               yearRange={effectiveYearRange}
             />
+            <Separator />
+            {loadError ? (
+              <div
+                className="rounded-lg border border-destructive/30 bg-destructive/5 p-4"
+                role="alert"
+              >
+                <h2 className="font-medium">Impossibile caricare i dati</h2>
+                <p className="mt-1 text-sm text-muted-foreground">{loadError}</p>
+              </div>
+            ) : !datasets ? (
+              <div aria-busy="true" className="space-y-2 py-2">
+                <p className="font-medium">Caricamento dati Eurostat</p>
+                <p className="text-sm text-muted-foreground">
+                  Preparazione delle 92 macroregioni…
+                </p>
+              </div>
+            ) : (
+              <MacroregionList
+                onSelectTerritory={setSelectedTerritoryId}
+                selectedTerritoryId={effectiveTerritoryId}
+                territories={sortedTerritories}
+              />
+            )}
           </CardContent>
         </Card>
-
-        {loadError ? (
-          <Card role="alert">
-            <CardHeader>
-              <CardTitle>Impossibile caricare i dati</CardTitle>
-              <CardDescription>{loadError}</CardDescription>
-            </CardHeader>
-          </Card>
-        ) : !datasets ? (
-          <Card aria-busy="true">
-            <CardHeader>
-              <CardTitle>Caricamento dati Eurostat</CardTitle>
-              <CardDescription>Preparazione delle 92 macroregioni…</CardDescription>
-            </CardHeader>
-          </Card>
-        ) : (
-          <MacroregionList
-            onSelectTerritory={setSelectedTerritoryId}
-            selectedTerritoryId={effectiveTerritoryId}
-            territories={sortedTerritories}
-          />
-        )}
       </section>
 
       <section aria-label="Andamento degli indicatori" className="min-w-0 lg:min-h-0">
         <MacroregionTrendChart
-          indicator={chartIndicator}
-          onIndicatorChange={setChartIndicator}
           points={trendPoints}
           territoryName={selectedTerritory?.name ?? null}
           yearRange={effectiveYearRange}

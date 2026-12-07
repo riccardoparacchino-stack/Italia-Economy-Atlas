@@ -15,5 +15,6 @@ export type MacroregionSummary = {
 
 export type TrendPoint = {
   year: number
-  value: number | null
+  householdIncome: number | null
+  employeeCompensation: number | null
 }

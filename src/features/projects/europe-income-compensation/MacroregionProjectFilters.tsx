@@ -46,7 +46,13 @@ export function MacroregionProjectFilters({
           }}
         >
           <SelectTrigger className="w-full" id="macroregion-sort">
-            <SelectValue />
+          <SelectValue>
+            {(value) =>
+              value === 'employeeCompensation'
+                ? 'Compenso più alto'
+                : 'Reddito più alto'
+            }
+          </SelectValue>
           </SelectTrigger>
           <SelectContent>
             <SelectItem value="householdIncome">Reddito più alto</SelectItem>

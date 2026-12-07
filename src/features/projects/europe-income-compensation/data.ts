@@ -119,15 +119,22 @@ export function sortMacroregions(
 }
 
 export function getTrendPoints(
-  dataset: NormalizedDataset,
+  datasets: BenchmarkDatasets,
   territoryId: string,
   fromYear: number,
   toYear: number,
 ): TrendPoint[] {
-  const values = observationsByTerritoryAndYear(dataset).get(territoryId)
+  const incomeValues = observationsByTerritoryAndYear(datasets.income).get(territoryId)
+  const compensationValues = observationsByTerritoryAndYear(
+    datasets.compensation,
+  ).get(territoryId)
   const points: TrendPoint[] = []
   for (let year = fromYear; year <= toYear; year += 1) {
-    points.push({ year, value: values?.get(year) ?? null })
+    points.push({
+      year,
+      householdIncome: incomeValues?.get(year) ?? null,
+      employeeCompensation: compensationValues?.get(year) ?? null,
+    })
   }
   return points
 }

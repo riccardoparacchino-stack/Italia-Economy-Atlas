@@ -1,4 +1,3 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group'
 import { ScrollArea } from '@/components/ui/scroll-area'
 import type { MacroregionSummary } from './types'
@@ -28,31 +27,31 @@ function MacroregionListItem({
 }) {
   return (
     <div
-      className={`rounded-xl border transition-colors ${
+      className={`w-full min-w-0 max-w-full rounded-xl border transition-colors ${
         selected ? 'border-primary/50 bg-muted/50' : 'border-border bg-card hover:bg-muted/30'
       }`}
     >
       <label
-        className="flex cursor-pointer items-start justify-between gap-3 p-4"
+        className="flex w-full min-w-0 cursor-pointer items-start justify-between gap-3 p-4"
         htmlFor={`macroregion-${territory.id}`}
       >
         <span className="min-w-0 flex-1">
           <span className="block truncate font-medium">{territory.name}</span>
-          <span className="mt-3 grid grid-cols-2 gap-3">
-            <span className="min-w-0">
-              <span className="block text-xs text-muted-foreground">
-                Reddito · {territory.referenceYear}
+          <span className="mt-3 grid min-w-0 grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-2 sm:gap-3">
+            <span className="min-w-0 overflow-hidden">
+              <span className="block break-words text-xs text-muted-foreground">
+                Reddito / abitante · {territory.referenceYear}
               </span>
-              <span className="mt-1 block truncate text-sm font-semibold tabular-nums">
+              <span className="mt-1 block whitespace-nowrap text-sm font-semibold tabular-nums">
                 {formatEuro(territory.householdIncome)}
               </span>
               <span className="sr-only">euro per abitante</span>
             </span>
-            <span className="min-w-0">
-              <span className="block text-xs text-muted-foreground">
-                Compenso · {territory.referenceYear}
+            <span className="min-w-0 overflow-hidden">
+              <span className="block break-words text-xs text-muted-foreground">
+                Compenso / dipendente · {territory.referenceYear}
               </span>
-              <span className="mt-1 block truncate text-sm font-semibold tabular-nums">
+              <span className="mt-1 block whitespace-nowrap text-sm font-semibold tabular-nums">
                 {formatEuro(territory.employeeCompensation)}
               </span>
               <span className="sr-only">euro per dipendente</span>
@@ -75,25 +74,27 @@ export function MacroregionList({
   onSelectTerritory,
 }: MacroregionListProps) {
   return (
-    <Card className="min-h-0">
-      <CardHeader>
-        <CardTitle>Macroregioni</CardTitle>
-        <CardDescription>
+    <section aria-labelledby="macroregion-list-title" className="flex min-h-0 min-w-0 flex-1 flex-col">
+      <header className="pb-3">
+        <h2 className="font-heading text-base font-medium" id="macroregion-list-title">
+          Macroregioni
+        </h2>
+        <p className="mt-1 text-sm text-muted-foreground">
           Valori per il 2023. Seleziona un territorio per esplorare la serie storica.
-        </CardDescription>
-      </CardHeader>
-      <CardContent className="min-h-0 flex-1">
+        </p>
+      </header>
+      <div className="min-h-0 min-w-0 flex-1">
         {territories.length ? (
           <RadioGroup
             aria-label="Seleziona una macroregione"
-            className="min-h-0"
+            className="min-h-0 min-w-0 flex-1 grid-rows-[minmax(0,1fr)]"
             onValueChange={(value) => {
               if (value) onSelectTerritory(value)
             }}
             value={selectedTerritoryId ?? ''}
           >
-            <ScrollArea className="h-[min(34rem,55vh)] pr-3">
-              <div className="space-y-3 pb-1">
+            <ScrollArea className="h-[min(34rem,55vh)] w-full min-w-0 max-w-full pr-3 lg:h-auto lg:min-h-0 lg:flex-1">
+              <div className="w-full min-w-0 space-y-3 overflow-hidden pb-1 pr-1">
                 {territories.map((territory) => (
                   <MacroregionListItem
                     key={territory.id}
@@ -109,7 +110,7 @@ export function MacroregionList({
             Non ci sono macroregioni con dati per il periodo selezionato.
           </p>
         )}
-      </CardContent>
-    </Card>
+      </div>
+    </section>
   )
 }
