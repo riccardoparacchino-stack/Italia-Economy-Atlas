@@ -1,4 +1,4 @@
-import { ArrowRight, ChartLineUp } from '@phosphor-icons/react'
+import { ArrowRight, ChartLineUp, ChartLine } from '@phosphor-icons/react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {
@@ -25,6 +25,33 @@ export function ProjectsPage() {
       </header>
 
       <section aria-label="Available projects" className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        <Card className="h-full">
+          <CardHeader>
+            <CardAction>
+              <Badge variant="secondary">Eurostat · 2023</Badge>
+            </CardAction>
+            <div className="mb-1 flex size-10 items-center justify-center rounded-xl bg-muted text-foreground">
+              <ChartLine aria-hidden="true" className="size-5" />
+            </div>
+            <CardTitle>Reddito e compensi in Europa</CardTitle>
+            <CardDescription>
+              Esplora il reddito disponibile delle famiglie e il compenso per
+              dipendente nelle macroregioni europee.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="text-sm text-muted-foreground">
+            92 macroregioni NUTS 1 · serie annuali 2000–2023
+          </CardContent>
+          <CardFooter className="mt-auto justify-end border-t">
+            <Button
+              render={<a href="#/projects/europe-income-compensation" />}
+              variant="default"
+            >
+              Esplora
+              <ArrowRight aria-hidden="true" />
+            </Button>
+          </CardFooter>
+        </Card>
         <Card className="h-full">
           <CardHeader>
             <CardAction>

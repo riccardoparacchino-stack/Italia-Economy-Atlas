@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import {
   ChartLineUp,
   CircleNotch,
@@ -7,6 +7,13 @@ import {
 import { DashboardPage } from '@/features/dashboard/DashboardPage'
 import { GdpComparisonProjectPage } from '@/features/projects/GdpComparisonProjectPage'
 import { ProjectsPage } from '@/features/projects/ProjectsPage'
+import { Toaster } from '@/components/ui/sonner'
+
+const EuropeIncomeCompensationProjectPage = lazy(() =>
+  import('@/features/projects/europe-income-compensation/EuropeIncomeCompensationProjectPage').then(
+    (module) => ({ default: module.EuropeIncomeCompensationProjectPage }),
+  ),
+)
 import {
   Sidebar,
   SidebarContent,
@@ -22,7 +29,11 @@ import {
   SidebarTrigger,
 } from '@/components/ui/sidebar'
 
-type WorkspacePageId = 'dashboard' | 'projects' | 'gdp-comparison'
+type WorkspacePageId =
+  | 'dashboard'
+  | 'projects'
+  | 'gdp-comparison'
+  | 'europe-income-compensation'
 type NavigationPageId = 'dashboard' | 'projects'
 
 const pages: Array<{
@@ -50,6 +61,9 @@ function getCurrentPage(): WorkspacePageId {
   if (window.location.hash === '#/projects/gdp-comparison') {
     return 'gdp-comparison'
   }
+  if (window.location.hash === '#/projects/europe-income-compensation') {
+    return 'europe-income-compensation'
+  }
   return 'dashboard'
 }
 
@@ -59,7 +73,9 @@ function isNavigationPageActive(
 ) {
   return (
     currentPage === navigationPage ||
-    (navigationPage === 'projects' && currentPage === 'gdp-comparison')
+    (navigationPage === 'projects' &&
+      (currentPage === 'gdp-comparison' ||
+        currentPage === 'europe-income-compensation'))
   )
 }
 
@@ -148,7 +164,9 @@ export function WorkspacePage() {
               ? 'Dashboard'
               : currentPage === 'projects'
                 ? 'Projects'
-                : 'GDP comparison project'
+                  : currentPage === 'gdp-comparison'
+                    ? 'GDP comparison project'
+                    : 'European income and compensation project'
           }
           className="flex min-h-0 flex-1 flex-col"
         >
@@ -157,8 +175,14 @@ export function WorkspacePage() {
           {currentPage === 'gdp-comparison' ? (
             <GdpComparisonProjectPage />
           ) : null}
+          {currentPage === 'europe-income-compensation' ? (
+            <Suspense fallback={<div className="p-6 text-sm text-muted-foreground">Caricamento progetto…</div>}>
+              <EuropeIncomeCompensationProjectPage />
+            </Suspense>
+          ) : null}
         </main>
       </SidebarInset>
+      <Toaster />
     </SidebarProvider>
   )
 }
