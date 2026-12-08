@@ -40,6 +40,9 @@ application does not load it either.
 
 - `src/components/` contains reusable presentation components.
 - `src/components/ui/` contains shadcn/ui primitives used by the dashboard shell.
+- `src/features/workspace/WorkspacePage.tsx` owns the shared shell, route
+  breadcrumb in the top bar, and the closed-by-default sidebar behavior for
+  second-level pages.
 - `src/features/dashboard/DashboardPage.tsx` loads the two EU27 NUTS 1 benchmark datasets and composes the European map, regional comparisons, selected-region trend, filters, table and source notes.
 - `src/features/dashboard/ItalyDashboardLegacyPage.tsx` retains the previous Italy-only GDP dashboard code; it is not routed by the app shell.
 - `src/features/projects/` contains the Projects index, GDP comparison POC, and Europe income/rent page. The pages read normalized Eurostat JSON and do not call an upstream provider.

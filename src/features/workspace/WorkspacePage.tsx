@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from 'react'
+import { Fragment, lazy, Suspense, useEffect, useState } from 'react'
 import {
   ChartLineUp,
   CircleNotch,
@@ -8,6 +8,14 @@ import { DashboardPage } from '@/features/dashboard/DashboardPage'
 import { GdpComparisonProjectPage } from '@/features/projects/GdpComparisonProjectPage'
 import { ProjectsPage } from '@/features/projects/ProjectsPage'
 import { Toaster } from '@/components/ui/sonner'
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from '@/components/ui/breadcrumb'
 
 const EuropeIncomeCompensationProjectPage = lazy(() =>
   import('@/features/projects/europe-income-compensation/EuropeIncomeCompensationProjectPage').then(
@@ -67,6 +75,26 @@ function getCurrentPage(): WorkspacePageId {
   return 'dashboard'
 }
 
+function isSecondLevelPage(page: WorkspacePageId) {
+  return page === 'gdp-comparison' || page === 'europe-income-compensation'
+}
+
+function getBreadcrumbItems(page: WorkspacePageId) {
+  if (page === 'gdp-comparison') {
+    return [
+      { label: 'Projects', href: '#/projects' },
+      { label: 'Confronto PIL pro capite' },
+    ]
+  }
+  if (page === 'europe-income-compensation') {
+    return [
+      { label: 'Projects', href: '#/projects' },
+      { label: 'Reddito e affitti in Europa' },
+    ]
+  }
+  return [{ label: page === 'dashboard' ? 'Dashboard' : 'Projects' }]
+}
+
 function isNavigationPageActive(
   currentPage: WorkspacePageId,
   navigationPage: NavigationPageId,
@@ -81,10 +109,17 @@ function isNavigationPageActive(
 
 export function WorkspacePage() {
   const [currentPage, setCurrentPage] = useState<WorkspacePageId>(getCurrentPage)
+  const [sidebarOpen, setSidebarOpen] = useState(
+    () => !isSecondLevelPage(getCurrentPage()),
+  )
 
   useEffect(() => {
     document.documentElement.classList.add('dark')
-    const syncPage = () => setCurrentPage(getCurrentPage())
+    const syncPage = () => {
+      const page = getCurrentPage()
+      setCurrentPage(page)
+      if (isSecondLevelPage(page)) setSidebarOpen(false)
+    }
     window.addEventListener('hashchange', syncPage)
     return () => {
       window.removeEventListener('hashchange', syncPage)
@@ -94,6 +129,8 @@ export function WorkspacePage() {
 
   return (
     <SidebarProvider
+      open={sidebarOpen}
+      onOpenChange={setSidebarOpen}
       style={{
         '--sidebar-width': 'calc(var(--spacing) * 72)',
         '--header-height': 'calc(var(--spacing) * 12)',
@@ -151,11 +188,29 @@ export function WorkspacePage() {
 
       <SidebarInset>
         <header className="flex h-(--header-height) shrink-0 items-center border-b border-border">
-          <div className="flex w-full items-center gap-1 px-4 lg:gap-2 lg:px-6">
+          <div className="flex w-full min-w-0 items-center gap-1 px-4 lg:gap-2 lg:px-6">
             <SidebarTrigger
               aria-label="Mostra o nascondi la barra laterale"
               className="-ml-1"
             />
+            <Breadcrumb className="min-w-0">
+              <BreadcrumbList className="flex-wrap">
+                {getBreadcrumbItems(currentPage).map((item, index, items) => (
+                  <Fragment key={item.label}>
+                    {index > 0 ? <BreadcrumbSeparator /> : null}
+                    <BreadcrumbItem>
+                      {index === items.length - 1 ? (
+                        <BreadcrumbPage>{item.label}</BreadcrumbPage>
+                      ) : (
+                        <BreadcrumbLink href={item.href}>
+                          {item.label}
+                        </BreadcrumbLink>
+                      )}
+                    </BreadcrumbItem>
+                  </Fragment>
+                ))}
+              </BreadcrumbList>
+            </Breadcrumb>
           </div>
         </header>
         <main
@@ -164,9 +219,9 @@ export function WorkspacePage() {
               ? 'Dashboard'
               : currentPage === 'projects'
                 ? 'Projects'
-                  : currentPage === 'gdp-comparison'
-                    ? 'GDP comparison project'
-                    : 'European income and compensation project'
+                : currentPage === 'gdp-comparison'
+                  ? 'GDP comparison project'
+                  : 'European income and rent project'
           }
           className="flex min-h-0 flex-1 flex-col"
         >

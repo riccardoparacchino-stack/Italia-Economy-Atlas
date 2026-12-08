@@ -191,9 +191,10 @@ export function getTerritorySummaries(
 
 export function sortTerritories(
   territories: TerritorySummary[],
-  sortBy: 'householdIncome' | 'rentIndex',
+  sortBy: 'householdIncome' | 'rentIndex' | 'name',
 ) {
   return [...territories].sort((a, b) => {
+    if (sortBy === 'name') return a.name.localeCompare(b.name, 'it')
     const aValue = a[sortBy]
     const bValue = b[sortBy]
     if (aValue === undefined && bValue !== undefined) return 1

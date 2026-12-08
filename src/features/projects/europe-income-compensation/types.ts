@@ -1,7 +1,7 @@
 import type { NormalizedDataset } from '@/data/model'
 
 export type GeographyMode = 'countries' | 'macroregions'
-export type BenchmarkIndicator = 'householdIncome' | 'rentIndex'
+export type BenchmarkIndicator = 'householdIncome' | 'rentIndex' | 'name'
 
 export type YearRange = {
   from: number

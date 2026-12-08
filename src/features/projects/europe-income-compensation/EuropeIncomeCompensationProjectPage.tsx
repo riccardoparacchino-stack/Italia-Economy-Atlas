@@ -1,12 +1,4 @@
 import { useEffect, useMemo, useState } from 'react'
-import {
-  Breadcrumb,
-  BreadcrumbItem,
-  BreadcrumbLink,
-  BreadcrumbList,
-  BreadcrumbPage,
-  BreadcrumbSeparator,
-} from '@/components/ui/breadcrumb'
 import { Card, CardContent } from '@/components/ui/card'
 import { Separator } from '@/components/ui/separator'
 import { MacroregionList } from './MacroregionList'
@@ -34,6 +26,7 @@ export function EuropeIncomeCompensationProjectPage() {
   const [datasets, setDatasets] = useState<BenchmarkDatasets | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
   const [mode, setMode] = useState<GeographyMode>('countries')
+  const [searchQuery, setSearchQuery] = useState('')
   const [sortBy, setSortBy] = useState<BenchmarkIndicator>('householdIncome')
   const [yearRange, setYearRange] = useState<YearRange>({ from: 2000, to: 2023 })
   const [selectedTerritoryId, setSelectedTerritoryId] = useState<string | null>(null)
@@ -74,6 +67,23 @@ export function EuropeIncomeCompensationProjectPage() {
     () => sortTerritories(summaries, sortBy),
     [summaries, sortBy],
   )
+  const visibleTerritories = useMemo(() => {
+    const query = searchQuery.trim().toLocaleLowerCase('it')
+    if (!query) return sortedTerritories
+    return sortedTerritories.filter(
+      (territory) =>
+        territory.name.toLocaleLowerCase('it').includes(query) ||
+        territory.id.toLocaleLowerCase('it').includes(query),
+    )
+  }, [searchQuery, sortedTerritories])
+  useEffect(() => {
+    if (
+      selectedTerritoryId &&
+      !visibleTerritories.some((territory) => territory.id === selectedTerritoryId)
+    ) {
+      setSelectedTerritoryId(visibleTerritories[0]?.id ?? null)
+    }
+  }, [selectedTerritoryId, visibleTerritories])
   const effectiveYearRange = useMemo(() => {
     if (!availableYears.length) return yearRange
     const minYear = availableYears[0]
@@ -83,10 +93,10 @@ export function EuropeIncomeCompensationProjectPage() {
     return { from, to }
   }, [availableYears, yearRange])
   const effectiveTerritoryId =
-    sortedTerritories.find((territory) => territory.id === selectedTerritoryId)?.id ??
-    sortedTerritories[0]?.id ??
+    visibleTerritories.find((territory) => territory.id === selectedTerritoryId)?.id ??
+    visibleTerritories[0]?.id ??
     null
-  const selectedTerritory = sortedTerritories.find(
+  const selectedTerritory = visibleTerritories.find(
     (territory) => territory.id === effectiveTerritoryId,
   )
   const trendPoints = useMemo(
@@ -110,24 +120,13 @@ export function EuropeIncomeCompensationProjectPage() {
 
   function changeMode(nextMode: GeographyMode) {
     setMode(nextMode)
+    setSearchQuery('')
     if (nextMode === 'macroregions') setSortBy('householdIncome')
   }
 
   return (
     <div className="mx-auto grid min-h-0 w-full max-w-[1600px] grid-cols-1 gap-4 p-4 md:p-6 lg:flex-1 lg:grid-cols-[minmax(19rem,0.78fr)_minmax(0,1.52fr)] lg:gap-5 lg:p-6">
       <section className="flex min-h-0 min-w-0 flex-col gap-4 lg:min-h-0">
-        <Breadcrumb>
-          <BreadcrumbList>
-            <BreadcrumbItem>
-              <BreadcrumbLink href="#/projects">Projects</BreadcrumbLink>
-            </BreadcrumbItem>
-            <BreadcrumbSeparator />
-            <BreadcrumbItem>
-              <BreadcrumbPage>Reddito e affitti in Europa</BreadcrumbPage>
-            </BreadcrumbItem>
-          </BreadcrumbList>
-        </Breadcrumb>
-
         <header className="space-y-2 pb-1">
           <p className="text-sm font-medium text-muted-foreground">Progetto · dati Eurostat</p>
           <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
@@ -146,8 +145,10 @@ export function EuropeIncomeCompensationProjectPage() {
               availableYears={availableYears}
               mode={mode}
               onModeChange={changeMode}
+              onSearchQueryChange={setSearchQuery}
               onSortByChange={setSortBy}
               onYearRangeChange={setYearRange}
+              searchQuery={searchQuery}
               sortBy={sortBy}
               yearRange={effectiveYearRange}
             />
@@ -172,7 +173,8 @@ export function EuropeIncomeCompensationProjectPage() {
                 mode={mode}
                 onSelectTerritory={setSelectedTerritoryId}
                 selectedTerritoryId={effectiveTerritoryId}
-                territories={sortedTerritories}
+                searchQuery={searchQuery}
+                territories={visibleTerritories}
               />
             )}
           </CardContent>

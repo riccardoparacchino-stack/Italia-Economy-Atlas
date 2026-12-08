@@ -4,6 +4,7 @@ import type { GeographyMode, TerritorySummary } from './types'
 
 type MacroregionListProps = {
   mode: GeographyMode
+  searchQuery: string
   territories: TerritorySummary[]
   selectedTerritoryId: string | null
   onSelectTerritory: (territoryId: string) => void
@@ -78,6 +79,7 @@ function TerritoryListItem({
 
 export function MacroregionList({
   mode,
+  searchQuery,
   territories,
   selectedTerritoryId,
   onSelectTerritory,
@@ -121,7 +123,9 @@ export function MacroregionList({
           </RadioGroup>
         ) : (
           <p className="text-sm text-muted-foreground">
-            Non ci sono territori con dati per il periodo di riferimento.
+            {searchQuery.trim()
+              ? 'Nessun territorio corrisponde alla ricerca.'
+              : 'Non ci sono territori con dati per il periodo di riferimento.'}
           </p>
         )}
       </div>

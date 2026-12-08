@@ -66,10 +66,10 @@ oltre quell’anno in questa estrazione.
 ## Gerarchia e layout
 
 ```text
-Projects
+Header globale: trigger sidebar + breadcrumb per la route attiva
 └── Reddito e affitti in Europa
-    ├── Breadcrumb, titolo e descrizione
-    ├── Card unica: switch geografico, filtri e lista selezionabile
+    ├── Titolo e descrizione
+    ├── Card unica: switch geografico, ricerca, ordinamento, anni e lista
     └── Pannello grafico senza superficie o bordo aggiuntivi
         ├── Toolbar flottante
         ├── Titolo del territorio e periodo
@@ -95,6 +95,13 @@ La toolbar flottante include:
 - schermo intero, con azione per uscire;
 - copia link, con esito annunciato accessibilmente e messaggio d’errore in
   caso di indisponibilità della Clipboard API.
+
+La ricerca filtra la lista per nome o codice del territorio; l’ordinamento
+offre anche l’ordine alfabetico. Le etichette “Da” e “A” sono allineate in
+linea con i rispettivi selettori. Il breadcrumb vive nella barra superiore
+condivisa dalla shell e indica la route corrente su tutte le pagine. La sidebar
+si apre chiusa quando si atterra su una pagina di secondo livello; l’utente può
+riaprirla.
 
 Prevedere loading, errore di caricamento e assenza di osservazioni per il
 territorio/intervallo. Tutti i controlli hanno etichette, nomi accessibili e
