@@ -36,6 +36,8 @@ npm run data:refresh
 npm run data:refresh:eurostat
 npm run data:refresh:eurostat:regional
 npm run data:refresh:eurostat:income-rents
+npm run data:refresh:eurostat:catalog
+npm run test:eurostat:catalog
 npm run data:validate:ccnl-foi
 npm run test:ccnl-foi
 npm run data:validate:f012
@@ -57,6 +59,22 @@ territories for 2000–2024 and remains the source for the Italian GDP compariso
 project and its retained legacy dashboard component. It remains separate from
 the ISTAT workbook dataset; observations are never combined.
 Source and coverage limits are documented in [`docs/data-sources.md`](docs/data-sources.md).
+The broader research inventory for future demography, housing, and quality-of-life
+projects is in [`docs/data-catalog.md`](docs/data-catalog.md); proposed files in
+that catalog are candidates, not claims of downloaded or validated data.
+
+`npm run data:refresh:eurostat:catalog` refreshes 25 catalogued public Eurostat
+series for population, demographic balance and migration, EU-SILC income and
+housing outcomes, HPI, education, employment, life expectancy, healthy life
+years, internet access and air-pollutant emissions. The current checked
+snapshots contain 228,353 numeric observations. Source-specific selections,
+geographic scope, actual coverage, source update timestamps and limitations
+are retained in each normalized JSON file. The command does not scrape City
+Statistics or OMI, extract IDISE archives, or replace the existing income,
+rent, regional-benchmark or GDP snapshots.
+`npm run test:eurostat:catalog` runs focused tests for multidimensional
+normalization, missing values, status flags, repeated query selections and
+selection validation.
 
 `npm run data:refresh:eurostat:regional` refreshes separate static Eurostat
 datasets for net disposable household income per inhabitant

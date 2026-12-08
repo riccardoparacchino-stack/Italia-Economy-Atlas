@@ -11,11 +11,13 @@
     "data:refresh:eurostat": "node scripts/fetch-eurostat-gdp.mjs",
     "data:refresh:eurostat:regional": "node scripts/fetch-eurostat-regional-benchmarks.mjs",
     "data:refresh:eurostat:income-rents": "node scripts/fetch-eurostat-income-rents.mjs",
+    "data:refresh:eurostat:catalog": "node scripts/fetch-eurostat-catalog.mjs",
     "data:validate:ccnl-foi": "node scripts/validate-ccnl-foi-sample.mjs",
     "test:ccnl-foi": "node --test scripts/ccnl-foi-validator.test.mjs",
     "preview": "vite preview",
     "data:validate:f012": "node scripts/validate-ccnl-f012-sample.mjs",
-    "test:f012": "node --test scripts/ccnl-f012-validator.test.mjs"
+    "test:f012": "node --test scripts/ccnl-f012-validator.test.mjs",
+    "test:eurostat:catalog": "node --test scripts/eurostat-catalog.test.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

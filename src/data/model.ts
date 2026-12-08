@@ -31,6 +31,8 @@ export interface Observation {
   territoryId: string;
   period: ReferencePeriod;
   value: number;
+  dimensions?: Record<string, string>;
+  status?: string;
 }
 
 export interface DatasetMetadata {
@@ -39,6 +41,9 @@ export interface DatasetMetadata {
   retrievedAt: string;
   sourceVersion?: string;
   edition?: string;
+  sourceLabel?: string;
+  sourceSelections?: Record<string, string[]>;
+  dimensionLabels?: Record<string, Record<string, string>>;
   methodologicalNotes: string[];
 }
 
@@ -71,6 +76,11 @@ export function isNormalizedDataset(
     (metadata.sourceVersion !== undefined &&
       !isString(metadata.sourceVersion)) ||
     (metadata.edition !== undefined && !isString(metadata.edition)) ||
+    (metadata.sourceLabel !== undefined && !isString(metadata.sourceLabel)) ||
+    (metadata.sourceSelections !== undefined &&
+      !isStringArrayRecord(metadata.sourceSelections)) ||
+    (metadata.dimensionLabels !== undefined &&
+      !isStringRecordRecord(metadata.dimensionLabels)) ||
     !Array.isArray(metadata.methodologicalNotes) ||
     !metadata.methodologicalNotes.every(isString) ||
     !Array.isArray(value.territories) ||
@@ -115,12 +125,20 @@ export function isNormalizedDataset(
       !isString(observation.period) ||
       !isValidPeriod(observation.period, indicator.nativeFrequency) ||
       typeof observation.value !== "number" ||
-      !Number.isFinite(observation.value)
+      !Number.isFinite(observation.value) ||
+      (observation.status !== undefined && !isString(observation.status)) ||
+      (observation.dimensions !== undefined &&
+        !isStringRecord(observation.dimensions))
     ) {
       return false;
     }
 
-    const key = `${observation.territoryId}:${observation.period}`;
+    const dimensions = observation.dimensions ?? {};
+    const dimensionKey = Object.entries(dimensions)
+      .sort(([left], [right]) => left.localeCompare(right))
+      .map(([id, code]) => `${id}=${code}`)
+      .join(",");
+    const key = `${observation.territoryId}:${observation.period}:${dimensionKey}`;
     if (observationKeys.has(key)) {
       return false;
     }
@@ -136,6 +154,30 @@ function isRecord(value: unknown): value is Record<string, unknown> {
 
 function isString(value: unknown): value is string {
   return typeof value === "string" && value.length > 0;
+}
+
+function isStringRecord(value: unknown): value is Record<string, string> {
+  return (
+    isRecord(value) &&
+    Object.values(value).every(isString)
+  );
+}
+
+function isStringArrayRecord(
+  value: unknown,
+): value is Record<string, string[]> {
+  return (
+    isRecord(value) &&
+    Object.values(value).every(
+      (item) => Array.isArray(item) && item.length > 0 && item.every(isString),
+    )
+  );
+}
+
+function isStringRecordRecord(
+  value: unknown,
+): value is Record<string, Record<string, string>> {
+  return isRecord(value) && Object.values(value).every(isStringRecord);
 }
 
 function isTerritoryLevel(value: unknown): value is TerritoryLevel {

@@ -1,0 +1,3685 @@
+{
+  "indicator": {
+    "id": "gini-equivalised-income-eurostat",
+    "name": "Gini coefficient of equivalised disposable income",
+    "description": "Gini coefficient on Eurostat's 0–100 scale; total population.",
+    "unit": "index (0–100)",
+    "source": "Eurostat",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    {
+      "id": "AT",
+      "name": "Austria",
+      "level": "country"
+    },
+    {
+      "id": "BE",
+      "name": "Belgium",
+      "level": "country"
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "level": "country"
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "level": "country"
+    },
+    {
+      "id": "CZ",
+      "name": "Czechia",
+      "level": "country"
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "level": "country"
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "level": "country"
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "level": "country"
+    },
+    {
+      "id": "EL",
+      "name": "Greece",
+      "level": "country"
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "level": "country"
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "level": "country"
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "level": "country"
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "level": "country"
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "level": "country"
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "level": "country"
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "level": "country"
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "level": "country"
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "level": "country"
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "level": "country"
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "level": "country"
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "level": "country"
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "level": "country"
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "level": "country"
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "level": "country"
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "level": "country"
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "level": "country"
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "level": "country"
+    }
+  ],
+  "metadata": {
+    "source": "Eurostat Statistics API, dataset ilc_di12",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di12?freq=A&age=TOTAL&statinfo=GINI_HND&lang=en",
+    "retrievedAt": "2026-12-08T19:08:47.217Z",
+    "sourceVersion": "2026-11-12T23:00:00+0100",
+    "sourceLabel": "Gini coefficient of equivalised disposable income by age",
+    "sourceSelections": {
+      "freq": [
+        "A"
+      ],
+      "age": [
+        "TOTAL"
+      ],
+      "statinfo": [
+        "GINI_HND"
+      ]
+    },
+    "dimensionLabels": {
+      "freq": {
+        "A": "Annual"
+      },
+      "age": {
+        "TOTAL": "Total"
+      },
+      "statinfo": {
+        "GINI_HND": "Gini coefficient (scale from 0 to 100)"
+      }
+    },
+    "methodologicalNotes": [
+      "Eurostat dataset ilc_di12; source data updated 2026-11-12T23:00:00+0100.",
+      "Dataset label: Gini coefficient of equivalised disposable income by age.",
+      "Geography selection: 27 EU countries; territory labels and codes are retained as returned by Eurostat.",
+      "Selected source categories: freq=A, age=TOTAL, statinfo=GINI_HND.",
+      "Observed coverage: 27 territories, 578 numeric observations, 2003–2025.",
+      "Period coverage counts territories with at least one numeric observation, not every dimensional series: 2003=6/27, 2004=13/27, 2005=24/27, 2006=25/27, 2007=26/27, 2008=26/27, 2009=26/27, 2010=27/27, 2011=27/27, 2012=27/27, 2013=27/27, 2014=27/27, 2015=27/27, 2016=27/27, 2017=27/27, 2018=27/27, 2019=27/27, 2020=27/27, 2021=27/27, 2022=27/27, 2023=27/27, 2024=27/27, 2025=27/27.",
+      "Age is selected to total; source values use a 0–100 scale.",
+      "Only numeric source observations are included. Missing observations remain absent and are never replaced with zero.",
+      "Eurostat status flags are retained on individual observations when supplied."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2003",
+      "value": 28.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2004",
+      "value": 26.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2005",
+      "value": 28
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2006",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2007",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2008",
+      "value": 27.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2009",
+      "value": 26.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2010",
+      "value": 26.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2011",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2012",
+      "value": 26.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2013",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2014",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2015",
+      "value": 26.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2016",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2017",
+      "value": 26.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2018",
+      "value": 25.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2019",
+      "value": 25.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2020",
+      "value": 25.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2021",
+      "value": 24.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2022",
+      "value": 24.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2023",
+      "value": 24.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2024",
+      "value": 24.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BE",
+      "period": "2025",
+      "value": 23.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2006",
+      "value": 31.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2007",
+      "value": 35.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2008",
+      "value": 35.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2009",
+      "value": 33.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2010",
+      "value": 33.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2011",
+      "value": 35
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2012",
+      "value": 33.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2013",
+      "value": 35.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2014",
+      "value": 35.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2015",
+      "value": 37
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2016",
+      "value": 37.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2017",
+      "value": 40.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2018",
+      "value": 39.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2019",
+      "value": 40.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2020",
+      "value": 40
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2021",
+      "value": 39.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2022",
+      "value": 38.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2023",
+      "value": 37.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2024",
+      "value": 38.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "BG",
+      "period": "2025",
+      "value": 37.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2005",
+      "value": 26
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2006",
+      "value": 25.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2007",
+      "value": 25.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2008",
+      "value": 24.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2009",
+      "value": 25.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2010",
+      "value": 24.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2011",
+      "value": 25.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2012",
+      "value": 24.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2013",
+      "value": 24.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2014",
+      "value": 25.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2015",
+      "value": 25
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2016",
+      "value": 25.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2017",
+      "value": 24.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2018",
+      "value": 24
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2019",
+      "value": 24
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2020",
+      "value": 24.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2021",
+      "value": 24.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2022",
+      "value": 24.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2023",
+      "value": 24.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2024",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CZ",
+      "period": "2025",
+      "value": 24
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2003",
+      "value": 24.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2004",
+      "value": 23.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2005",
+      "value": 23.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2006",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2007",
+      "value": 25.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2008",
+      "value": 25.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2009",
+      "value": 26.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2010",
+      "value": 26.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2011",
+      "value": 26.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2012",
+      "value": 26.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2013",
+      "value": 26.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2014",
+      "value": 27.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2015",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2016",
+      "value": 27.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2017",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2018",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2019",
+      "value": 27.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2020",
+      "value": 27.3,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2021",
+      "value": 27
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2022",
+      "value": 27.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2023",
+      "value": 28.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2024",
+      "value": 28.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DK",
+      "period": "2025",
+      "value": 28.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2005",
+      "value": 26.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2006",
+      "value": 26.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2007",
+      "value": 30.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2008",
+      "value": 30.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2009",
+      "value": 29.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2010",
+      "value": 29.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2011",
+      "value": 29
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2012",
+      "value": 28.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2013",
+      "value": 29.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2014",
+      "value": 30.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2015",
+      "value": 30.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2016",
+      "value": 29.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2017",
+      "value": 29.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2018",
+      "value": 31.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2019",
+      "value": 29.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2020",
+      "value": 30.5,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2021",
+      "value": 31.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2022",
+      "value": 29
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2023",
+      "value": 29.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2024",
+      "value": 29.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "DE",
+      "period": "2025",
+      "value": 30.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2004",
+      "value": 37.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2005",
+      "value": 34.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2006",
+      "value": 33.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2007",
+      "value": 33.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2008",
+      "value": 30.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2009",
+      "value": 31.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2010",
+      "value": 31.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2011",
+      "value": 31.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2012",
+      "value": 32.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2013",
+      "value": 32.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2014",
+      "value": 35.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2015",
+      "value": 34.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2016",
+      "value": 32.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2017",
+      "value": 31.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2018",
+      "value": 30.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2019",
+      "value": 30.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2020",
+      "value": 30.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2021",
+      "value": 30.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2022",
+      "value": 31.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2023",
+      "value": 31.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2024",
+      "value": 30.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EE",
+      "period": "2025",
+      "value": 30.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2003",
+      "value": 30.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2004",
+      "value": 31.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2005",
+      "value": 31.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2006",
+      "value": 31.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2007",
+      "value": 31.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2008",
+      "value": 29.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2009",
+      "value": 28.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2010",
+      "value": 30.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2011",
+      "value": 29.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2012",
+      "value": 30.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2013",
+      "value": 30.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2014",
+      "value": 31
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2015",
+      "value": 29.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2016",
+      "value": 29.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2017",
+      "value": 30.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2018",
+      "value": 28.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2019",
+      "value": 28,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2020",
+      "value": 27.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2021",
+      "value": 26.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2022",
+      "value": 26.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2023",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2024",
+      "value": 26.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IE",
+      "period": "2025",
+      "value": 27.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2003",
+      "value": 34.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2004",
+      "value": 33
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2005",
+      "value": 33.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2006",
+      "value": 34.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2007",
+      "value": 34.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2008",
+      "value": 33.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2009",
+      "value": 33.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2010",
+      "value": 32.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2011",
+      "value": 33.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2012",
+      "value": 34.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2013",
+      "value": 34.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2014",
+      "value": 34.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2015",
+      "value": 34.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2016",
+      "value": 34.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2017",
+      "value": 33.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2018",
+      "value": 32.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2019",
+      "value": 31
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2020",
+      "value": 31.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2021",
+      "value": 32.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2022",
+      "value": 31.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2023",
+      "value": 31.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2024",
+      "value": 31.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "EL",
+      "period": "2025",
+      "value": 31.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2004",
+      "value": 31
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2005",
+      "value": 32.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2006",
+      "value": 31.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2007",
+      "value": 31.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2008",
+      "value": 32.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2009",
+      "value": 32.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2010",
+      "value": 33.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2011",
+      "value": 34
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2012",
+      "value": 34.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2013",
+      "value": 33.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2014",
+      "value": 34.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2015",
+      "value": 34.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2016",
+      "value": 34.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2017",
+      "value": 34.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2018",
+      "value": 33.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2019",
+      "value": 33
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2020",
+      "value": 32.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2021",
+      "value": 33
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2022",
+      "value": 32
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2023",
+      "value": 31.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2024",
+      "value": 31.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "ES",
+      "period": "2025",
+      "value": 30.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2004",
+      "value": 28.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2005",
+      "value": 27.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2006",
+      "value": 27.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2007",
+      "value": 26.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2008",
+      "value": 29.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2009",
+      "value": 29.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2010",
+      "value": 29.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2011",
+      "value": 30.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2012",
+      "value": 30.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2013",
+      "value": 30.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2014",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2015",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2016",
+      "value": 29.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2017",
+      "value": 28.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2018",
+      "value": 28.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2019",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2020",
+      "value": 29.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2021",
+      "value": 29.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2022",
+      "value": 29.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2023",
+      "value": 29.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2024",
+      "value": 30
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FR",
+      "period": "2025",
+      "value": 30.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2010",
+      "value": 31.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2011",
+      "value": 31.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2012",
+      "value": 30.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2013",
+      "value": 30.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2014",
+      "value": 30.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2015",
+      "value": 30.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2016",
+      "value": 29.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2017",
+      "value": 29.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2018",
+      "value": 29.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2019",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2020",
+      "value": 28.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2021",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2022",
+      "value": 28.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2023",
+      "value": 29.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2024",
+      "value": 29.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HR",
+      "period": "2025",
+      "value": 28.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2004",
+      "value": 32.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2005",
+      "value": 32.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2006",
+      "value": 32.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2007",
+      "value": 32
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2008",
+      "value": 31.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2009",
+      "value": 31.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2010",
+      "value": 31.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2011",
+      "value": 32.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2012",
+      "value": 32.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2013",
+      "value": 32.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2014",
+      "value": 32.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2015",
+      "value": 32.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2016",
+      "value": 33.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2017",
+      "value": 32.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2018",
+      "value": 33.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2019",
+      "value": 32.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2020",
+      "value": 32.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2021",
+      "value": 32.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2022",
+      "value": 32.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2023",
+      "value": 31.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2024",
+      "value": 32.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "IT",
+      "period": "2025",
+      "value": 31
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2005",
+      "value": 28.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2006",
+      "value": 28.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2007",
+      "value": 29.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2008",
+      "value": 29,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2009",
+      "value": 29.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2010",
+      "value": 30.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2011",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2012",
+      "value": 31
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2013",
+      "value": 32.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2014",
+      "value": 34.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2015",
+      "value": 33.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2016",
+      "value": 32.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2017",
+      "value": 30.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2018",
+      "value": 29.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2019",
+      "value": 31.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2020",
+      "value": 29.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2021",
+      "value": 29.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2022",
+      "value": 29
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2023",
+      "value": 29.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2024",
+      "value": 30.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "CY",
+      "period": "2025",
+      "value": 31.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2005",
+      "value": 36.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2006",
+      "value": 38.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2007",
+      "value": 35.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2008",
+      "value": 37.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2009",
+      "value": 37.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2010",
+      "value": 35.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2011",
+      "value": 35.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2012",
+      "value": 35.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2013",
+      "value": 35.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2014",
+      "value": 35.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2015",
+      "value": 35.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2016",
+      "value": 34.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2017",
+      "value": 34.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2018",
+      "value": 35.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2019",
+      "value": 35.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2020",
+      "value": 34.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2021",
+      "value": 35.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2022",
+      "value": 34.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2023",
+      "value": 34
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2024",
+      "value": 34.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LV",
+      "period": "2025",
+      "value": 35.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2005",
+      "value": 36.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2006",
+      "value": 35
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2007",
+      "value": 33.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2008",
+      "value": 34.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2009",
+      "value": 35.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2010",
+      "value": 37
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2011",
+      "value": 33
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2012",
+      "value": 32
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2013",
+      "value": 34.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2014",
+      "value": 35
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2015",
+      "value": 37.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2016",
+      "value": 37
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2017",
+      "value": 37.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2018",
+      "value": 36.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2019",
+      "value": 35.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2020",
+      "value": 35.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2021",
+      "value": 35.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2022",
+      "value": 36.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2023",
+      "value": 35.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2024",
+      "value": 35.3,
+      "status": "p"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LT",
+      "period": "2025",
+      "value": 35.5,
+      "status": "p"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2003",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2004",
+      "value": 26.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2005",
+      "value": 26.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2006",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2007",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2008",
+      "value": 27.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2009",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2010",
+      "value": 27.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2011",
+      "value": 27.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2012",
+      "value": 28
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2013",
+      "value": 30.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2014",
+      "value": 28.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2015",
+      "value": 28.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2016",
+      "value": 29.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2017",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2018",
+      "value": 31.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2019",
+      "value": 32.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2020",
+      "value": 31.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2021",
+      "value": 29.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2022",
+      "value": 29.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2023",
+      "value": 30.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2024",
+      "value": 30.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "LU",
+      "period": "2025",
+      "value": 30.5,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2005",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2006",
+      "value": 33.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2007",
+      "value": 25.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2008",
+      "value": 25.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2009",
+      "value": 24.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2010",
+      "value": 24.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2011",
+      "value": 26.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2012",
+      "value": 27.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2013",
+      "value": 28.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2014",
+      "value": 28.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2015",
+      "value": 28.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2016",
+      "value": 28.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2017",
+      "value": 28.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2018",
+      "value": 28.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2019",
+      "value": 26.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2020",
+      "value": 28.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2021",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2022",
+      "value": 26.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2023",
+      "value": 28.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2024",
+      "value": 28
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "HU",
+      "period": "2025",
+      "value": 29.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2005",
+      "value": 27
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2006",
+      "value": 27.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2007",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2008",
+      "value": 28.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2009",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2010",
+      "value": 28.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2011",
+      "value": 27.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2012",
+      "value": 27.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2013",
+      "value": 28
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2014",
+      "value": 27.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2015",
+      "value": 28.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2016",
+      "value": 28.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2017",
+      "value": 28.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2018",
+      "value": 28.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2019",
+      "value": 28
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2020",
+      "value": 30.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2021",
+      "value": 31.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2022",
+      "value": 31.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2023",
+      "value": 33
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2024",
+      "value": 31.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "MT",
+      "period": "2025",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2005",
+      "value": 26.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2006",
+      "value": 26.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2007",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2008",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2009",
+      "value": 27.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2010",
+      "value": 25.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2011",
+      "value": 25.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2012",
+      "value": 25.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2013",
+      "value": 25.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2014",
+      "value": 26.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2015",
+      "value": 26.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2016",
+      "value": 26.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2017",
+      "value": 27.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2018",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2019",
+      "value": 26.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2020",
+      "value": 28.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2021",
+      "value": 26.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2022",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2023",
+      "value": 26.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2024",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "NL",
+      "period": "2025",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2003",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2004",
+      "value": 25.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2005",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2006",
+      "value": 25.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2007",
+      "value": 26.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2008",
+      "value": 27.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2009",
+      "value": 27.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2010",
+      "value": 28.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2011",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2012",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2013",
+      "value": 27
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2014",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2015",
+      "value": 27.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2016",
+      "value": 27.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2017",
+      "value": 27.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2018",
+      "value": 26.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2019",
+      "value": 27.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2020",
+      "value": 27
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2021",
+      "value": 26.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2022",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2023",
+      "value": 28.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2024",
+      "value": 28.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "AT",
+      "period": "2025",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2005",
+      "value": 35.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2006",
+      "value": 33.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2007",
+      "value": 32.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2008",
+      "value": 32
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2009",
+      "value": 31.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2010",
+      "value": 31.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2011",
+      "value": 31.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2012",
+      "value": 30.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2013",
+      "value": 30.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2014",
+      "value": 30.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2015",
+      "value": 30.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2016",
+      "value": 29.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2017",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2018",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2019",
+      "value": 28.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2020",
+      "value": 27.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2021",
+      "value": 26.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2022",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2023",
+      "value": 27
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2024",
+      "value": 26
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PL",
+      "period": "2025",
+      "value": 24.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2004",
+      "value": 37.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2005",
+      "value": 38.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2006",
+      "value": 37.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2007",
+      "value": 36.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2008",
+      "value": 35.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2009",
+      "value": 35.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2010",
+      "value": 33.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2011",
+      "value": 34.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2012",
+      "value": 34.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2013",
+      "value": 34.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2014",
+      "value": 34.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2015",
+      "value": 34
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2016",
+      "value": 33.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2017",
+      "value": 33.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2018",
+      "value": 32.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2019",
+      "value": 31.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2020",
+      "value": 31.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2021",
+      "value": 33
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2022",
+      "value": 32
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2023",
+      "value": 33.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2024",
+      "value": 31.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "PT",
+      "period": "2025",
+      "value": 30.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2007",
+      "value": 38.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2008",
+      "value": 35.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2009",
+      "value": 34.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2010",
+      "value": 33.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2011",
+      "value": 33.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2012",
+      "value": 34
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2013",
+      "value": 34.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2014",
+      "value": 35
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2015",
+      "value": 37.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2016",
+      "value": 34.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2017",
+      "value": 33.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2018",
+      "value": 35.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2019",
+      "value": 34.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2020",
+      "value": 33.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2021",
+      "value": 34.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2022",
+      "value": 32
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2023",
+      "value": 31
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2024",
+      "value": 28
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "RO",
+      "period": "2025",
+      "value": 27.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2005",
+      "value": 23.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2006",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2007",
+      "value": 23.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2008",
+      "value": 23.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2009",
+      "value": 22.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2010",
+      "value": 23.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2011",
+      "value": 23.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2012",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2013",
+      "value": 24.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2014",
+      "value": 25
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2015",
+      "value": 24.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2016",
+      "value": 24.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2017",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2018",
+      "value": 23.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2019",
+      "value": 23.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2020",
+      "value": 23.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2021",
+      "value": 23
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2022",
+      "value": 23.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2023",
+      "value": 23.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2024",
+      "value": 23.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SI",
+      "period": "2025",
+      "value": 24.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2005",
+      "value": 26.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2006",
+      "value": 28.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2007",
+      "value": 24.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2008",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2009",
+      "value": 24.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2010",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2011",
+      "value": 25.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2012",
+      "value": 25.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2013",
+      "value": 24.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2014",
+      "value": 26.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2015",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2016",
+      "value": 24.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2017",
+      "value": 23.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2018",
+      "value": 20.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2019",
+      "value": 22.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2020",
+      "value": 20.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2021",
+      "value": 21.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2022",
+      "value": 21.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2023",
+      "value": 21.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2024",
+      "value": 21.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SK",
+      "period": "2025",
+      "value": 23,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2004",
+      "value": 25.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2005",
+      "value": 26
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2006",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2007",
+      "value": 26.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2008",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2009",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2010",
+      "value": 25.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2011",
+      "value": 25.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2012",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2013",
+      "value": 25.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2014",
+      "value": 25.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2015",
+      "value": 25.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2016",
+      "value": 25.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2017",
+      "value": 25.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2018",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2019",
+      "value": 26.2
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2020",
+      "value": 26.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2021",
+      "value": 25.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2022",
+      "value": 26.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2023",
+      "value": 26.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2024",
+      "value": 26.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "FI",
+      "period": "2025",
+      "value": 27.1
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2004",
+      "value": 23
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2005",
+      "value": 23.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2006",
+      "value": 24
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2007",
+      "value": 23.4
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2008",
+      "value": 25.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2009",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2010",
+      "value": 25.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2011",
+      "value": 26
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2012",
+      "value": 26
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2013",
+      "value": 26
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2014",
+      "value": 26.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2015",
+      "value": 26.7
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2016",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2017",
+      "value": 28
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2018",
+      "value": 27
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2019",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2020",
+      "value": 26.9
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2021",
+      "value": 26.8
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2022",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2023",
+      "value": 29.5
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2024",
+      "value": 27.6
+    },
+    {
+      "indicatorId": "gini-equivalised-income-eurostat",
+      "territoryId": "SE",
+      "period": "2025",
+      "value": 28.6
+    }
+  ]
+}

@@ -259,6 +259,55 @@ it is never calculated by averaging or summing macroregions. No regional
 HICP series was selected or verified, so the Macroregioni view is income-only
 and does not copy or estimate a national rent index for NUTS 1.
 
+#### Demography, housing and quality-of-life catalog extraction
+
+The Eurostat Statistics API was reachable from this environment. On 8 December
+2026, `npm run data:refresh:eurostat:catalog` successfully retrieved 25
+additional datasets and normalized **228,353 numeric observations** to static
+JSON files in `public/data/`. The extraction includes population and density
+(NUTS 2/3), demographic counts and rates, migration flows, income distribution,
+poverty, housing affordability/conditions/tenure, national house-price
+indices, regional education/labor/health/digital access, and national air
+pollutant emissions. The
+[catalog inventory](data-catalog.md#eurostat-catalog-snapshots) records each
+file's exact selections, observation count, geography count and observed
+period range; each generated file additionally records the exact API URL,
+retrieval and source-update timestamps, dimension labels, flags, and coverage
+by period.
+
+The request scope is the 27 EU Member States for national series and EU
+territories matching NUTS 2/3 code lengths for regional datasets. This
+geographic filter does not harmonize historic boundaries. Coverage values in
+the catalog are counts of distinct territories and numeric observations over
+the full time range, not a guarantee of complete panels. In particular:
+
+- The population snapshots use only `age=TOTAL` and `sex=T`. A request for
+  broader age detail exceeded the API response-size limit; no age-profile
+  completeness is claimed.
+- `demo_gind` counts and crude rates are separate outputs because their units
+  differ. Migration age totals and single-age categories, tenure categories,
+  and ISCED categories may overlap and must not be added together.
+- The annual and quarterly HPI select total, newly built, and existing
+  dwellings. The total is not an additional disjoint category. These are
+  2025=100 index series, not dwelling price levels or euros per square metre.
+- The extracted regional employment rate is ages 15–64; regional unemployment
+  is ages 15–74. Neither changes the distinct national labor-rate definitions
+  documented elsewhere in this file.
+- Air emissions are national totals by pollutant, not local ambient
+  concentrations or estimates of personal exposure.
+- Missing cells are omitted, never filled with zero. Eurostat status flags are
+  retained on observations when supplied.
+
+The focused parser and validation tests run with
+`npm run test:eurostat:catalog`. The snapshots are available to future static
+projects but have not been integrated into additional dashboard views.
+City Statistics requests remain unextracted after broad requests returned
+HTTP 413. OMI price quotations remain access-gated. The public ISTAT IDISE
+2023 regional ZIP packages were confirmed, and a Piemonte sample workbook's
+`ASC_2023`, `ADU_2023`, and `ADU_SEZ` sheets were inspected; a repeatable
+multi-region download, definition mapping, and normalized snapshot have not
+yet been implemented.
+
 **Indicator:** GDP per capita (PIL pro capite)
 
 **Selected official dataflow:** `93_1227_DF_DCCN_TNA1_6`
@@ -853,3 +902,39 @@ open.
 | Compensation per employee | Italy and 21 NUTS 2 units; EU27 NUTS 1 (92 macroregions) | Annual | Eurostat `nama_10r_2lp10`, all NACE activities, `D1_SAL_PER` | Static refresh implemented; Italy and EU27 complete through 2023; latest-year holes excluded and earlier omissions retained | Includes employer social contributions; not gross/net salary; use latest common complete year |
 | Employment rate, 15–64 | No verified regional 15–64 rate flow | Quarterly, seasonally adjusted nationally | National: `150_883` / `DCCV_TAXOCCUDE1` | Blocked for a 20-region dashboard; national ready | Official regional employment-rate source; comparability of regional derivation |
 | Unemployment rate, 15–64 | Verified regional/province observations for 21 old territorial units in recorded responses | Quarterly | National: `151_884` / `DCCV_TAXDISOCCUDE1`; regional: `151_914_DF_DCCV_TAXDISOCCU1_7` / `DCCV_TAXDISOCCU1` | Keep national SA and regional non-SA data separate; direct comparability is not established | Methodological relationship/revisions; pre-2018 back-casting; territory presentation |
+
+## 10. Candidate demography, housing and quality-of-life sources
+
+The proposed static-file inventory, use cases, evidence labels, and ingestion
+sequence are maintained in the [data catalog](data-catalog.md). It distinguishes
+the repository's existing snapshots from new files that are only candidates;
+the latter must not be described as implemented or fully covered.
+
+Additional live Eurostat probes confirmed that the API is reachable and
+returned Italy observations for selected queries to `demo_r_d2jan`,
+`demo_r_d3dens`, `ilc_di03`, `ilc_di12`, `ilc_li02`, `ilc_lvho07a`,
+`ilc_lvho05a`, `ilc_mdho06a`, `ilc_lvho08a`, `ilc_lvho02`, `ilc_mdes01`,
+`prc_hpi_a`, `prc_hpi_q`, `prc_hpi_hsva`, `edat_lfse_04`,
+`lfst_r_lfe2emprt`, `demo_r_mlifexp`, `hlth_hlye`, `isoc_r_iacc_h`, and
+`env_air_emis`. Regional probes returned observations for `ITC1` in
+`demo_r_d2jan`, `demo_r_d3dens`, `edat_lfse_04`,
+`lfst_r_lfe2emprt`, `demo_r_mlifexp`, and `isoc_r_iacc_h`. These are
+dataset/query existence checks, not full coverage audits or normalized
+extracts.
+
+Queries for `prc_hpi_reg_a` and `prc_hpi_reg_q` returned valid dataset
+metadata but no values for the tested Italian NUTS 3 codes `ITC1` and `ITC11`.
+Do not treat the presence of the regional HPI datasets as verified Italian
+coverage. Broad City Statistics requests returned HTTP 413, and no narrowed
+city extract has yet been validated.
+
+The official OMI pages describe free downloads of semiannual quotations and
+zone boundaries through the “Forniture dati OMI” service, and annual
+municipal transaction-volume data. The download service is for users with
+access to the Agenzia delle Entrate reserved area. Quotations are
+minimum/maximum euro-per-square-metre ranges by OMI zone, property type and
+condition; they are broad valuation indications, not transaction prices or
+an individual property's estimate. OMI's official use terms specify CC BY
+4.0 and attribution to “Agenzia delle Entrate – OMI”. No OMI download was
+performed and no automated or credential-free retrieval path has been
+verified.

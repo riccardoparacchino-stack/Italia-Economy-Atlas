@@ -182,10 +182,24 @@ NUTS 1 units; the browser makes no Eurostat or GISCO requests. The previous
 Italy-only GDP dashboard remains as unrouted legacy code. GDP remains available
 to Projects but is not yet a European Dashboard indicator.
 
+### Demography, housing and quality-of-life catalog — Eurostat snapshots extracted
+
+[`docs/data-catalog.md`](docs/data-catalog.md) lists implemented data snapshots
+separately from proposed files, records source/access evidence, and maps
+candidate indicators to possible use cases. The repeatable Eurostat catalog
+pipeline now produces 25 static snapshots containing 228,353 numeric
+observations; exact selections and measured coverage are documented in the
+catalog and output metadata. Coverage is not a complete panel, and these
+snapshots are not yet integrated into new dashboard views. OMI quotations
+remain access-gated; City Statistics broad queries returned HTTP 413; public
+IDISE archives have not yet been normalized. No OMI, City Statistics, or IDISE
+data extraction is claimed.
+
 ## Out of scope
 
-Employment and unemployment remain unimplemented. Do not mix the POC's
-current-price GDP with chain-linked `L_2020` values, infer missing
+Employment and unemployment snapshots now exist at NUTS 2, but are not yet
+integrated into a dashboard. Preserve their distinct age ranges and do not mix
+the POC's current-price GDP with chain-linked `L_2020` values, infer missing
 observations, average the 21 per-capita figures without population weights, or
 aggregate Bolzano and Trento without an explicit rule. The regional GDP
 comparison POC does not calculate wages.

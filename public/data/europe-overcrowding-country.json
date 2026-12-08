@@ -1,0 +1,3698 @@
+{
+  "indicator": {
+    "id": "housing-overcrowding-rate-eurostat",
+    "name": "Overcrowding rate",
+    "description": "Overcrowding rate for the total population.",
+    "unit": "percent",
+    "source": "Eurostat",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    {
+      "id": "AT",
+      "name": "Austria",
+      "level": "country"
+    },
+    {
+      "id": "BE",
+      "name": "Belgium",
+      "level": "country"
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "level": "country"
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "level": "country"
+    },
+    {
+      "id": "CZ",
+      "name": "Czechia",
+      "level": "country"
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "level": "country"
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "level": "country"
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "level": "country"
+    },
+    {
+      "id": "EL",
+      "name": "Greece",
+      "level": "country"
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "level": "country"
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "level": "country"
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "level": "country"
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "level": "country"
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "level": "country"
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "level": "country"
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "level": "country"
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "level": "country"
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "level": "country"
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "level": "country"
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "level": "country"
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "level": "country"
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "level": "country"
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "level": "country"
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "level": "country"
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "level": "country"
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "level": "country"
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "level": "country"
+    }
+  ],
+  "metadata": {
+    "source": "Eurostat Statistics API, dataset ilc_lvho05a",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho05a?freq=A&unit=PC&rskpovth=TOTAL&age=TOTAL&sex=T&lang=en",
+    "retrievedAt": "2026-12-08T19:08:47.217Z",
+    "sourceVersion": "2026-10-20T23:00:00+0200",
+    "sourceLabel": "Overcrowding rate by age, sex and poverty status - total population",
+    "sourceSelections": {
+      "freq": [
+        "A"
+      ],
+      "unit": [
+        "PC"
+      ],
+      "rskpovth": [
+        "TOTAL"
+      ],
+      "age": [
+        "TOTAL"
+      ],
+      "sex": [
+        "T"
+      ]
+    },
+    "dimensionLabels": {
+      "freq": {
+        "A": "Annual"
+      },
+      "unit": {
+        "PC": "Percentage"
+      },
+      "rskpovth": {
+        "TOTAL": "Total"
+      },
+      "age": {
+        "TOTAL": "Total"
+      },
+      "sex": {
+        "T": "Total"
+      }
+    },
+    "methodologicalNotes": [
+      "Eurostat dataset ilc_lvho05a; source data updated 2026-10-20T23:00:00+0200.",
+      "Dataset label: Overcrowding rate by age, sex and poverty status - total population.",
+      "Geography selection: 27 EU countries; territory labels and codes are retained as returned by Eurostat.",
+      "Selected source categories: freq=A, unit=PC, rskpovth=TOTAL, age=TOTAL, sex=T.",
+      "Observed coverage: 27 territories, 578 numeric observations, 2003–2025.",
+      "Period coverage counts territories with at least one numeric observation, not every dimensional series: 2003=6/27, 2004=13/27, 2005=24/27, 2006=25/27, 2007=26/27, 2008=26/27, 2009=26/27, 2010=27/27, 2011=27/27, 2012=27/27, 2013=27/27, 2014=27/27, 2015=27/27, 2016=27/27, 2017=27/27, 2018=27/27, 2019=27/27, 2020=27/27, 2021=27/27, 2022=27/27, 2023=27/27, 2024=27/27, 2025=27/27.",
+      "Only national country series are extracted; regional EU-SILC coverage is not assumed.",
+      "Only numeric source observations are included. Missing observations remain absent and are never replaced with zero.",
+      "Eurostat status flags are retained on individual observations when supplied."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2003",
+      "value": 8.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2004",
+      "value": 4.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2005",
+      "value": 4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2006",
+      "value": 3.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2007",
+      "value": 3.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2008",
+      "value": 4.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2009",
+      "value": 3.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2010",
+      "value": 4.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2011",
+      "value": 2.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2012",
+      "value": 1.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2013",
+      "value": 2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2014",
+      "value": 2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2015",
+      "value": 1.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2016",
+      "value": 3.5,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2017",
+      "value": 4.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2018",
+      "value": 5.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2019",
+      "value": 5.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2020",
+      "value": 5.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2021",
+      "value": 5.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2022",
+      "value": 6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2023",
+      "value": 5.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2024",
+      "value": 6.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BE",
+      "period": "2025",
+      "value": 6.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2006",
+      "value": 48.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2007",
+      "value": 51.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2008",
+      "value": 48.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2009",
+      "value": 47
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2010",
+      "value": 47.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2011",
+      "value": 47.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2012",
+      "value": 44.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2013",
+      "value": 44.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2014",
+      "value": 43.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2015",
+      "value": 41.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2016",
+      "value": 42.5,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2017",
+      "value": 41.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2018",
+      "value": 41.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2019",
+      "value": 41.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2020",
+      "value": 39.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2021",
+      "value": 37.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2022",
+      "value": 36.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2023",
+      "value": 34.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2024",
+      "value": 33.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "BG",
+      "period": "2025",
+      "value": 32.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2005",
+      "value": 33.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2006",
+      "value": 33.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2007",
+      "value": 32.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2008",
+      "value": 29.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2009",
+      "value": 26.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2010",
+      "value": 22.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2011",
+      "value": 21.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2012",
+      "value": 21.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2013",
+      "value": 21
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2014",
+      "value": 19.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2015",
+      "value": 18.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2016",
+      "value": 17.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2017",
+      "value": 16
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2018",
+      "value": 15.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2019",
+      "value": 15.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2020",
+      "value": 15.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2021",
+      "value": 15.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2022",
+      "value": 15.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2023",
+      "value": 15.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2024",
+      "value": 16.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CZ",
+      "period": "2025",
+      "value": 16.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2003",
+      "value": 7.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2004",
+      "value": 7.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2005",
+      "value": 7.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2006",
+      "value": 7.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2007",
+      "value": 7.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2008",
+      "value": 7.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2009",
+      "value": 7.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2010",
+      "value": 7.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2011",
+      "value": 7.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2012",
+      "value": 7.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2013",
+      "value": 7.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2014",
+      "value": 8.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2015",
+      "value": 8.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2016",
+      "value": 8.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2017",
+      "value": 8.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2018",
+      "value": 9.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2019",
+      "value": 10
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2020",
+      "value": 9.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2021",
+      "value": 9.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2022",
+      "value": 9.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2023",
+      "value": 8.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2024",
+      "value": 9.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DK",
+      "period": "2025",
+      "value": 9.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2005",
+      "value": 6.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2006",
+      "value": 7.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2007",
+      "value": 6.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2008",
+      "value": 7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2009",
+      "value": 7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2010",
+      "value": 7.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2011",
+      "value": 6.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2012",
+      "value": 6.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2013",
+      "value": 6.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2014",
+      "value": 6.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2015",
+      "value": 7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2016",
+      "value": 7.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2017",
+      "value": 7.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2018",
+      "value": 7.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2019",
+      "value": 7.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2020",
+      "value": 10.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2021",
+      "value": 10.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2022",
+      "value": 11.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2023",
+      "value": 11.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2024",
+      "value": 11.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "DE",
+      "period": "2025",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2004",
+      "value": 46.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2005",
+      "value": 46.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2006",
+      "value": 45.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2007",
+      "value": 43.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2008",
+      "value": 41.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2009",
+      "value": 41.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2010",
+      "value": 39.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2011",
+      "value": 14.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2012",
+      "value": 14
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2013",
+      "value": 21.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2014",
+      "value": 14.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2015",
+      "value": 13.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2016",
+      "value": 13.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2017",
+      "value": 13.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2018",
+      "value": 12.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2019",
+      "value": 13.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2020",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2021",
+      "value": 14.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2022",
+      "value": 15.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2023",
+      "value": 17
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2024",
+      "value": 18.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EE",
+      "period": "2025",
+      "value": 17.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2003",
+      "value": 6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2004",
+      "value": 6.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2005",
+      "value": 5.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2006",
+      "value": 6.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2007",
+      "value": 4.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2008",
+      "value": 4.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2009",
+      "value": 3.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2010",
+      "value": 3.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2011",
+      "value": 2.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2012",
+      "value": 3.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2013",
+      "value": 2.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2014",
+      "value": 4.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2015",
+      "value": 3.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2016",
+      "value": 3.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2017",
+      "value": 2.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2018",
+      "value": 2.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2019",
+      "value": 3.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2020",
+      "value": 3,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2021",
+      "value": 3.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2022",
+      "value": 4.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2023",
+      "value": 3.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2024",
+      "value": 5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IE",
+      "period": "2025",
+      "value": 5.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2003",
+      "value": 31.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2004",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2005",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2006",
+      "value": 29.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2007",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2008",
+      "value": 26.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2009",
+      "value": 25
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2010",
+      "value": 25.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2011",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2012",
+      "value": 26.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2013",
+      "value": 27.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2014",
+      "value": 27.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2015",
+      "value": 28.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2016",
+      "value": 28.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2017",
+      "value": 29
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2018",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2019",
+      "value": 28.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2020",
+      "value": 29
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2021",
+      "value": 28.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2022",
+      "value": 28
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2023",
+      "value": 26.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2024",
+      "value": 27
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "EL",
+      "period": "2025",
+      "value": 28.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2004",
+      "value": 13.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2005",
+      "value": 8.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2006",
+      "value": 6.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2007",
+      "value": 5.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2008",
+      "value": 5.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2009",
+      "value": 5.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2010",
+      "value": 5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2011",
+      "value": 6.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2012",
+      "value": 5.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2013",
+      "value": 5.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2014",
+      "value": 5.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2015",
+      "value": 5.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2016",
+      "value": 5.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2017",
+      "value": 5.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2018",
+      "value": 4.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2019",
+      "value": 5.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2020",
+      "value": 7.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2021",
+      "value": 6.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2022",
+      "value": 6.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2023",
+      "value": 7.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2024",
+      "value": 9.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "ES",
+      "period": "2025",
+      "value": 9.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2004",
+      "value": 10.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2005",
+      "value": 9.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2006",
+      "value": 8.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2007",
+      "value": 10.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2008",
+      "value": 9.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2009",
+      "value": 9.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2010",
+      "value": 9.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2011",
+      "value": 8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2012",
+      "value": 8.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2013",
+      "value": 7.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2014",
+      "value": 7.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2015",
+      "value": 7.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2016",
+      "value": 7.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2017",
+      "value": 7.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2018",
+      "value": 8.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2019",
+      "value": 7.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2020",
+      "value": 9.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2021",
+      "value": 9.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2022",
+      "value": 9.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2023",
+      "value": 9.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2024",
+      "value": 10.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FR",
+      "period": "2025",
+      "value": 10.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2010",
+      "value": 43.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2011",
+      "value": 44.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2012",
+      "value": 44.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2013",
+      "value": 42.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2014",
+      "value": 42.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2015",
+      "value": 41.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2016",
+      "value": 41.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2017",
+      "value": 39.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2018",
+      "value": 39.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2019",
+      "value": 38.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2020",
+      "value": 36.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2021",
+      "value": 34.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2022",
+      "value": 32.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2023",
+      "value": 31.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2024",
+      "value": 31.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HR",
+      "period": "2025",
+      "value": 31.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2004",
+      "value": 25.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2005",
+      "value": 24.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2006",
+      "value": 24.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2007",
+      "value": 24.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2008",
+      "value": 24.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2009",
+      "value": 23.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2010",
+      "value": 24.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2011",
+      "value": 24.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2012",
+      "value": 26.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2013",
+      "value": 27.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2014",
+      "value": 27.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2015",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2016",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2017",
+      "value": 27.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2018",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2019",
+      "value": 28.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2020",
+      "value": 26.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2021",
+      "value": 28
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2022",
+      "value": 25.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2023",
+      "value": 25.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2024",
+      "value": 23.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "IT",
+      "period": "2025",
+      "value": 24.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2005",
+      "value": 2.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2006",
+      "value": 1.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2007",
+      "value": 1.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2008",
+      "value": 3.3,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2009",
+      "value": 2.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2010",
+      "value": 3.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2011",
+      "value": 2.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2012",
+      "value": 2.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2013",
+      "value": 2.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2014",
+      "value": 2.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2015",
+      "value": 1.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2016",
+      "value": 2.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2017",
+      "value": 2.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2018",
+      "value": 2.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2019",
+      "value": 3.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2020",
+      "value": 2.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2021",
+      "value": 2.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2022",
+      "value": 3.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2023",
+      "value": 2.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2024",
+      "value": 2.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "CY",
+      "period": "2025",
+      "value": 2.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2005",
+      "value": 60.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2006",
+      "value": 59.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2007",
+      "value": 60
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2008",
+      "value": 57.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2009",
+      "value": 56.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2010",
+      "value": 55.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2011",
+      "value": 43.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2012",
+      "value": 36.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2013",
+      "value": 37.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2014",
+      "value": 39.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2015",
+      "value": 41.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2016",
+      "value": 43.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2017",
+      "value": 41.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2018",
+      "value": 43.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2019",
+      "value": 42.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2020",
+      "value": 42.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2021",
+      "value": 41.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2022",
+      "value": 41.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2023",
+      "value": 40.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2024",
+      "value": 39.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LV",
+      "period": "2025",
+      "value": 38.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2005",
+      "value": 52.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2006",
+      "value": 53.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2007",
+      "value": 52.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2008",
+      "value": 48.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2009",
+      "value": 48.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2010",
+      "value": 45.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2011",
+      "value": 19.5,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2012",
+      "value": 19
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2013",
+      "value": 28,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2014",
+      "value": 28.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2015",
+      "value": 26.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2016",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2017",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2018",
+      "value": 22.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2019",
+      "value": 22.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2020",
+      "value": 21.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2021",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2022",
+      "value": 24.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2023",
+      "value": 26
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2024",
+      "value": 26.3,
+      "status": "p"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LT",
+      "period": "2025",
+      "value": 27.8,
+      "status": "p"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2003",
+      "value": 8.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2004",
+      "value": 9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2005",
+      "value": 9.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2006",
+      "value": 7.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2007",
+      "value": 7.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2008",
+      "value": 8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2009",
+      "value": 6.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2010",
+      "value": 7.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2011",
+      "value": 6.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2012",
+      "value": 7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2013",
+      "value": 6.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2014",
+      "value": 6.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2015",
+      "value": 6.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2016",
+      "value": 8.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2017",
+      "value": 8.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2018",
+      "value": 8.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2019",
+      "value": 7.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2020",
+      "value": 8.5,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2021",
+      "value": 7.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2022",
+      "value": 5.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2023",
+      "value": 7.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2024",
+      "value": 6.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "LU",
+      "period": "2025",
+      "value": 8.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2005",
+      "value": 49.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2006",
+      "value": 51.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2007",
+      "value": 47.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2008",
+      "value": 48.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2009",
+      "value": 46.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2010",
+      "value": 47.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2011",
+      "value": 45.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2012",
+      "value": 45.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2013",
+      "value": 44
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2014",
+      "value": 41.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2015",
+      "value": 41.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2016",
+      "value": 40.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2017",
+      "value": 40.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2018",
+      "value": 20.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2019",
+      "value": 20.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2020",
+      "value": 18.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2021",
+      "value": 18.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2022",
+      "value": 17
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2023",
+      "value": 15.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2024",
+      "value": 14.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "HU",
+      "period": "2025",
+      "value": 14.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2005",
+      "value": 3.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2006",
+      "value": 3.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2007",
+      "value": 4.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2008",
+      "value": 3.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2009",
+      "value": 3.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2010",
+      "value": 4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2011",
+      "value": 4.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2012",
+      "value": 4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2013",
+      "value": 4.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2014",
+      "value": 4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2015",
+      "value": 3.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2016",
+      "value": 3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2017",
+      "value": 3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2018",
+      "value": 3.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2019",
+      "value": 3.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2020",
+      "value": 4.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2021",
+      "value": 2.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2022",
+      "value": 2.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2023",
+      "value": 2.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2024",
+      "value": 3.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "MT",
+      "period": "2025",
+      "value": 4.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2005",
+      "value": 1.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2006",
+      "value": 1.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2007",
+      "value": 1.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2008",
+      "value": 1.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2009",
+      "value": 1.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2010",
+      "value": 2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2011",
+      "value": 1.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2012",
+      "value": 2.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2013",
+      "value": 2.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2014",
+      "value": 3.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2015",
+      "value": 3.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2016",
+      "value": 4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2017",
+      "value": 4.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2018",
+      "value": 4.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2019",
+      "value": 4.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2020",
+      "value": 4.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2021",
+      "value": 3.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2022",
+      "value": 2.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2023",
+      "value": 3.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2024",
+      "value": 4.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "NL",
+      "period": "2025",
+      "value": 4.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2003",
+      "value": 8.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2004",
+      "value": 14.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2005",
+      "value": 15
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2006",
+      "value": 15.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2007",
+      "value": 15.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2008",
+      "value": 14.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2009",
+      "value": 13.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2010",
+      "value": 12
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2011",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2012",
+      "value": 13.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2013",
+      "value": 14.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2014",
+      "value": 15.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2015",
+      "value": 15
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2016",
+      "value": 15.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2017",
+      "value": 15.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2018",
+      "value": 13.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2019",
+      "value": 15.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2020",
+      "value": 14.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2021",
+      "value": 14.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2022",
+      "value": 15.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2023",
+      "value": 14.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2024",
+      "value": 13.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "AT",
+      "period": "2025",
+      "value": 14.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2005",
+      "value": 54.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2006",
+      "value": 54.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2007",
+      "value": 52.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2008",
+      "value": 50.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2009",
+      "value": 49.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2010",
+      "value": 47.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2011",
+      "value": 47.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2012",
+      "value": 46.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2013",
+      "value": 44.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2014",
+      "value": 44.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2015",
+      "value": 43.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2016",
+      "value": 40.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2017",
+      "value": 40.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2018",
+      "value": 39.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2019",
+      "value": 37.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2020",
+      "value": 36.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2021",
+      "value": 35.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2022",
+      "value": 35.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2023",
+      "value": 33.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2024",
+      "value": 33.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PL",
+      "period": "2025",
+      "value": 30.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2004",
+      "value": 15.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2005",
+      "value": 16.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2006",
+      "value": 15.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2007",
+      "value": 16.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2008",
+      "value": 15.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2009",
+      "value": 14.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2010",
+      "value": 14.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2011",
+      "value": 11
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2012",
+      "value": 10.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2013",
+      "value": 11.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2014",
+      "value": 10.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2015",
+      "value": 10.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2016",
+      "value": 10.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2017",
+      "value": 9.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2018",
+      "value": 9.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2019",
+      "value": 9.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2020",
+      "value": 9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2021",
+      "value": 10.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2022",
+      "value": 9.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2023",
+      "value": 12.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2024",
+      "value": 11.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "PT",
+      "period": "2025",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2007",
+      "value": 55.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2008",
+      "value": 54.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2009",
+      "value": 53.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2010",
+      "value": 52
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2011",
+      "value": 51.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2012",
+      "value": 51.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2013",
+      "value": 50.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2014",
+      "value": 49.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2015",
+      "value": 49.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2016",
+      "value": 48.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2017",
+      "value": 47
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2018",
+      "value": 46.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2019",
+      "value": 45.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2020",
+      "value": 45.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2021",
+      "value": 41
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2022",
+      "value": 40.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2023",
+      "value": 40
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2024",
+      "value": 40.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "RO",
+      "period": "2025",
+      "value": 40.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2005",
+      "value": 42
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2006",
+      "value": 40.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2007",
+      "value": 39.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2008",
+      "value": 39.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2009",
+      "value": 38
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2010",
+      "value": 34.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2011",
+      "value": 17.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2012",
+      "value": 16.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2013",
+      "value": 15.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2014",
+      "value": 14.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2015",
+      "value": 13.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2016",
+      "value": 12.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2017",
+      "value": 12.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2018",
+      "value": 12.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2019",
+      "value": 11.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2020",
+      "value": 10.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2021",
+      "value": 10.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2022",
+      "value": 11
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2023",
+      "value": 10.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2024",
+      "value": 10.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SI",
+      "period": "2025",
+      "value": 10.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2005",
+      "value": 46.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2006",
+      "value": 45.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2007",
+      "value": 43.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2008",
+      "value": 42.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2009",
+      "value": 39.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2010",
+      "value": 40.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2011",
+      "value": 39.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2012",
+      "value": 38.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2013",
+      "value": 39.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2014",
+      "value": 38.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2015",
+      "value": 37.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2016",
+      "value": 37.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2017",
+      "value": 36.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2018",
+      "value": 35.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2019",
+      "value": 34.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2020",
+      "value": 30.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2021",
+      "value": 31.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2022",
+      "value": 31.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2023",
+      "value": 30.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2024",
+      "value": 29.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SK",
+      "period": "2025",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2004",
+      "value": 7.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2005",
+      "value": 7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2006",
+      "value": 6.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2007",
+      "value": 6.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2008",
+      "value": 5.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2009",
+      "value": 5.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2010",
+      "value": 6.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2011",
+      "value": 6.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2012",
+      "value": 6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2013",
+      "value": 6.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2014",
+      "value": 7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2015",
+      "value": 6.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2016",
+      "value": 6.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2017",
+      "value": 6.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2018",
+      "value": 7.3
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2019",
+      "value": 7.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2020",
+      "value": 7.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2021",
+      "value": 7.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2022",
+      "value": 8.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2023",
+      "value": 8.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2024",
+      "value": 9.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "FI",
+      "period": "2025",
+      "value": 9.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2004",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2005",
+      "value": 10.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2006",
+      "value": 10.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2007",
+      "value": 10
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2008",
+      "value": 11,
+      "status": "b"
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2009",
+      "value": 12.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2010",
+      "value": 13.1
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2011",
+      "value": 13.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2012",
+      "value": 12.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2013",
+      "value": 13
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2014",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2015",
+      "value": 13.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2016",
+      "value": 14.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2017",
+      "value": 13.5
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2018",
+      "value": 15.2
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2019",
+      "value": 15.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2020",
+      "value": 15.6
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2021",
+      "value": 15.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2022",
+      "value": 15.9
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2023",
+      "value": 16.4
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2024",
+      "value": 16.7
+    },
+    {
+      "indicatorId": "housing-overcrowding-rate-eurostat",
+      "territoryId": "SE",
+      "period": "2025",
+      "value": 15.7
+    }
+  ]
+}

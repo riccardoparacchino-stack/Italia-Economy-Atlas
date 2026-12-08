@@ -1,0 +1,3627 @@
+{
+  "indicator": {
+    "id": "median-housing-cost-burden-eurostat",
+    "name": "Median of the housing cost burden distribution",
+    "description": "Median housing cost burden for the total population.",
+    "unit": "percent",
+    "source": "Eurostat",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    {
+      "id": "AT",
+      "name": "Austria",
+      "level": "country"
+    },
+    {
+      "id": "BE",
+      "name": "Belgium",
+      "level": "country"
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "level": "country"
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "level": "country"
+    },
+    {
+      "id": "CZ",
+      "name": "Czechia",
+      "level": "country"
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "level": "country"
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "level": "country"
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "level": "country"
+    },
+    {
+      "id": "EL",
+      "name": "Greece",
+      "level": "country"
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "level": "country"
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "level": "country"
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "level": "country"
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "level": "country"
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "level": "country"
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "level": "country"
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "level": "country"
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "level": "country"
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "level": "country"
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "level": "country"
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "level": "country"
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "level": "country"
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "level": "country"
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "level": "country"
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "level": "country"
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "level": "country"
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "level": "country"
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "level": "country"
+    }
+  ],
+  "metadata": {
+    "source": "Eurostat Statistics API, dataset ilc_lvho08a",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho08a?freq=A&unit=PC&rskpovth=TOTAL&age=TOTAL&sex=T&lang=en",
+    "retrievedAt": "2026-12-08T19:08:47.217Z",
+    "sourceVersion": "2026-10-29T23:00:00+0100",
+    "sourceLabel": "Median of the housing cost burden distribution by age, sex and poverty status",
+    "sourceSelections": {
+      "freq": [
+        "A"
+      ],
+      "unit": [
+        "PC"
+      ],
+      "rskpovth": [
+        "TOTAL"
+      ],
+      "age": [
+        "TOTAL"
+      ],
+      "sex": [
+        "T"
+      ]
+    },
+    "dimensionLabels": {
+      "freq": {
+        "A": "Annual"
+      },
+      "unit": {
+        "PC": "Percentage"
+      },
+      "rskpovth": {
+        "TOTAL": "Total"
+      },
+      "age": {
+        "TOTAL": "Total"
+      },
+      "sex": {
+        "T": "Total"
+      }
+    },
+    "methodologicalNotes": [
+      "Eurostat dataset ilc_lvho08a; source data updated 2026-10-29T23:00:00+0100.",
+      "Dataset label: Median of the housing cost burden distribution by age, sex and poverty status.",
+      "Geography selection: 27 EU countries; territory labels and codes are retained as returned by Eurostat.",
+      "Selected source categories: freq=A, unit=PC, rskpovth=TOTAL, age=TOTAL, sex=T.",
+      "Observed coverage: 27 territories, 566 numeric observations, 2003–2025.",
+      "Period coverage counts territories with at least one numeric observation, not every dimensional series: 2003=2/27, 2004=11/27, 2005=23/27, 2006=24/27, 2007=25/27, 2008=25/27, 2009=25/27, 2010=27/27, 2011=27/27, 2012=27/27, 2013=27/27, 2014=27/27, 2015=27/27, 2016=27/27, 2017=27/27, 2018=27/27, 2019=27/27, 2020=27/27, 2021=26/27, 2022=27/27, 2023=27/27, 2024=27/27, 2025=27/27.",
+      "This is a source-defined distribution statistic, not a rent price or euro amount.",
+      "Only national country series are extracted; regional EU-SILC coverage is not assumed.",
+      "Only numeric source observations are included. Missing observations remain absent and are never replaced with zero.",
+      "Eurostat status flags are retained on individual observations when supplied."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2004",
+      "value": 17.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2005",
+      "value": 16.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2006",
+      "value": 16.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2007",
+      "value": 16.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2008",
+      "value": 18.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2009",
+      "value": 15.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2010",
+      "value": 16.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2011",
+      "value": 16.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2012",
+      "value": 17.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2013",
+      "value": 16.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2014",
+      "value": 16.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2015",
+      "value": 15.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2016",
+      "value": 15
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2017",
+      "value": 15
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2018",
+      "value": 13.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2019",
+      "value": 13.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2020",
+      "value": 12.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2021",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2022",
+      "value": 13.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2023",
+      "value": 13.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2024",
+      "value": 13.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BE",
+      "period": "2025",
+      "value": 13.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2006",
+      "value": 22.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2007",
+      "value": 22.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2008",
+      "value": 18.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2009",
+      "value": 14.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2010",
+      "value": 14.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2011",
+      "value": 16.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2012",
+      "value": 19.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2013",
+      "value": 20.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2014",
+      "value": 18.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2015",
+      "value": 20
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2016",
+      "value": 22.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2017",
+      "value": 21.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2018",
+      "value": 21
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2019",
+      "value": 19.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2020",
+      "value": 18.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2021",
+      "value": 17.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2022",
+      "value": 18.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2023",
+      "value": 16.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2024",
+      "value": 14.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "BG",
+      "period": "2025",
+      "value": 13.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2005",
+      "value": 19.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2006",
+      "value": 20.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2007",
+      "value": 19.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2008",
+      "value": 19.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2009",
+      "value": 18.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2010",
+      "value": 19.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2011",
+      "value": 18.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2012",
+      "value": 19
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2013",
+      "value": 20.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2014",
+      "value": 20.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2015",
+      "value": 19.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2016",
+      "value": 18.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2017",
+      "value": 17.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2018",
+      "value": 17.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2019",
+      "value": 16.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2020",
+      "value": 15.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2021",
+      "value": 15.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2022",
+      "value": 15.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2023",
+      "value": 17.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2024",
+      "value": 17.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CZ",
+      "period": "2025",
+      "value": 17.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2005",
+      "value": 24.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2006",
+      "value": 24.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2007",
+      "value": 24.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2008",
+      "value": 26.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2009",
+      "value": 29.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2010",
+      "value": 28.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2011",
+      "value": 26.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2012",
+      "value": 24.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2013",
+      "value": 24.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2014",
+      "value": 22.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2015",
+      "value": 22.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2016",
+      "value": 21.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2017",
+      "value": 22.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2018",
+      "value": 22.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2019",
+      "value": 21.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2020",
+      "value": 20.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2021",
+      "value": 20.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2022",
+      "value": 19.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2023",
+      "value": 20.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2024",
+      "value": 21.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DK",
+      "period": "2025",
+      "value": 23.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2010",
+      "value": 21.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2011",
+      "value": 22.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2012",
+      "value": 22.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2013",
+      "value": 22.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2014",
+      "value": 21.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2015",
+      "value": 21.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2016",
+      "value": 21.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2017",
+      "value": 20.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2018",
+      "value": 20.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2019",
+      "value": 20.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2020",
+      "value": 16.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2021",
+      "value": 18
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2022",
+      "value": 19.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2023",
+      "value": 19.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2024",
+      "value": 18.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "DE",
+      "period": "2025",
+      "value": 18.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2005",
+      "value": 13.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2006",
+      "value": 13.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2007",
+      "value": 11.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2008",
+      "value": 11.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2009",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2010",
+      "value": 13.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2011",
+      "value": 14.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2012",
+      "value": 14.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2013",
+      "value": 14
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2014",
+      "value": 13.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2015",
+      "value": 12.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2016",
+      "value": 10.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2017",
+      "value": 10.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2018",
+      "value": 10.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2019",
+      "value": 10
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2020",
+      "value": 9.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2021",
+      "value": 9.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2022",
+      "value": 10.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2023",
+      "value": 12.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2024",
+      "value": 14.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EE",
+      "period": "2025",
+      "value": 13.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2003",
+      "value": 8.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2004",
+      "value": 7.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2005",
+      "value": 8.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2006",
+      "value": 8.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2007",
+      "value": 9.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2008",
+      "value": 9.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2009",
+      "value": 10
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2010",
+      "value": 10.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2011",
+      "value": 11.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2012",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2013",
+      "value": 8.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2014",
+      "value": 12.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2015",
+      "value": 12.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2016",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2017",
+      "value": 11.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2018",
+      "value": 10.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2019",
+      "value": 10.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2020",
+      "value": 10.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2021",
+      "value": 9.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2022",
+      "value": 10
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2023",
+      "value": 11.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2024",
+      "value": 11.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IE",
+      "period": "2025",
+      "value": 10.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2004",
+      "value": 25.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2005",
+      "value": 24.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2006",
+      "value": 25.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2007",
+      "value": 22.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2008",
+      "value": 24
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2009",
+      "value": 23.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2010",
+      "value": 24.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2011",
+      "value": 26.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2012",
+      "value": 31
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2013",
+      "value": 33
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2014",
+      "value": 36.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2015",
+      "value": 37.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2016",
+      "value": 33.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2017",
+      "value": 33.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2018",
+      "value": 33.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2019",
+      "value": 32.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2020",
+      "value": 30.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2021",
+      "value": 27.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2022",
+      "value": 29.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2023",
+      "value": 29.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2024",
+      "value": 30
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "EL",
+      "period": "2025",
+      "value": 29.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2004",
+      "value": 9.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2005",
+      "value": 10
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2006",
+      "value": 10.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2007",
+      "value": 10.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2008",
+      "value": 10,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2009",
+      "value": 11.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2010",
+      "value": 11.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2011",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2012",
+      "value": 12.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2013",
+      "value": 12.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2014",
+      "value": 12.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2015",
+      "value": 12.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2016",
+      "value": 12
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2017",
+      "value": 11.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2018",
+      "value": 11.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2019",
+      "value": 10.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2020",
+      "value": 10.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2021",
+      "value": 11.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2022",
+      "value": 11.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2023",
+      "value": 11.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2024",
+      "value": 11
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "ES",
+      "period": "2025",
+      "value": 10.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2004",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2005",
+      "value": 12.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2006",
+      "value": 13.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2007",
+      "value": 13
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2008",
+      "value": 11.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2009",
+      "value": 12.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2010",
+      "value": 12.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2011",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2012",
+      "value": 12.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2013",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2014",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2015",
+      "value": 13.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2016",
+      "value": 12
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2017",
+      "value": 11.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2018",
+      "value": 11.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2019",
+      "value": 11.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2020",
+      "value": 11.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2022",
+      "value": 11.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2023",
+      "value": 11.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2024",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FR",
+      "period": "2025",
+      "value": 12.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2010",
+      "value": 19.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2011",
+      "value": 13
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2012",
+      "value": 14.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2013",
+      "value": 15.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2014",
+      "value": 15.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2015",
+      "value": 14.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2016",
+      "value": 14.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2017",
+      "value": 13.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2018",
+      "value": 13
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2019",
+      "value": 12.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2020",
+      "value": 12.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2021",
+      "value": 12
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2022",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2023",
+      "value": 10.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2024",
+      "value": 9.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HR",
+      "period": "2025",
+      "value": 7.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2004",
+      "value": 14.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2005",
+      "value": 14.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2006",
+      "value": 14.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2007",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2008",
+      "value": 12.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2009",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2010",
+      "value": 11.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2011",
+      "value": 11.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2012",
+      "value": 11.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2013",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2014",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2015",
+      "value": 11.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2016",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2017",
+      "value": 10.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2018",
+      "value": 10.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2019",
+      "value": 10.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2020",
+      "value": 9.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2021",
+      "value": 10.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2022",
+      "value": 10.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2023",
+      "value": 9.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2024",
+      "value": 9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "IT",
+      "period": "2025",
+      "value": 9.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2005",
+      "value": 12.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2006",
+      "value": 9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2007",
+      "value": 8.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2008",
+      "value": 7.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2009",
+      "value": 7.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2010",
+      "value": 7.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2011",
+      "value": 7.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2012",
+      "value": 8.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2013",
+      "value": 9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2014",
+      "value": 9.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2015",
+      "value": 9.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2016",
+      "value": 8.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2017",
+      "value": 8.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2018",
+      "value": 7.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2019",
+      "value": 7.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2020",
+      "value": 7.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2021",
+      "value": 7.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2022",
+      "value": 7.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2023",
+      "value": 8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2024",
+      "value": 7.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "CY",
+      "period": "2025",
+      "value": 7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2005",
+      "value": 17.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2006",
+      "value": 15.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2007",
+      "value": 13.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2008",
+      "value": 12.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2009",
+      "value": 13.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2010",
+      "value": 14.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2011",
+      "value": 16.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2012",
+      "value": 16.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2013",
+      "value": 16.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2014",
+      "value": 14.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2015",
+      "value": 14.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2016",
+      "value": 12.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2017",
+      "value": 12.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2018",
+      "value": 12.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2019",
+      "value": 11.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2020",
+      "value": 10.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2021",
+      "value": 11
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2022",
+      "value": 11.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2023",
+      "value": 13.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2024",
+      "value": 12.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LV",
+      "period": "2025",
+      "value": 10.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2005",
+      "value": 15.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2006",
+      "value": 14.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2007",
+      "value": 12.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2008",
+      "value": 11.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2009",
+      "value": 12.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2010",
+      "value": 14.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2011",
+      "value": 16.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2012",
+      "value": 15.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2013",
+      "value": 15.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2014",
+      "value": 14.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2015",
+      "value": 13.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2016",
+      "value": 12.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2017",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2018",
+      "value": 10.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2019",
+      "value": 10.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2020",
+      "value": 9.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2021",
+      "value": 8.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2022",
+      "value": 8.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2023",
+      "value": 11
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2024",
+      "value": 11.2,
+      "status": "p"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LT",
+      "period": "2025",
+      "value": 10.6,
+      "status": "p"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2003",
+      "value": 9.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2004",
+      "value": 9.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2005",
+      "value": 8.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2006",
+      "value": 8.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2007",
+      "value": 9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2008",
+      "value": 8.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2009",
+      "value": 8.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2010",
+      "value": 8.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2011",
+      "value": 7.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2012",
+      "value": 8.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2013",
+      "value": 8.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2014",
+      "value": 7.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2015",
+      "value": 8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2016",
+      "value": 9.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2017",
+      "value": 9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2018",
+      "value": 10.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2019",
+      "value": 10
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2020",
+      "value": 9.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2021",
+      "value": 6.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2022",
+      "value": 12.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2023",
+      "value": 14.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2024",
+      "value": 15.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "LU",
+      "period": "2025",
+      "value": 15.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2005",
+      "value": 22.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2006",
+      "value": 19.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2007",
+      "value": 18.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2008",
+      "value": 20.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2009",
+      "value": 19.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2010",
+      "value": 21.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2011",
+      "value": 22.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2012",
+      "value": 22.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2013",
+      "value": 21.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2014",
+      "value": 21
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2015",
+      "value": 18
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2016",
+      "value": 17.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2017",
+      "value": 17.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2018",
+      "value": 16.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2019",
+      "value": 10.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2020",
+      "value": 9.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2021",
+      "value": 9.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2022",
+      "value": 15
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2023",
+      "value": 13.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2024",
+      "value": 14.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "HU",
+      "period": "2025",
+      "value": 11
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2005",
+      "value": 4.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2006",
+      "value": 6.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2007",
+      "value": 6.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2008",
+      "value": 5.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2009",
+      "value": 6.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2010",
+      "value": 6.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2011",
+      "value": 7.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2012",
+      "value": 7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2013",
+      "value": 6.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2014",
+      "value": 5.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2015",
+      "value": 4.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2016",
+      "value": 4.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2017",
+      "value": 3.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2018",
+      "value": 4.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2019",
+      "value": 4.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2020",
+      "value": 4.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2021",
+      "value": 4.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2022",
+      "value": 4.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2023",
+      "value": 5.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2024",
+      "value": 5.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "MT",
+      "period": "2025",
+      "value": 5.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2005",
+      "value": 27.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2006",
+      "value": 28
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2007",
+      "value": 27.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2008",
+      "value": 26
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2009",
+      "value": 25.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2010",
+      "value": 25.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2011",
+      "value": 26.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2012",
+      "value": 26.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2013",
+      "value": 26.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2014",
+      "value": 26.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2015",
+      "value": 26.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2016",
+      "value": 19.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2017",
+      "value": 18.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2018",
+      "value": 17.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2019",
+      "value": 17.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2020",
+      "value": 16.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2021",
+      "value": 15.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2022",
+      "value": 16.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2023",
+      "value": 16.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2024",
+      "value": 14.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "NL",
+      "period": "2025",
+      "value": 14.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2004",
+      "value": 15.4,
+      "status": "u"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2005",
+      "value": 13.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2006",
+      "value": 13.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2007",
+      "value": 14
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2008",
+      "value": 14.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2009",
+      "value": 13.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2010",
+      "value": 13.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2011",
+      "value": 14.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2012",
+      "value": 14.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2013",
+      "value": 14.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2014",
+      "value": 14
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2015",
+      "value": 14
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2016",
+      "value": 13.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2017",
+      "value": 13.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2018",
+      "value": 13.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2019",
+      "value": 13.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2020",
+      "value": 13
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2021",
+      "value": 13.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2022",
+      "value": 13.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2023",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2024",
+      "value": 13.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "AT",
+      "period": "2025",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2005",
+      "value": 20.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2006",
+      "value": 19.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2007",
+      "value": 18.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2008",
+      "value": 17.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2009",
+      "value": 17.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2010",
+      "value": 17.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2011",
+      "value": 17.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2012",
+      "value": 18.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2013",
+      "value": 18.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2014",
+      "value": 18.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2015",
+      "value": 17.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2016",
+      "value": 16.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2017",
+      "value": 14.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2018",
+      "value": 14.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2019",
+      "value": 14
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2020",
+      "value": 13.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2021",
+      "value": 14.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2022",
+      "value": 13.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2023",
+      "value": 13.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2024",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PL",
+      "period": "2025",
+      "value": 12.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2004",
+      "value": 10.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2005",
+      "value": 8.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2006",
+      "value": 10.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2007",
+      "value": 12.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2008",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2009",
+      "value": 11.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2010",
+      "value": 10.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2011",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2012",
+      "value": 13
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2013",
+      "value": 12.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2014",
+      "value": 13.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2015",
+      "value": 13.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2016",
+      "value": 12.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2017",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2018",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2019",
+      "value": 11
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2020",
+      "value": 10.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2021",
+      "value": 10.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2022",
+      "value": 10.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2023",
+      "value": 9.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2024",
+      "value": 12
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "PT",
+      "period": "2025",
+      "value": 11.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2007",
+      "value": 21.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2008",
+      "value": 22.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2009",
+      "value": 20.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2010",
+      "value": 20.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2011",
+      "value": 8.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2012",
+      "value": 21.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2013",
+      "value": 20.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2014",
+      "value": 19.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2015",
+      "value": 18.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2016",
+      "value": 17.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2017",
+      "value": 16.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2018",
+      "value": 14.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2019",
+      "value": 13.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2020",
+      "value": 12.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2021",
+      "value": 11.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2022",
+      "value": 13.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2023",
+      "value": 13
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2024",
+      "value": 10.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "RO",
+      "period": "2025",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2005",
+      "value": 9.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2006",
+      "value": 10
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2007",
+      "value": 10.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2008",
+      "value": 11.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2009",
+      "value": 11.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2010",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2011",
+      "value": 12
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2012",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2013",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2014",
+      "value": 13.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2015",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2016",
+      "value": 11.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2017",
+      "value": 11.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2018",
+      "value": 11.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2019",
+      "value": 11.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2020",
+      "value": 10.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2021",
+      "value": 11
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2022",
+      "value": 10.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2023",
+      "value": 10.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2024",
+      "value": 9.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SI",
+      "period": "2025",
+      "value": 9.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2005",
+      "value": 21.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2006",
+      "value": 22.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2007",
+      "value": 22.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2008",
+      "value": 15
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2009",
+      "value": 18.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2010",
+      "value": 16.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2011",
+      "value": 16.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2012",
+      "value": 16.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2013",
+      "value": 16.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2014",
+      "value": 16.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2015",
+      "value": 17.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2016",
+      "value": 16.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2017",
+      "value": 16.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2018",
+      "value": 14.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2019",
+      "value": 14.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2020",
+      "value": 13.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2021",
+      "value": 15.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2022",
+      "value": 12.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2023",
+      "value": 14.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2024",
+      "value": 15.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SK",
+      "period": "2025",
+      "value": 12.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2004",
+      "value": 11.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2005",
+      "value": 11.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2006",
+      "value": 11.6
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2007",
+      "value": 12.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2008",
+      "value": 13.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2009",
+      "value": 13.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2010",
+      "value": 12.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2011",
+      "value": 12.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2012",
+      "value": 12.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2013",
+      "value": 13
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2014",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2015",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2016",
+      "value": 12.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2017",
+      "value": 12.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2018",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2019",
+      "value": 11.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2020",
+      "value": 11.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2021",
+      "value": 11.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2022",
+      "value": 12.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2023",
+      "value": 13
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2024",
+      "value": 15.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "FI",
+      "period": "2025",
+      "value": 15.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2004",
+      "value": 19.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2005",
+      "value": 19.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2006",
+      "value": 16.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2007",
+      "value": 17.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2008",
+      "value": 19.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2009",
+      "value": 19.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2010",
+      "value": 17.1
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2011",
+      "value": 17.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2012",
+      "value": 17.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2013",
+      "value": 17.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2014",
+      "value": 17.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2015",
+      "value": 16.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2016",
+      "value": 16.5
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2017",
+      "value": 16.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2018",
+      "value": 15.9
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2019",
+      "value": 16.4
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2020",
+      "value": 16
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2021",
+      "value": 16.8
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2022",
+      "value": 16.7
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2023",
+      "value": 18.3
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2024",
+      "value": 18.2
+    },
+    {
+      "indicatorId": "median-housing-cost-burden-eurostat",
+      "territoryId": "SE",
+      "period": "2025",
+      "value": 18.8
+    }
+  ]
+}

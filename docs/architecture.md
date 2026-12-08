@@ -50,6 +50,9 @@ application does not load it either.
   validator, rather than exposing ISTAT response objects. See [the data
   model](data-model.md).
 - `public/data/` holds normalized, static JSON datasets served by Vite.
+- [`data-catalog.md`](data-catalog.md) inventories implemented snapshots and
+  proposed future datasets with evidence/access status; candidate files and
+  pipelines are not represented as already available.
 - `scripts/fetch-istat-gdp.mjs` retrieves and validates the official ISTAT
   workbook and writes `public/data/gdp-per-capita.json`.
 - `scripts/fetch-eurostat-gdp.mjs` retrieves and validates Eurostat
@@ -63,6 +66,10 @@ application does not load it either.
   household-income observations plus national HICP actual-rent observations.
   The two files retain original source values; the page derives comparable
   2015-based indices and does not infer a macroregional rent series.
+- `scripts/fetch-eurostat-catalog.mjs` retrieves explicitly selected public
+  Eurostat datasets and writes separate normalized files with source dimension
+  codes, labels, status flags and measured coverage. OMI and broad City
+  Statistics retrieval are not part of this public API pipeline.
 - `public/data/ccnl-foi-sample.json` contains the bounded, manually curated
   C3/FOI validation sample. `scripts/ccnl-foi-validator.mjs` validates its
   records and provenance; `scripts/validate-ccnl-foi-sample.mjs` is its

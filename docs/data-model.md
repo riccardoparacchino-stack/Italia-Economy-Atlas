@@ -19,8 +19,8 @@ unemployment are separate datasets.
 |---|---|---|
 | `Indicator` | `id`, `name`, `description`, `unit`, `source`, `nativeFrequency` | The ID identifies the selected definition, including material selections such as GDP valuation. Frequency is `annual` or `quarterly`; it is not inferred from another indicator. |
 | `Territory` | `id`, `name`, `level`, optional `parentTerritoryId` | Use the source territory code as the ID and the verified source label as the name. A parent is included only when the hierarchy is verified. |
-| `Observation` | `indicatorId`, `territoryId`, `period`, numeric `value` | `period` is a year (`YYYY`) or quarter (`YYYY-Qn`). The period form must match the indicator's native frequency. Values stay in the indicator's stated unit. |
-| `DatasetMetadata` | `source`, `sourceUrl`, `retrievedAt`, optional `sourceVersion`, optional `edition`, `methodologicalNotes` | Store the selected ISTAT flow version and edition where that flow provides them. `sourceUrl` points to the exact selected query or, when one dataset combines territories, the applicable official flow. |
+| `Observation` | `indicatorId`, `territoryId`, `period`, numeric `value`, optional `dimensions`, optional `status` | `period` is a year (`YYYY`) or quarter (`YYYY-Qn`). The period form must match the indicator's native frequency. Values stay in the indicator's stated unit. `dimensions` retains source breakdowns such as age, tenure or pollutant; observations with different dimension codes are distinct series. `status` retains a source status flag when supplied. |
+| `DatasetMetadata` | `source`, `sourceUrl`, `retrievedAt`, optional `sourceVersion`, optional `edition`, optional `sourceLabel`, optional `sourceSelections`, optional `dimensionLabels`, `methodologicalNotes` | Store selected source dimensions as codes and their labels separately. `sourceUrl` points to the exact selected query or, when one dataset combines territories, the applicable official flow. |
 
 `src/data/model.ts` declares the model types and `isNormalizedDataset` validates
 period/frequency agreement, unique territories and observations, references,
@@ -86,13 +86,20 @@ The labor-rate values are percentages, not fractions. Their definitions,
 frequency, seasonal adjustment and source selection remain explicit; do not
 resample quarterly values to annual values for chart alignment.
 
+The [data catalog](data-catalog.md) inventories implemented snapshots and
+research candidates. The repeatable Eurostat catalog extraction writes
+multidimensional normalized observations using this model; each output keeps
+its selected source codes, dimension labels, status flags, measured coverage
+and omitted missing cells. OMI remains access-gated; broad City Statistics
+queries returned HTTP 413; and IDISE archive ingestion is still pending.
+
 ## Planned wage and price models
 
-Do not extend the existing `NormalizedDataset` or `src/data/model.ts` by
-pretending that wage contracts and fiscal rules are ordinary indicator
-observations. The current model and GDP files remain unchanged. The proposed
-source-specific shapes for CCNL versions and wage levels, monthly FOI, and
-year-versioned tax/contribution parameters are documented separately:
+The normalized observation model supports categorical source dimensions for
+statistical extracts. Do not represent wage contracts and fiscal rules as
+ordinary indicator observations: the proposed source-specific shapes for CCNL
+versions and wage levels, monthly FOI, and year-versioned tax/contribution
+parameters remain documented separately. Existing GDP files remain unchanged:
 
 - [Contract and wage-level model](data-model-contracts.md)
 - [FOI inflation model](data-model-inflation.md)

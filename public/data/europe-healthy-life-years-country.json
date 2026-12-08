@@ -1,0 +1,3497 @@
+{
+  "indicator": {
+    "id": "healthy-life-years-at-birth-eurostat",
+    "name": "Healthy life years at birth",
+    "description": "Healthy life years in absolute value at birth, total sex.",
+    "unit": "years",
+    "source": "Eurostat",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    {
+      "id": "AT",
+      "name": "Austria",
+      "level": "country"
+    },
+    {
+      "id": "BE",
+      "name": "Belgium",
+      "level": "country"
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "level": "country"
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "level": "country"
+    },
+    {
+      "id": "CZ",
+      "name": "Czechia",
+      "level": "country"
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "level": "country"
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "level": "country"
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "level": "country"
+    },
+    {
+      "id": "EL",
+      "name": "Greece",
+      "level": "country"
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "level": "country"
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "level": "country"
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "level": "country"
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "level": "country"
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "level": "country"
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "level": "country"
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "level": "country"
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "level": "country"
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "level": "country"
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "level": "country"
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "level": "country"
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "level": "country"
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "level": "country"
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "level": "country"
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "level": "country"
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "level": "country"
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "level": "country"
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "level": "country"
+    }
+  ],
+  "metadata": {
+    "source": "Eurostat Statistics API, dataset hlth_hlye",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_hlye?freq=A&unit=YR&sex=T&hlth_hle=HLY_Y0&lang=en",
+    "retrievedAt": "2026-12-08T19:08:47.217Z",
+    "sourceVersion": "2026-07-17T23:00:00+0200",
+    "sourceLabel": "Healthy life years by sex (from 2004 onwards)",
+    "sourceSelections": {
+      "freq": [
+        "A"
+      ],
+      "unit": [
+        "YR"
+      ],
+      "sex": [
+        "T"
+      ],
+      "hlth_hle": [
+        "HLY_Y0"
+      ]
+    },
+    "dimensionLabels": {
+      "freq": {
+        "A": "Annual"
+      },
+      "unit": {
+        "YR": "Year"
+      },
+      "sex": {
+        "T": "Total"
+      },
+      "hlth_hle": {
+        "HLY_Y0": "Healthy life years in absolute value at birth"
+      }
+    },
+    "methodologicalNotes": [
+      "Eurostat dataset hlth_hlye; source data updated 2026-07-17T23:00:00+0200.",
+      "Dataset label: Healthy life years by sex (from 2004 onwards).",
+      "Geography selection: 27 EU countries; territory labels and codes are retained as returned by Eurostat.",
+      "Selected source categories: freq=A, unit=YR, sex=T, hlth_hle=HLY_Y0.",
+      "Observed coverage: 27 territories, 540 numeric observations, 2004–2024.",
+      "Period coverage counts territories with at least one numeric observation, not every dimensional series: 2004=13/27, 2005=24/27, 2006=25/27, 2007=26/27, 2008=26/27, 2009=26/27, 2010=26/27, 2011=27/27, 2012=26/27, 2013=26/27, 2014=27/27, 2015=27/27, 2016=27/27, 2017=27/27, 2018=27/27, 2019=27/27, 2020=27/27, 2021=27/27, 2022=27/27, 2023=26/27, 2024=26/27.",
+      "Only national country series are extracted; regional coverage is not assumed.",
+      "Only numeric source observations are included. Missing observations remain absent and are never replaced with zero.",
+      "Eurostat status flags are retained on individual observations when supplied."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2004",
+      "value": 58.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2005",
+      "value": 62.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2006",
+      "value": 63.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2007",
+      "value": 63.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2008",
+      "value": 63.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2009",
+      "value": 63.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2010",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2011",
+      "value": 63.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2012",
+      "value": 64.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2013",
+      "value": 63.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2014",
+      "value": 64.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2015",
+      "value": 64.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2016",
+      "value": 63.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2017",
+      "value": 63.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2018",
+      "value": 63.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2019",
+      "value": 62.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2020",
+      "value": 63.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2021",
+      "value": 64.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2022",
+      "value": 63.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2023",
+      "value": 64
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BE",
+      "period": "2024",
+      "value": 63.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2006",
+      "value": 69
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2007",
+      "value": 70.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2008",
+      "value": 63.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2009",
+      "value": 63.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2010",
+      "value": 65
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2011",
+      "value": 64
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2012",
+      "value": 63.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2013",
+      "value": 64.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2014",
+      "value": 64
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2015",
+      "value": 63.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2016",
+      "value": 65.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2017",
+      "value": 64.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2018",
+      "value": 65.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2019",
+      "value": 66.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2020",
+      "value": 65.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2021",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2022",
+      "value": 66.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2023",
+      "value": 68.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "BG",
+      "period": "2024",
+      "value": 69.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2005",
+      "value": 59
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2006",
+      "value": 58.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2007",
+      "value": 62.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2008",
+      "value": 62.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2009",
+      "value": 61.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2010",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2011",
+      "value": 62.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2012",
+      "value": 63.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2013",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2014",
+      "value": 64.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2015",
+      "value": 63
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2016",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2017",
+      "value": 61.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2018",
+      "value": 62.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2019",
+      "value": 62
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2020",
+      "value": 61.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2021",
+      "value": 62
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2022",
+      "value": 61.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2023",
+      "value": 62
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CZ",
+      "period": "2024",
+      "value": 62.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2004",
+      "value": 68.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2005",
+      "value": 68.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2006",
+      "value": 67.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2007",
+      "value": 67.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2008",
+      "value": 61.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2009",
+      "value": 61.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2010",
+      "value": 62
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2011",
+      "value": 61.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2012",
+      "value": 61.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2013",
+      "value": 60.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2014",
+      "value": 60.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2015",
+      "value": 59.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2016",
+      "value": 60.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2017",
+      "value": 59.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2018",
+      "value": 60.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2019",
+      "value": 58.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2020",
+      "value": 58,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2021",
+      "value": 56.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2022",
+      "value": 55.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2023",
+      "value": 56.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DK",
+      "period": "2024",
+      "value": 62.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2005",
+      "value": 54.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2006",
+      "value": 58.5,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2007",
+      "value": 58.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2008",
+      "value": 57,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2009",
+      "value": 57.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2010",
+      "value": 58.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2011",
+      "value": 58.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2012",
+      "value": 57.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2013",
+      "value": 57.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2014",
+      "value": 56.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2015",
+      "value": 66.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2016",
+      "value": 66.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2017",
+      "value": 66
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2018",
+      "value": 65.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2019",
+      "value": 66.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2020",
+      "value": 65.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2021",
+      "value": 65.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2022",
+      "value": 61.1,
+      "status": "bu"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2023",
+      "value": 62.5,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "DE",
+      "period": "2024",
+      "value": 62.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2004",
+      "value": 51.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2005",
+      "value": 50.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2006",
+      "value": 51.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2007",
+      "value": 52.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2008",
+      "value": 55.3,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2009",
+      "value": 57.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2010",
+      "value": 56.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2011",
+      "value": 56.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2012",
+      "value": 55.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2013",
+      "value": 55.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2014",
+      "value": 55.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2015",
+      "value": 55
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2016",
+      "value": 56.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2017",
+      "value": 56
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2018",
+      "value": 53.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2019",
+      "value": 55.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2020",
+      "value": 57.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2021",
+      "value": 56.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2022",
+      "value": 59.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2023",
+      "value": 58.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EE",
+      "period": "2024",
+      "value": 58.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2004",
+      "value": 63.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2005",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2006",
+      "value": 63.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2007",
+      "value": 64.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2008",
+      "value": 64.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2009",
+      "value": 64.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2010",
+      "value": 66.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2011",
+      "value": 67.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2012",
+      "value": 67.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2013",
+      "value": 66.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2014",
+      "value": 66.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2015",
+      "value": 67.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2016",
+      "value": 68.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2017",
+      "value": 68.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2018",
+      "value": 69.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2019",
+      "value": 69.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2020",
+      "value": 66.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2021",
+      "value": 67.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2022",
+      "value": 66
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2023",
+      "value": 66.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IE",
+      "period": "2024",
+      "value": 66.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2004",
+      "value": 64.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2005",
+      "value": 66.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2006",
+      "value": 67.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2007",
+      "value": 66.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2008",
+      "value": 65.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2009",
+      "value": 66.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2010",
+      "value": 66.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2011",
+      "value": 66.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2012",
+      "value": 64.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2013",
+      "value": 64.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2014",
+      "value": 64.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2015",
+      "value": 64
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2016",
+      "value": 64.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2017",
+      "value": 64.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2018",
+      "value": 65.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2019",
+      "value": 66
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2020",
+      "value": 65.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2021",
+      "value": 65.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2022",
+      "value": 67
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2023",
+      "value": 66.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "EL",
+      "period": "2024",
+      "value": 69.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2004",
+      "value": 62.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2005",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2006",
+      "value": 63.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2007",
+      "value": 63.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2008",
+      "value": 63.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2009",
+      "value": 62.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2010",
+      "value": 64.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2011",
+      "value": 65.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2012",
+      "value": 65.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2013",
+      "value": 64.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2014",
+      "value": 65
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2015",
+      "value": 64
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2016",
+      "value": 66.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2017",
+      "value": 69.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2018",
+      "value": 68
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2019",
+      "value": 69.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2020",
+      "value": 66.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2021",
+      "value": 62.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2022",
+      "value": 61.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2023",
+      "value": 62.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "ES",
+      "period": "2024",
+      "value": 68.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2004",
+      "value": 62.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2005",
+      "value": 63.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2006",
+      "value": 63.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2007",
+      "value": 63.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2008",
+      "value": 63.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2009",
+      "value": 63.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2010",
+      "value": 62.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2011",
+      "value": 63.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2012",
+      "value": 63.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2013",
+      "value": 63.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2014",
+      "value": 63.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2015",
+      "value": 63.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2016",
+      "value": 63.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2017",
+      "value": 63.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2018",
+      "value": 63.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2019",
+      "value": 64.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2020",
+      "value": 64.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2021",
+      "value": 66.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2022",
+      "value": 64.4,
+      "status": "bp"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2023",
+      "value": 63.8,
+      "status": "p"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FR",
+      "period": "2024",
+      "value": 63.6,
+      "status": "p"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2010",
+      "value": 59
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2011",
+      "value": 60.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2012",
+      "value": 63.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2013",
+      "value": 59,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2014",
+      "value": 59.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2015",
+      "value": 56.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2016",
+      "value": 57.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2017",
+      "value": 57.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2018",
+      "value": 57.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2019",
+      "value": 57.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2020",
+      "value": 58.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2021",
+      "value": 58.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2022",
+      "value": 60.3,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2023",
+      "value": 61.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HR",
+      "period": "2024",
+      "value": 63.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2004",
+      "value": 69.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2005",
+      "value": 67.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2006",
+      "value": 65
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2007",
+      "value": 63,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2008",
+      "value": 62.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2009",
+      "value": 62.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2011",
+      "value": 63
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2012",
+      "value": 61.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2013",
+      "value": 61.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2014",
+      "value": 62.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2015",
+      "value": 62.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2016",
+      "value": 67.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2017",
+      "value": 66.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2018",
+      "value": 66.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2019",
+      "value": 68.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2020",
+      "value": 68
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2021",
+      "value": 68.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2022",
+      "value": 67.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2023",
+      "value": 69.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "IT",
+      "period": "2024",
+      "value": 73.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2005",
+      "value": 59
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2006",
+      "value": 63.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2007",
+      "value": 63
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2008",
+      "value": 64.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2009",
+      "value": 65
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2010",
+      "value": 64.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2011",
+      "value": 61.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2012",
+      "value": 63.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2013",
+      "value": 64.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2014",
+      "value": 66
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2015",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2016",
+      "value": 68.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2017",
+      "value": 65.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2018",
+      "value": 62.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2019",
+      "value": 62.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2020",
+      "value": 62.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2021",
+      "value": 65.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2022",
+      "value": 66
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2023",
+      "value": 65
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "CY",
+      "period": "2024",
+      "value": 63.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2005",
+      "value": 51.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2006",
+      "value": 51.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2007",
+      "value": 53.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2008",
+      "value": 53
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2009",
+      "value": 54.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2010",
+      "value": 54.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2011",
+      "value": 55.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2012",
+      "value": 56.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2013",
+      "value": 53,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2014",
+      "value": 53.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2015",
+      "value": 53
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2016",
+      "value": 53.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2017",
+      "value": 51.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2018",
+      "value": 52.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2019",
+      "value": 53.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2020",
+      "value": 53.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2021",
+      "value": 53.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2022",
+      "value": 54.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2023",
+      "value": 52.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LV",
+      "period": "2024",
+      "value": 52.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2005",
+      "value": 52.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2006",
+      "value": 54.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2007",
+      "value": 55.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2008",
+      "value": 56.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2009",
+      "value": 58.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2010",
+      "value": 59.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2011",
+      "value": 59.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2012",
+      "value": 59.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2013",
+      "value": 59.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2014",
+      "value": 59.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2015",
+      "value": 56.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2016",
+      "value": 57.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2017",
+      "value": 58.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2018",
+      "value": 57.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2019",
+      "value": 57.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2020",
+      "value": 56.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2021",
+      "value": 57.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2022",
+      "value": 60.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2023",
+      "value": 60.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LT",
+      "period": "2024",
+      "value": 64.3,
+      "status": "p"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2004",
+      "value": 59.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2005",
+      "value": 62.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2006",
+      "value": 61.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2007",
+      "value": 63.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2008",
+      "value": 64.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2009",
+      "value": 65.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2010",
+      "value": 65.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2011",
+      "value": 66.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2012",
+      "value": 66.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2013",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2014",
+      "value": 63.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2015",
+      "value": 62.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2016",
+      "value": 60.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2017",
+      "value": 59.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2018",
+      "value": 60.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2019",
+      "value": 62.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2020",
+      "value": 63.3,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2021",
+      "value": 62,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "LU",
+      "period": "2022",
+      "value": 60.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2005",
+      "value": 53.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2006",
+      "value": 55.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2007",
+      "value": 56.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2008",
+      "value": 56.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2009",
+      "value": 57
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2010",
+      "value": 57.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2011",
+      "value": 58.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2012",
+      "value": 59.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2013",
+      "value": 59.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2014",
+      "value": 59.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2015",
+      "value": 59.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2016",
+      "value": 59.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2017",
+      "value": 60.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2018",
+      "value": 61.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2019",
+      "value": 61.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2020",
+      "value": 62.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2021",
+      "value": 62.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2022",
+      "value": 62.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2023",
+      "value": 63.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "HU",
+      "period": "2024",
+      "value": 63.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2005",
+      "value": 69.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2006",
+      "value": 69
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2007",
+      "value": 70.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2008",
+      "value": 70.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2009",
+      "value": 70.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2010",
+      "value": 70.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2011",
+      "value": 70.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2012",
+      "value": 71.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2013",
+      "value": 72.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2014",
+      "value": 73.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2015",
+      "value": 73.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2016",
+      "value": 71.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2017",
+      "value": 72.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2018",
+      "value": 72.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2019",
+      "value": 73.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2020",
+      "value": 70.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2021",
+      "value": 68.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2022",
+      "value": 70.2,
+      "status": "p"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2023",
+      "value": 71.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "MT",
+      "period": "2024",
+      "value": 70.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2005",
+      "value": 64.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2006",
+      "value": 64.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2007",
+      "value": 65.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2008",
+      "value": 61.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2009",
+      "value": 60.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2010",
+      "value": 60.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2011",
+      "value": 61.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2012",
+      "value": 61.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2013",
+      "value": 59.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2014",
+      "value": 61.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2015",
+      "value": 59.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2016",
+      "value": 60.3,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2017",
+      "value": 60
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2018",
+      "value": 59.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2019",
+      "value": 61
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2020",
+      "value": 61.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2021",
+      "value": 60.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2022",
+      "value": 58.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2023",
+      "value": 59
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "NL",
+      "period": "2024",
+      "value": 59.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2004",
+      "value": 59.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2005",
+      "value": 58.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2006",
+      "value": 59.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2007",
+      "value": 60.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2008",
+      "value": 59.2,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2009",
+      "value": 60.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2010",
+      "value": 60.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2011",
+      "value": 59.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2012",
+      "value": 61.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2013",
+      "value": 59.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2014",
+      "value": 57.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2015",
+      "value": 58
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2016",
+      "value": 57
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2017",
+      "value": 57.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2018",
+      "value": 56.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2019",
+      "value": 57.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2020",
+      "value": 58.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2021",
+      "value": 61.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2022",
+      "value": 60.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2023",
+      "value": 60.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "AT",
+      "period": "2024",
+      "value": 60.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2005",
+      "value": 64
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2006",
+      "value": 60.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2007",
+      "value": 59.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2008",
+      "value": 60.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2009",
+      "value": 60.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2010",
+      "value": 60.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2011",
+      "value": 61.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2012",
+      "value": 61
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2013",
+      "value": 61
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2014",
+      "value": 61.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2015",
+      "value": 61.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2016",
+      "value": 62.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2017",
+      "value": 62
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2018",
+      "value": 62.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2019",
+      "value": 62.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2020",
+      "value": 62.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2021",
+      "value": 62.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2022",
+      "value": 62.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2023",
+      "value": 63.1,
+      "status": "ep"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PL",
+      "period": "2024",
+      "value": 64.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2004",
+      "value": 53.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2005",
+      "value": 57.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2006",
+      "value": 59
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2007",
+      "value": 58.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2008",
+      "value": 58.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2009",
+      "value": 57.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2010",
+      "value": 58
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2011",
+      "value": 59.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2012",
+      "value": 63.6,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2013",
+      "value": 63
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2014",
+      "value": 56.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2015",
+      "value": 56.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2016",
+      "value": 58.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2017",
+      "value": 58.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2018",
+      "value": 58.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2019",
+      "value": 59.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2020",
+      "value": 59.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2021",
+      "value": 58.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2022",
+      "value": 59.1,
+      "status": "bp"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2023",
+      "value": 59.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "PT",
+      "period": "2024",
+      "value": 64.8,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2007",
+      "value": 61.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2008",
+      "value": 61.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2009",
+      "value": 60.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2010",
+      "value": 57.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2011",
+      "value": 57.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2012",
+      "value": 57.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2013",
+      "value": 58.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2014",
+      "value": 59
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2015",
+      "value": 59.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2016",
+      "value": 59.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2017",
+      "value": 58.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2018",
+      "value": 59.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2019",
+      "value": 60.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2020",
+      "value": 59.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2021",
+      "value": 57.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2022",
+      "value": 59,
+      "status": "e"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2023",
+      "value": 59.2,
+      "status": "e"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "RO",
+      "period": "2024",
+      "value": 65,
+      "status": "be"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2005",
+      "value": 58.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2006",
+      "value": 59.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2007",
+      "value": 60.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2008",
+      "value": 60.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2009",
+      "value": 61
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2010",
+      "value": 53.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2011",
+      "value": 53.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2012",
+      "value": 56
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2013",
+      "value": 58.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2014",
+      "value": 58.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2015",
+      "value": 58.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2016",
+      "value": 58.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2017",
+      "value": 55
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2018",
+      "value": 55.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2019",
+      "value": 60.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2020",
+      "value": 65.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2021",
+      "value": 65.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2022",
+      "value": 66.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2023",
+      "value": 66.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SI",
+      "period": "2024",
+      "value": 67.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2005",
+      "value": 55.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2006",
+      "value": 54.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2007",
+      "value": 55.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2008",
+      "value": 52.3,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2009",
+      "value": 52.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2010",
+      "value": 52.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2011",
+      "value": 52.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2012",
+      "value": 53.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2013",
+      "value": 54.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2014",
+      "value": 55.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2015",
+      "value": 54.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2016",
+      "value": 56.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2017",
+      "value": 55.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2018",
+      "value": 56.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2019",
+      "value": 56.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2020",
+      "value": 56.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2021",
+      "value": 56.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2022",
+      "value": 57.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2023",
+      "value": 57.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SK",
+      "period": "2024",
+      "value": 57.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2004",
+      "value": 53.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2005",
+      "value": 52.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2006",
+      "value": 52.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2007",
+      "value": 57.3,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2008",
+      "value": 59.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2009",
+      "value": 58.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2010",
+      "value": 58.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2011",
+      "value": 58
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2012",
+      "value": 56.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2014",
+      "value": 58.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2015",
+      "value": 57.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2016",
+      "value": 58.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2017",
+      "value": 57.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2018",
+      "value": 57.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2019",
+      "value": 56.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2020",
+      "value": 56.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2021",
+      "value": 61.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2022",
+      "value": 57.9
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2023",
+      "value": 57.1
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "FI",
+      "period": "2024",
+      "value": 57.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2004",
+      "value": 61.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2005",
+      "value": 63.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2006",
+      "value": 67.4
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2007",
+      "value": 67.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2008",
+      "value": 64.7,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2009",
+      "value": 65.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2010",
+      "value": 66.1,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2011",
+      "value": 65.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2013",
+      "value": 65.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2014",
+      "value": 72.9,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2015",
+      "value": 72.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2016",
+      "value": 73.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2017",
+      "value": 72.6
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2018",
+      "value": 72.8
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2019",
+      "value": 73.3
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2020",
+      "value": 72.7
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2021",
+      "value": 68.4,
+      "status": "b"
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2022",
+      "value": 66.5
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2023",
+      "value": 66.2
+    },
+    {
+      "indicatorId": "healthy-life-years-at-birth-eurostat",
+      "territoryId": "SE",
+      "period": "2024",
+      "value": 67.5
+    }
+  ]
+}
