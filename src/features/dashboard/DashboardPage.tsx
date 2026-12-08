@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { useTheme } from 'next-themes'
 import * as echarts from 'echarts/core'
 import { BarChart, LineChart, MapChart } from 'echarts/charts'
 import {
@@ -159,6 +160,7 @@ function ChartLoading({ label }: { label: string }) {
 }
 
 export function DashboardPage() {
+  const { resolvedTheme } = useTheme()
   const [datasets, setDatasets] = useState<DashboardData | null>(null)
   const [selectedIndicator, setSelectedIndicator] =
     useState<IndicatorKey>('income')
@@ -265,6 +267,7 @@ export function DashboardPage() {
   const maximum = sortedValues[0]
   const minimum = sortedValues.at(-1)
   const coverage = `${values.length} / ${territories.length}`
+  void resolvedTheme
   const foreground = getChartColor('--muted-foreground')
   const border = getChartColor('--border')
   const mapColor = getChartColor('--chart-3')

@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { ThemeProvider } from 'next-themes'
 import App from './App'
 import './styles.css'
 
@@ -11,7 +12,13 @@ if (rootElement === null) {
 
 createRoot(rootElement).render(
   <StrictMode>
-    <App />
+    <ThemeProvider
+      attribute="class"
+      defaultTheme="dark"
+      enableSystem={false}
+      storageKey="italia-economy-atlas-theme"
+    >
+      <App />
+    </ThemeProvider>
   </StrictMode>,
 )
-

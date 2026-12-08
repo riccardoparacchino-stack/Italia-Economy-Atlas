@@ -3,10 +3,15 @@ import {
   ChartLineUp,
   CircleNotch,
   FolderSimple,
+  Moon,
+  Stack,
+  Sun,
 } from '@phosphor-icons/react'
+import { useTheme } from 'next-themes'
 import { DashboardPage } from '@/features/dashboard/DashboardPage'
 import { GdpComparisonProjectPage } from '@/features/projects/GdpComparisonProjectPage'
 import { ProjectsPage } from '@/features/projects/ProjectsPage'
+import { Switch } from '@/components/ui/switch'
 import { Toaster } from '@/components/ui/sonner'
 import {
   Breadcrumb,
@@ -26,6 +31,11 @@ const EuropeRegionalOpportunityProjectPage = lazy(() =>
   import('@/features/projects/europe-regional-opportunity/EuropeRegionalOpportunityProjectPage').then(
     (module) => ({ default: module.EuropeRegionalOpportunityProjectPage }),
   ),
+)
+const UiComponentsPage = lazy(() =>
+  import('@/features/documents/UiComponentsPage').then((module) => ({
+    default: module.UiComponentsPage,
+  })),
 )
 import {
   Sidebar,
@@ -48,6 +58,7 @@ type WorkspacePageId =
   | 'gdp-comparison'
   | 'europe-income-compensation'
   | 'europe-regional-opportunity'
+  | 'documents-ui-components'
 type NavigationPageId = 'dashboard' | 'projects'
 
 const pages: Array<{
@@ -70,6 +81,15 @@ const pages: Array<{
   },
 ]
 
+const documentPages = [
+  {
+    id: 'documents-ui-components' as const,
+    label: 'Componenti UI',
+    href: '#/documents/ui-components',
+    icon: Stack,
+  },
+]
+
 function getCurrentPage(): WorkspacePageId {
   if (window.location.hash === '#/projects') return 'projects'
   if (window.location.hash === '#/projects/gdp-comparison') {
@@ -80,6 +100,9 @@ function getCurrentPage(): WorkspacePageId {
   }
   if (window.location.hash === '#/projects/europe-regional-opportunity') {
     return 'europe-regional-opportunity'
+  }
+  if (window.location.hash === '#/documents/ui-components') {
+    return 'documents-ui-components'
   }
   return 'dashboard'
 }
@@ -92,7 +115,9 @@ function isSecondLevelPage(page: WorkspacePageId) {
   )
 }
 
-function getBreadcrumbItems(page: WorkspacePageId) {
+function getBreadcrumbItems(
+  page: WorkspacePageId,
+): Array<{ label: string; href?: string }> {
   if (page === 'gdp-comparison') {
     return [
       { label: 'Projects', href: '#/projects' },
@@ -111,6 +136,9 @@ function getBreadcrumbItems(page: WorkspacePageId) {
       { label: 'Opportunità e lavoro nelle regioni UE' },
     ]
   }
+  if (page === 'documents-ui-components') {
+    return [{ label: 'Documents' }, { label: 'Componenti UI' }]
+  }
   return [{ label: page === 'dashboard' ? 'Dashboard' : 'Projects' }]
 }
 
@@ -128,13 +156,14 @@ function isNavigationPageActive(
 }
 
 export function WorkspacePage() {
+  const { resolvedTheme, setTheme } = useTheme()
   const [currentPage, setCurrentPage] = useState<WorkspacePageId>(getCurrentPage)
   const [sidebarOpen, setSidebarOpen] = useState(
     () => !isSecondLevelPage(getCurrentPage()),
   )
+  const isDark = resolvedTheme !== 'light'
 
   useEffect(() => {
-    document.documentElement.classList.add('dark')
     const syncPage = () => {
       const page = getCurrentPage()
       setCurrentPage(page)
@@ -143,7 +172,6 @@ export function WorkspacePage() {
     window.addEventListener('hashchange', syncPage)
     return () => {
       window.removeEventListener('hashchange', syncPage)
-      document.documentElement.classList.remove('dark')
     }
   }, [])
 
@@ -200,7 +228,21 @@ export function WorkspacePage() {
           <SidebarGroup className="mt-auto">
             <SidebarGroupLabel>Documents</SidebarGroupLabel>
             <SidebarGroupContent>
-              <SidebarMenu aria-label="Documents" />
+              <SidebarMenu aria-label="Documents">
+                {documentPages.map(({ id, label, href, icon: Icon }) => (
+                  <SidebarMenuItem key={id}>
+                    <SidebarMenuButton
+                      render={<a href={href} />}
+                      isActive={currentPage === id}
+                      aria-current={currentPage === id ? 'page' : undefined}
+                      className="data-active:bg-sidebar-foreground data-active:text-sidebar"
+                    >
+                      <Icon aria-hidden="true" weight="regular" />
+                      <span>{label}</span>
+                    </SidebarMenuButton>
+                  </SidebarMenuItem>
+                ))}
+              </SidebarMenu>
             </SidebarGroupContent>
           </SidebarGroup>
         </SidebarContent>
@@ -221,16 +263,39 @@ export function WorkspacePage() {
                     <BreadcrumbItem>
                       {index === items.length - 1 ? (
                         <BreadcrumbPage>{item.label}</BreadcrumbPage>
-                      ) : (
+                      ) : item.href ? (
                         <BreadcrumbLink href={item.href}>
                           {item.label}
                         </BreadcrumbLink>
+                      ) : (
+                        <span>{item.label}</span>
                       )}
                     </BreadcrumbItem>
                   </Fragment>
                 ))}
               </BreadcrumbList>
             </Breadcrumb>
+
+            <div className="ml-auto flex shrink-0 items-center gap-2">
+              <Sun
+                aria-hidden="true"
+                className="size-4 text-muted-foreground"
+              />
+              <Switch
+                aria-label="Attiva o disattiva modalità scura"
+                checked={isDark}
+                onCheckedChange={(checked) =>
+                  setTheme(checked ? 'dark' : 'light')
+                }
+                title={
+                  isDark ? 'Passa a modalità chiara' : 'Passa a modalità scura'
+                }
+              />
+              <Moon
+                aria-hidden="true"
+                className="size-4 text-muted-foreground"
+              />
+            </div>
           </div>
         </header>
         <main
@@ -243,7 +308,9 @@ export function WorkspacePage() {
                   ? 'GDP comparison project'
                   : currentPage === 'europe-income-compensation'
                     ? 'European income and rent project'
-                    : 'European regional opportunity project'
+                    : currentPage === 'europe-regional-opportunity'
+                      ? 'European regional opportunity project'
+                      : 'UI components gallery'
           }
           className="flex min-h-0 flex-1 flex-col"
         >
@@ -260,6 +327,11 @@ export function WorkspacePage() {
           {currentPage === 'europe-regional-opportunity' ? (
             <Suspense fallback={<div className="p-6 text-sm text-muted-foreground">Caricamento progetto…</div>}>
               <EuropeRegionalOpportunityProjectPage />
+            </Suspense>
+          ) : null}
+          {currentPage === 'documents-ui-components' ? (
+            <Suspense fallback={<div className="p-6 text-sm text-muted-foreground">Caricamento documenti…</div>}>
+              <UiComponentsPage />
             </Suspense>
           ) : null}
         </main>
