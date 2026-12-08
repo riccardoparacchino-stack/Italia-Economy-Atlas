@@ -32,6 +32,11 @@ const EuropeRegionalOpportunityProjectPage = lazy(() =>
     (module) => ({ default: module.EuropeRegionalOpportunityProjectPage }),
   ),
 )
+const EuropeBivariateMapProjectPage = lazy(() =>
+  import('@/features/projects/europe-bivariate-map/EuropeBivariateMapProjectPage').then(
+    (module) => ({ default: module.EuropeBivariateMapProjectPage }),
+  ),
+)
 const UiComponentsPage = lazy(() =>
   import('@/features/documents/UiComponentsPage').then((module) => ({
     default: module.UiComponentsPage,
@@ -58,6 +63,7 @@ type WorkspacePageId =
   | 'gdp-comparison'
   | 'europe-income-compensation'
   | 'europe-regional-opportunity'
+  | 'europe-bivariate-map'
   | 'documents-ui-components'
 type NavigationPageId = 'dashboard' | 'projects'
 
@@ -101,6 +107,9 @@ function getCurrentPage(): WorkspacePageId {
   if (window.location.hash === '#/projects/europe-regional-opportunity') {
     return 'europe-regional-opportunity'
   }
+  if (window.location.hash === '#/projects/europe-bivariate-map') {
+    return 'europe-bivariate-map'
+  }
   if (window.location.hash === '#/documents/ui-components') {
     return 'documents-ui-components'
   }
@@ -111,7 +120,8 @@ function isSecondLevelPage(page: WorkspacePageId) {
   return (
     page === 'gdp-comparison' ||
     page === 'europe-income-compensation' ||
-    page === 'europe-regional-opportunity'
+    page === 'europe-regional-opportunity' ||
+    page === 'europe-bivariate-map'
   )
 }
 
@@ -136,6 +146,12 @@ function getBreadcrumbItems(
       { label: 'Opportunità e lavoro nelle regioni UE' },
     ]
   }
+  if (page === 'europe-bivariate-map') {
+    return [
+      { label: 'Projects', href: '#/projects' },
+      { label: 'Mappa bivariata NUTS 1' },
+    ]
+  }
   if (page === 'documents-ui-components') {
     return [{ label: 'Documents' }, { label: 'Componenti UI' }]
   }
@@ -151,7 +167,8 @@ function isNavigationPageActive(
     (navigationPage === 'projects' &&
       (currentPage === 'gdp-comparison' ||
         currentPage === 'europe-income-compensation' ||
-        currentPage === 'europe-regional-opportunity'))
+        currentPage === 'europe-regional-opportunity' ||
+        currentPage === 'europe-bivariate-map'))
   )
 }
 
@@ -310,7 +327,9 @@ export function WorkspacePage() {
                     ? 'European income and rent project'
                     : currentPage === 'europe-regional-opportunity'
                       ? 'European regional opportunity project'
-                      : 'UI components gallery'
+                      : currentPage === 'europe-bivariate-map'
+                        ? 'European bivariate map project'
+                        : 'UI components gallery'
           }
           className="flex min-h-0 flex-1 flex-col"
         >
@@ -327,6 +346,11 @@ export function WorkspacePage() {
           {currentPage === 'europe-regional-opportunity' ? (
             <Suspense fallback={<div className="p-6 text-sm text-muted-foreground">Caricamento progetto…</div>}>
               <EuropeRegionalOpportunityProjectPage />
+            </Suspense>
+          ) : null}
+          {currentPage === 'europe-bivariate-map' ? (
+            <Suspense fallback={<div className="p-6 text-sm text-muted-foreground">Caricamento mappa bivariata…</div>}>
+              <EuropeBivariateMapProjectPage />
             </Suspense>
           ) : null}
           {currentPage === 'documents-ui-components' ? (

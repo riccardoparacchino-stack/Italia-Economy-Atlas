@@ -1,4 +1,4 @@
-import { ArrowRight, Briefcase, ChartLine, ChartLineUp } from '@phosphor-icons/react'
+import { ArrowRight, Briefcase, ChartLine, ChartLineUp, MapTrifold } from '@phosphor-icons/react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {
@@ -25,6 +25,33 @@ export function ProjectsPage() {
       </header>
 
       <section aria-label="Available projects" className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        <Card className="h-full">
+          <CardHeader>
+            <CardAction>
+              <Badge variant="secondary">Eurostat · NUTS 1</Badge>
+            </CardAction>
+            <div className="mb-1 flex size-10 items-center justify-center rounded-xl bg-muted text-foreground">
+              <MapTrifold aria-hidden="true" className="size-5" />
+            </div>
+            <CardTitle>Mappa bivariata NUTS 1</CardTitle>
+            <CardDescription>
+              Incrocia reddito disponibile pro capite e retribuzione per
+              dipendente su una matrice colore 3×3.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="text-sm text-muted-foreground">
+            92 macroregioni EU-27 · terzili e intervalli · scatter collegato
+          </CardContent>
+          <CardFooter className="mt-auto justify-end border-t">
+            <Button
+              render={<a href="#/projects/europe-bivariate-map" />}
+              variant="default"
+            >
+              Esplora
+              <ArrowRight aria-hidden="true" />
+            </Button>
+          </CardFooter>
+        </Card>
         <Card className="h-full">
           <CardHeader>
             <CardAction>
