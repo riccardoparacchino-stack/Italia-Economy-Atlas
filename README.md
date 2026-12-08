@@ -35,6 +35,7 @@ publishing source under **Settings → Pages**.
 npm run data:refresh
 npm run data:refresh:eurostat
 npm run data:refresh:eurostat:regional
+npm run data:refresh:eurostat:income-rents
 npm run data:validate:ccnl-foi
 npm run test:ccnl-foi
 npm run data:validate:f012
@@ -69,6 +70,15 @@ The EU NUTS 1 files feed the European Dashboard; Italian NUTS 2 files remain
 available for future features. The `Refresh Eurostat regional benchmarks`
 workflow can be started manually and also checks monthly; it opens or updates a
 review pull request only when source or normalized data changes.
+
+`npm run data:refresh:eurostat:income-rents` retrieves Eurostat household
+income and actual-rent HICP data for the “Reddito e affitti in Europa” project.
+It writes original normalized observations for 27 EU countries and 92 NUTS 1
+macroregions under `public/data/`; 2015-based chart indices are derived locally.
+Country mode compares national income and rent-price indices, while
+macroregion mode is income-only because no regional rent coverage has been
+verified. Exact selections and measured coverage are in
+[`docs/data-sources.md`](docs/data-sources.md).
 
 `npm run data:validate:ccnl-foi` validates the manually curated
 `public/data/ccnl-foi-sample.json`; `npm run test:ccnl-foi` runs focused
@@ -130,7 +140,9 @@ composition is retained as unrouted legacy code. Projects contains a working POC
 that compares a selected territory's latest available GDP-per-capita value
 (currently 2024) with Italy's national value and reports its position among the
 21 Eurostat territorial units. This is a GDP comparison POC, not a wage
-calculation. Employment and unemployment remain unimplemented. The planned
+calculation. Projects also contains “Reddito e affitti in Europa”: national
+income/rent indices and an income-only NUTS 1 view. Employment and unemployment
+remain unimplemented. The planned
 wage extension covers Italian collective agreement minima (CCNL), consumer-
 price inflation and illustrative gross-to-net pay/purchasing-power scenarios.
 A manually curated C3/FOI fixture and an F012 cooperative fixture have

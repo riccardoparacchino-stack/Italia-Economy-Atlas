@@ -1,0 +1,4888 @@
+{
+  "indicator": {
+    "id": "rent-hicp-index-eurostat-eu",
+    "name": "HICP actual rentals for housing (Eurostat)",
+    "description": "Annual HICP index for actual rentals for housing; this measures price change, not rent amounts in euros.",
+    "unit": "index (2015=100)",
+    "source": "Eurostat",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    {
+      "id": "AT",
+      "name": "Austria",
+      "level": "country"
+    },
+    {
+      "id": "BE",
+      "name": "Belgium",
+      "level": "country"
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "level": "country"
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "level": "country"
+    },
+    {
+      "id": "CZ",
+      "name": "Czechia",
+      "level": "country"
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "level": "country"
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "level": "country"
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "level": "country"
+    },
+    {
+      "id": "EL",
+      "name": "Greece",
+      "level": "country"
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "level": "country"
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "level": "country"
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "level": "country"
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "level": "country"
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "level": "country"
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "level": "country"
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "level": "country"
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "level": "country"
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "level": "country"
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "level": "country"
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "level": "country"
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "level": "country"
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "level": "country"
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "level": "country"
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "level": "country"
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "level": "country"
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "level": "country"
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "level": "country"
+    }
+  ],
+  "metadata": {
+    "source": "Eurostat Statistics API, dataset prc_hicp_aind",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?freq=A&unit=INX_A_AVG&coicop=CP041&geo=AT&geo=BE&geo=BG&geo=CY&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=FR&geo=HR&geo=HU&geo=IE&geo=IT&geo=LT&geo=LU&geo=LV&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SE&geo=SI&geo=SK&lang=en",
+    "retrievedAt": "2026-12-08T09:55:36.577Z",
+    "sourceVersion": "2026-02-06T23:00:00+0100",
+    "edition": "HICP annual average index",
+    "methodologicalNotes": [
+      "Eurostat dataset prc_hicp_aind; source data updated 2026-02-06T23:00:00+0100.",
+      "Exact API selections: freq=A, unit=INX_A_AVG, coicop=CP041.",
+      "Selection: annual average index for COICOP CP041, actual rentals for housing. It is an index, not rent in euros.",
+      "The current Eurostat API dimension exposes INX_A_AVG rather than the legacy I15 code; the refresh verifies that each country’s 2015 annual index equals 100.",
+      "Eurostat revisions are possible; the API does not provide an edition selector or historical snapshot facility.",
+      "EU countries: 27 territories, observations 1996–2025; 27/27 in 2025; latest common-complete year 2025.",
+      "The latest complete year is 2025.",
+      "Only numeric source observations are included. Missing observations remain absent and are never replaced with zero."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "1996",
+      "value": 55.38
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "1997",
+      "value": 57.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "1998",
+      "value": 59.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "1999",
+      "value": 60.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2000",
+      "value": 61.83
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2001",
+      "value": 63.54
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2002",
+      "value": 64.62
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2003",
+      "value": 67.43
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2004",
+      "value": 69.78
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2005",
+      "value": 72.15
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2006",
+      "value": 73.76
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2007",
+      "value": 75.21
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2008",
+      "value": 76.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2009",
+      "value": 79.74
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2010",
+      "value": 82.88
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2011",
+      "value": 85.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2012",
+      "value": 89.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2013",
+      "value": 92.12
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2014",
+      "value": 95.78
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2016",
+      "value": 103.09
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2017",
+      "value": 107.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2018",
+      "value": 111.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2019",
+      "value": 114.66
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2020",
+      "value": 119.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2021",
+      "value": 121.71
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2022",
+      "value": 122.71
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2023",
+      "value": 132.35
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2024",
+      "value": 141.18
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2025",
+      "value": 147.25
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "1996",
+      "value": 72.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "1997",
+      "value": 73.52
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "1998",
+      "value": 74.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "1999",
+      "value": 75.75
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2000",
+      "value": 76.94
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2001",
+      "value": 78.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2002",
+      "value": 80.38
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2003",
+      "value": 82.13
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2004",
+      "value": 83.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2005",
+      "value": 85.32
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2006",
+      "value": 87.11
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2007",
+      "value": 88.79
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2008",
+      "value": 90.53
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2009",
+      "value": 92.39
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2010",
+      "value": 93.47
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2011",
+      "value": 94.56
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2012",
+      "value": 96.02
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2013",
+      "value": 97.32
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2014",
+      "value": 99.01
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2016",
+      "value": 100.95
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2017",
+      "value": 102.04
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2018",
+      "value": 103.11
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2019",
+      "value": 104.19
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2020",
+      "value": 106.97
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2021",
+      "value": 109.13
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2022",
+      "value": 112.96
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2023",
+      "value": 119.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2024",
+      "value": 125.59
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2025",
+      "value": 130.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "1997",
+      "value": 14.05
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "1998",
+      "value": 35.73
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "1999",
+      "value": 46.29
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2000",
+      "value": 52.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2001",
+      "value": 59.07
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2002",
+      "value": 64.47
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2003",
+      "value": 64.25
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2004",
+      "value": 66.01
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2005",
+      "value": 70.02
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2006",
+      "value": 73.83
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2007",
+      "value": 76.66
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2008",
+      "value": 85.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2009",
+      "value": 94.06
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2010",
+      "value": 96.37
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2011",
+      "value": 97.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2012",
+      "value": 98.53
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2013",
+      "value": 99.03
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2014",
+      "value": 99.26
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2016",
+      "value": 100.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2017",
+      "value": 101.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2018",
+      "value": 103.52
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2019",
+      "value": 106.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2020",
+      "value": 109.61
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2021",
+      "value": 111.42
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2022",
+      "value": 118.48
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2023",
+      "value": 128.42
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2024",
+      "value": 135.55
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2025",
+      "value": 148.56
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "1996",
+      "value": 76.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "1997",
+      "value": 80.15
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "1998",
+      "value": 82.76
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "1999",
+      "value": 84.88
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2000",
+      "value": 86.25
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2001",
+      "value": 87.97
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2002",
+      "value": 91.26
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2003",
+      "value": 93.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2004",
+      "value": 97.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2005",
+      "value": 100.74
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2006",
+      "value": 104.11
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2007",
+      "value": 106.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2008",
+      "value": 109.46
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2009",
+      "value": 112.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2010",
+      "value": 114.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2011",
+      "value": 114.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2012",
+      "value": 115.22
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2013",
+      "value": 107.52
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2014",
+      "value": 101.17
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2016",
+      "value": 99.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2017",
+      "value": 100.25
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2018",
+      "value": 102.74
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2019",
+      "value": 106.21
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2020",
+      "value": 108.84
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2021",
+      "value": 110.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2022",
+      "value": 114.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2023",
+      "value": 119.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2024",
+      "value": 124.94
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2025",
+      "value": 129.21
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2000",
+      "value": 48.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2001",
+      "value": 51.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2002",
+      "value": 54.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2003",
+      "value": 56.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2004",
+      "value": 57.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2005",
+      "value": 58.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2006",
+      "value": 58.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2007",
+      "value": 62.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2008",
+      "value": 71.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2009",
+      "value": 82.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2010",
+      "value": 89.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2011",
+      "value": 92.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2012",
+      "value": 96.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2013",
+      "value": 98.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2014",
+      "value": 99.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2016",
+      "value": 101.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2017",
+      "value": 103.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2018",
+      "value": 106.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2019",
+      "value": 110.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2020",
+      "value": 113.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2021",
+      "value": 116.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2022",
+      "value": 122.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2023",
+      "value": 131
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2024",
+      "value": 139.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2025",
+      "value": 148.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "1996",
+      "value": 79.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "1997",
+      "value": 81.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "1998",
+      "value": 82.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "1999",
+      "value": 83.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2000",
+      "value": 84.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2001",
+      "value": 85.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2002",
+      "value": 86.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2003",
+      "value": 87.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2004",
+      "value": 88
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2005",
+      "value": 88.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2006",
+      "value": 89.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2007",
+      "value": 90.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2008",
+      "value": 91.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2009",
+      "value": 92.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2010",
+      "value": 93.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2011",
+      "value": 94.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2012",
+      "value": 96.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2013",
+      "value": 97.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2014",
+      "value": 98.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2016",
+      "value": 101.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2017",
+      "value": 102.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2018",
+      "value": 104.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2019",
+      "value": 106.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2020",
+      "value": 107.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2021",
+      "value": 109
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2022",
+      "value": 110.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2023",
+      "value": 113.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2024",
+      "value": 115.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2025",
+      "value": 117.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "1996",
+      "value": 62.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "1997",
+      "value": 64.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "1998",
+      "value": 65.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "1999",
+      "value": 67.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2000",
+      "value": 69.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2001",
+      "value": 71.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2002",
+      "value": 73
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2003",
+      "value": 75
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2004",
+      "value": 77
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2005",
+      "value": 78.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2006",
+      "value": 80.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2007",
+      "value": 82.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2008",
+      "value": 84.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2009",
+      "value": 87
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2010",
+      "value": 89.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2011",
+      "value": 92.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2012",
+      "value": 94.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2013",
+      "value": 96.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2014",
+      "value": 98.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2016",
+      "value": 101.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2017",
+      "value": 103
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2018",
+      "value": 104.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2019",
+      "value": 105.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2020",
+      "value": 106.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2021",
+      "value": 107.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2022",
+      "value": 109.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2023",
+      "value": 112.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2024",
+      "value": 115
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2025",
+      "value": 117.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "1998",
+      "value": 39.63
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "1999",
+      "value": 42.95
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2000",
+      "value": 44.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2001",
+      "value": 48.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2002",
+      "value": 48.58
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2003",
+      "value": 49.99
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2004",
+      "value": 52.81
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2005",
+      "value": 55.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2006",
+      "value": 67.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2007",
+      "value": 85.97
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2008",
+      "value": 82.49
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2009",
+      "value": 56.91
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2010",
+      "value": 51.12
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2011",
+      "value": 62.18
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2012",
+      "value": 73.59
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2013",
+      "value": 83.98
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2014",
+      "value": 93.18
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2016",
+      "value": 106.48
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2017",
+      "value": 114.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2018",
+      "value": 122.33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2019",
+      "value": 130.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2020",
+      "value": 125.22
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2021",
+      "value": 129.88
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2022",
+      "value": 158.56
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2023",
+      "value": 159.04
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2024",
+      "value": 157.55
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2025",
+      "value": 165.27
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "1996",
+      "value": 65.35
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "1997",
+      "value": 70.26
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "1998",
+      "value": 74.77
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "1999",
+      "value": 78.15
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2000",
+      "value": 81.19
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2001",
+      "value": 84.41
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2002",
+      "value": 88.58
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2003",
+      "value": 93.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2004",
+      "value": 98.17
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2005",
+      "value": 102.33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2006",
+      "value": 106.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2007",
+      "value": 111.66
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2008",
+      "value": 116
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2009",
+      "value": 120.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2010",
+      "value": 123.14
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2011",
+      "value": 124.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2012",
+      "value": 121.58
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2013",
+      "value": 113.33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2014",
+      "value": 104.64
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2016",
+      "value": 97.39
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2017",
+      "value": 95.23
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2018",
+      "value": 92.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2019",
+      "value": 92.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2020",
+      "value": 92.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2021",
+      "value": 92.27
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2022",
+      "value": 93.46
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2023",
+      "value": 97.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2024",
+      "value": 102.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2025",
+      "value": 113.26
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "1996",
+      "value": 56.85
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "1997",
+      "value": 60.56
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "1998",
+      "value": 63.62
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "1999",
+      "value": 65.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2000",
+      "value": 68.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2001",
+      "value": 71.18
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2002",
+      "value": 74.19
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2003",
+      "value": 77.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2004",
+      "value": 80.53
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2005",
+      "value": 83.97
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2006",
+      "value": 87.65
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2007",
+      "value": 91.48
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2008",
+      "value": 95.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2009",
+      "value": 98.29
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2010",
+      "value": 100.45
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2011",
+      "value": 101.51
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2012",
+      "value": 102.01
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2013",
+      "value": 101.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2014",
+      "value": 101.31
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2016",
+      "value": 99.91
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2017",
+      "value": 100.32
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2018",
+      "value": 101.59
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2019",
+      "value": 103.15
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2020",
+      "value": 104.33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2021",
+      "value": 104.95
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2022",
+      "value": 106.37
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2023",
+      "value": 108.55
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2024",
+      "value": 110.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2025",
+      "value": 113.61
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "1996",
+      "value": 57.49
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "1997",
+      "value": 58.87
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "1998",
+      "value": 60.77
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "1999",
+      "value": 62.63
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2000",
+      "value": 64.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2001",
+      "value": 66.81
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2002",
+      "value": 68.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2003",
+      "value": 70.52
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2004",
+      "value": 71.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2005",
+      "value": 73.89
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2006",
+      "value": 75.43
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2007",
+      "value": 77.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2008",
+      "value": 80.24
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2009",
+      "value": 83.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2010",
+      "value": 85.38
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2011",
+      "value": 88.26
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2012",
+      "value": 91.51
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2013",
+      "value": 94.17
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2014",
+      "value": 97.09
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2016",
+      "value": 102.29
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2017",
+      "value": 104.38
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2018",
+      "value": 106.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2019",
+      "value": 108.49
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2020",
+      "value": 110
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2021",
+      "value": 110.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2022",
+      "value": 112.02
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2023",
+      "value": 114.33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2024",
+      "value": 117.15
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2025",
+      "value": 118.37
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "1996",
+      "value": 70.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "1997",
+      "value": 71.29
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "1998",
+      "value": 72.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "1999",
+      "value": 74.01
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2000",
+      "value": 73.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2001",
+      "value": 74.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2002",
+      "value": 76.07
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2003",
+      "value": 78.18
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2004",
+      "value": 80.38
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2005",
+      "value": 83.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2006",
+      "value": 86.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2007",
+      "value": 88.86
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2008",
+      "value": 90.84
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2009",
+      "value": 92.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2010",
+      "value": 94.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2011",
+      "value": 95.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2012",
+      "value": 96.78
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2013",
+      "value": 98.34
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2014",
+      "value": 99.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2016",
+      "value": 100.32
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2017",
+      "value": 100.51
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2018",
+      "value": 100.25
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2019",
+      "value": 100.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2020",
+      "value": 101.06
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2021",
+      "value": 101.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2022",
+      "value": 102.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2023",
+      "value": 104.78
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2024",
+      "value": 107.23
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2025",
+      "value": 109.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "1998",
+      "value": 47.73
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "1999",
+      "value": 47.87
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2000",
+      "value": 48.91
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2001",
+      "value": 49.63
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2002",
+      "value": 51.83
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2003",
+      "value": 52.62
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2004",
+      "value": 54.18
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2005",
+      "value": 56.39
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2006",
+      "value": 71.55
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2007",
+      "value": 79.03
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2008",
+      "value": 89.89
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2009",
+      "value": 92.52
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2010",
+      "value": 96.81
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2011",
+      "value": 97.98
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2012",
+      "value": 97.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2013",
+      "value": 97.91
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2014",
+      "value": 99.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2016",
+      "value": 98.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2017",
+      "value": 98.64
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2018",
+      "value": 101.17
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2019",
+      "value": 106.09
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2020",
+      "value": 108.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2021",
+      "value": 108.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2022",
+      "value": 112.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2023",
+      "value": 119.42
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2024",
+      "value": 124.62
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2025",
+      "value": 146.49
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2001",
+      "value": 48.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2002",
+      "value": 54.51
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2003",
+      "value": 58.57
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2004",
+      "value": 64.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2005",
+      "value": 67.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2006",
+      "value": 69.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2007",
+      "value": 75.27
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2008",
+      "value": 82.03
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2009",
+      "value": 87.53
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2010",
+      "value": 90.55
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2011",
+      "value": 92.23
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2012",
+      "value": 95.76
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2013",
+      "value": 97.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2014",
+      "value": 98.02
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2016",
+      "value": 105.22
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2017",
+      "value": 108.42
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2018",
+      "value": 113.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2019",
+      "value": 124.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2020",
+      "value": 129.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2021",
+      "value": 132.37
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2022",
+      "value": 146.33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2023",
+      "value": 166.48
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2024",
+      "value": 187.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2025",
+      "value": 205.43
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "1996",
+      "value": 52.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "1997",
+      "value": 54.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "1998",
+      "value": 57.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "1999",
+      "value": 60.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2000",
+      "value": 67.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2001",
+      "value": 77
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2002",
+      "value": 80.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2003",
+      "value": 80.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2004",
+      "value": 78.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2005",
+      "value": 80
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2006",
+      "value": 84.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2007",
+      "value": 93.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2008",
+      "value": 98.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2009",
+      "value": 84.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2010",
+      "value": 79.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2011",
+      "value": 79.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2012",
+      "value": 81.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2013",
+      "value": 85.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2014",
+      "value": 92.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2016",
+      "value": 108.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2017",
+      "value": 115.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2018",
+      "value": 123.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2019",
+      "value": 129.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2020",
+      "value": 130.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2021",
+      "value": 133.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2022",
+      "value": 146.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2023",
+      "value": 157.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2024",
+      "value": 166.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2025",
+      "value": 173.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "1996",
+      "value": 62.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "1997",
+      "value": 66.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "1998",
+      "value": 70.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "1999",
+      "value": 72.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2000",
+      "value": 74.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2001",
+      "value": 76
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2002",
+      "value": 77.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2003",
+      "value": 80
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2004",
+      "value": 82.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2005",
+      "value": 84.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2006",
+      "value": 86.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2007",
+      "value": 88.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2008",
+      "value": 90.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2009",
+      "value": 93.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2010",
+      "value": 95.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2011",
+      "value": 96.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2012",
+      "value": 98.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2013",
+      "value": 100.2
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2014",
+      "value": 99.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2016",
+      "value": 100.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2017",
+      "value": 100.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2018",
+      "value": 100.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2019",
+      "value": 101.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2020",
+      "value": 101.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2021",
+      "value": 101.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2022",
+      "value": 102.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2023",
+      "value": 105.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2024",
+      "value": 108.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2025",
+      "value": 112.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "1996",
+      "value": 16.41
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "1997",
+      "value": 17.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "1998",
+      "value": 32.48
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "1999",
+      "value": 35.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2000",
+      "value": 34.95
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2001",
+      "value": 33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2002",
+      "value": 32.78
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2003",
+      "value": 33.46
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2004",
+      "value": 35.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2005",
+      "value": 40.86
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2006",
+      "value": 49.49
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2007",
+      "value": 63.59
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2008",
+      "value": 86.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2009",
+      "value": 77.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2010",
+      "value": 62.64
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2011",
+      "value": 64.08
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2012",
+      "value": 70.63
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2013",
+      "value": 75.23
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2014",
+      "value": 84.48
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2016",
+      "value": 110.34
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2017",
+      "value": 110.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2018",
+      "value": 117.09
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2019",
+      "value": 126.08
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2020",
+      "value": 129.42
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2021",
+      "value": 131.75
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2022",
+      "value": 153.02
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2023",
+      "value": 168.22
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2024",
+      "value": 173.73
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2025",
+      "value": 183.47
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "1996",
+      "value": 65.98
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "1997",
+      "value": 68.08
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "1998",
+      "value": 69.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "1999",
+      "value": 71.63
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2000",
+      "value": 73.84
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2001",
+      "value": 76.06
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2002",
+      "value": 78.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2003",
+      "value": 79.48
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2004",
+      "value": 80.76
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2005",
+      "value": 83.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2006",
+      "value": 85.05
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2007",
+      "value": 86.52
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2008",
+      "value": 89.11
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2009",
+      "value": 91.36
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2010",
+      "value": 93.06
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2011",
+      "value": 94.83
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2012",
+      "value": 96.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2013",
+      "value": 97.44
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2014",
+      "value": 98.37
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2016",
+      "value": 100.85
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2017",
+      "value": 102.03
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2018",
+      "value": 103.32
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2019",
+      "value": 104.71
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2020",
+      "value": 105.85
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2021",
+      "value": 107.31
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2022",
+      "value": 109.18
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2023",
+      "value": 111.06
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2024",
+      "value": 112.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2025",
+      "value": 114.56
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "1996",
+      "value": 26.14
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "1997",
+      "value": 35.75
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "1998",
+      "value": 48.31
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "1999",
+      "value": 49.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2000",
+      "value": 50.14
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2001",
+      "value": 51.47
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2002",
+      "value": 51.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2003",
+      "value": 52.62
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2004",
+      "value": 56.29
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2005",
+      "value": 63.45
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2006",
+      "value": 70.71
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2007",
+      "value": 83.88
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2008",
+      "value": 104.63
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2009",
+      "value": 89.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2010",
+      "value": 77.38
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2011",
+      "value": 81.71
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2012",
+      "value": 89.53
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2013",
+      "value": 94.58
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2014",
+      "value": 99.26
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2016",
+      "value": 98.62
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2017",
+      "value": 98.27
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2018",
+      "value": 102.37
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2019",
+      "value": 107.12
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2020",
+      "value": 104.81
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2021",
+      "value": 106.46
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2022",
+      "value": 109.59
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2023",
+      "value": 112.74
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2024",
+      "value": 120.87
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2025",
+      "value": 127.78
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "1996",
+      "value": 72.95
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "1997",
+      "value": 73.89
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "1998",
+      "value": 75.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "1999",
+      "value": 76.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2000",
+      "value": 77.33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2001",
+      "value": 78.88
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2002",
+      "value": 79.39
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2003",
+      "value": 79.97
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2004",
+      "value": 80.73
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2005",
+      "value": 82.09
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2006",
+      "value": 83.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2007",
+      "value": 85.98
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2008",
+      "value": 88.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2009",
+      "value": 91.99
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2010",
+      "value": 93.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2011",
+      "value": 95.84
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2012",
+      "value": 96.96
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2013",
+      "value": 97.27
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2014",
+      "value": 97.54
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2016",
+      "value": 104.41
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2017",
+      "value": 104.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2018",
+      "value": 106.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2019",
+      "value": 111.07
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2020",
+      "value": 115.56
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2021",
+      "value": 113.96
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2022",
+      "value": 120.06
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2023",
+      "value": 138.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2024",
+      "value": 150.59
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2025",
+      "value": 153.11
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "1996",
+      "value": 58.85
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "1997",
+      "value": 61.17
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "1998",
+      "value": 63.34
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "1999",
+      "value": 65.34
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2000",
+      "value": 67.14
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2001",
+      "value": 68.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2002",
+      "value": 70.86
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2003",
+      "value": 73.03
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2004",
+      "value": 75.32
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2005",
+      "value": 77.23
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2006",
+      "value": 79.07
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2007",
+      "value": 80.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2008",
+      "value": 82
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2009",
+      "value": 83.95
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2010",
+      "value": 85.81
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2011",
+      "value": 87.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2012",
+      "value": 89.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2013",
+      "value": 92.65
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2014",
+      "value": 96.81
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2016",
+      "value": 102.09
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2017",
+      "value": 103.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2018",
+      "value": 105.96
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2019",
+      "value": 108.55
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2020",
+      "value": 111.51
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2021",
+      "value": 113.57
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2022",
+      "value": 115.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2023",
+      "value": 118.53
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2024",
+      "value": 122.94
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2025",
+      "value": 129.27
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "1996",
+      "value": 23.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "1997",
+      "value": 30.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "1998",
+      "value": 38.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "1999",
+      "value": 46.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2000",
+      "value": 55.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2001",
+      "value": 62.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2002",
+      "value": 66
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2003",
+      "value": 68.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2004",
+      "value": 70.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2005",
+      "value": 73
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2006",
+      "value": 75.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2007",
+      "value": 79.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2008",
+      "value": 84.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2009",
+      "value": 88.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2010",
+      "value": 91
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2011",
+      "value": 93.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2012",
+      "value": 96
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2013",
+      "value": 97.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2014",
+      "value": 98.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2016",
+      "value": 101.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2017",
+      "value": 104.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2018",
+      "value": 108.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2019",
+      "value": 113.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2020",
+      "value": 119.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2021",
+      "value": 124.3
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2022",
+      "value": 142
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2023",
+      "value": 158.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2024",
+      "value": 166.4
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2025",
+      "value": 173.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "1996",
+      "value": 63.32
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "1997",
+      "value": 65.65
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "1998",
+      "value": 67.47
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "1999",
+      "value": 68.43
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2000",
+      "value": 70.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2001",
+      "value": 71.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2002",
+      "value": 74.26
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2003",
+      "value": 76.04
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2004",
+      "value": 78.03
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2005",
+      "value": 79.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2006",
+      "value": 81.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2007",
+      "value": 84.12
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2008",
+      "value": 86.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2009",
+      "value": 89
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2010",
+      "value": 90.86
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2011",
+      "value": 91.71
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2012",
+      "value": 93.55
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2013",
+      "value": 94.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2014",
+      "value": 98.91
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2016",
+      "value": 101.71
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2017",
+      "value": 102.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2018",
+      "value": 104.66
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2019",
+      "value": 107.97
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2020",
+      "value": 110.76
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2021",
+      "value": 112.76
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2022",
+      "value": 115.79
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2023",
+      "value": 121.05
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2024",
+      "value": 129.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2025",
+      "value": 136.37
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2001",
+      "value": 21.35
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2002",
+      "value": 26.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2003",
+      "value": 30.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2004",
+      "value": 35.47
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2005",
+      "value": 38.64
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2006",
+      "value": 40.92
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2007",
+      "value": 70.29
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2008",
+      "value": 88.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2009",
+      "value": 93.74
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2010",
+      "value": 93.61
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2011",
+      "value": 94.23
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2012",
+      "value": 96.47
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2013",
+      "value": 97
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2014",
+      "value": 99
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2016",
+      "value": 100.87
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2017",
+      "value": 102.42
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2018",
+      "value": 104.94
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2019",
+      "value": 107.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2020",
+      "value": 110.13
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2021",
+      "value": 112.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2022",
+      "value": 118.48
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2023",
+      "value": 130.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2024",
+      "value": 144.59
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2025",
+      "value": 156.46
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "1996",
+      "value": 69.6
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "1997",
+      "value": 71.79
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "1998",
+      "value": 72.34
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "1999",
+      "value": 72.33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2000",
+      "value": 72.68
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2001",
+      "value": 73.9
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2002",
+      "value": 75.55
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2003",
+      "value": 77.55
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2004",
+      "value": 79.96
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2005",
+      "value": 81.88
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2006",
+      "value": 82.62
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2007",
+      "value": 83.94
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2008",
+      "value": 86.07
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2009",
+      "value": 88.84
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2010",
+      "value": 90.28
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2011",
+      "value": 92.38
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2012",
+      "value": 94.75
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2013",
+      "value": 96.86
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2014",
+      "value": 98.56
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2016",
+      "value": 100.88
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2017",
+      "value": 101.73
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2018",
+      "value": 102.82
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2019",
+      "value": 104.69
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2020",
+      "value": 106.61
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2021",
+      "value": 108.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2022",
+      "value": 110.08
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2023",
+      "value": 113.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2024",
+      "value": 119.18
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2025",
+      "value": 125.44
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2000",
+      "value": 60.89
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2001",
+      "value": 66.49
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2002",
+      "value": 72.33
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2003",
+      "value": 79.71
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2004",
+      "value": 86.91
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2005",
+      "value": 91.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2006",
+      "value": 94.43
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2007",
+      "value": 97.29
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2008",
+      "value": 104.03
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2009",
+      "value": 103.53
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2010",
+      "value": 102.07
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2011",
+      "value": 101.67
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2012",
+      "value": 99.93
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2013",
+      "value": 98.84
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2014",
+      "value": 98.04
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2016",
+      "value": 101.63
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2017",
+      "value": 107.02
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2018",
+      "value": 113.7
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2019",
+      "value": 118.5
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2020",
+      "value": 115.8
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2021",
+      "value": 120.03
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2022",
+      "value": 142.79
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2023",
+      "value": 160.42
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2024",
+      "value": 170.51
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2025",
+      "value": 173.83
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "1996",
+      "value": 25.62
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "1997",
+      "value": 27.17
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "1998",
+      "value": 28.37
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "1999",
+      "value": 30.91
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2000",
+      "value": 38.81
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2001",
+      "value": 47.16
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2002",
+      "value": 49.23
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2003",
+      "value": 63.46
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2004",
+      "value": 79.52
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2005",
+      "value": 84.04
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2006",
+      "value": 86.06
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2007",
+      "value": 89.47
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2008",
+      "value": 91.84
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2009",
+      "value": 96.75
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2010",
+      "value": 98.34
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2011",
+      "value": 99.1
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2012",
+      "value": 99.72
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2013",
+      "value": 99.97
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2014",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2016",
+      "value": 100.24
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2017",
+      "value": 100.54
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2018",
+      "value": 100.85
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2019",
+      "value": 101.42
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2020",
+      "value": 102.96
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2021",
+      "value": 103.86
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2022",
+      "value": 108.15
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2023",
+      "value": 113.91
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2024",
+      "value": 121.34
+    },
+    {
+      "indicatorId": "rent-hicp-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2025",
+      "value": 127.53
+    }
+  ]
+}

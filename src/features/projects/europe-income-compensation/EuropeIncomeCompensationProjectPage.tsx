@@ -14,19 +14,26 @@ import { MacroregionProjectFilters } from './MacroregionProjectFilters'
 import { MacroregionTrendChart } from './MacroregionTrendChart'
 import {
   getAvailableYears,
-  getMacroregionSummaries,
+  getCoverageText,
+  getDefaultYearRange,
+  getReferenceYear,
+  getSeriesCoverage,
+  getTerritorySummaries,
   getTrendPoints,
   loadBenchmarkDatasets,
-  sortMacroregions,
-  type BenchmarkDatasets,
+  sortTerritories,
 } from './data'
-import type { BenchmarkIndicator, YearRange } from './types'
-
-const referenceYear = 2023
+import type {
+  BenchmarkDatasets,
+  BenchmarkIndicator,
+  GeographyMode,
+  YearRange,
+} from './types'
 
 export function EuropeIncomeCompensationProjectPage() {
   const [datasets, setDatasets] = useState<BenchmarkDatasets | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
+  const [mode, setMode] = useState<GeographyMode>('countries')
   const [sortBy, setSortBy] = useState<BenchmarkIndicator>('householdIncome')
   const [yearRange, setYearRange] = useState<YearRange>({ from: 2000, to: 2023 })
   const [selectedTerritoryId, setSelectedTerritoryId] = useState<string | null>(null)
@@ -47,16 +54,24 @@ export function EuropeIncomeCompensationProjectPage() {
     return () => controller.abort()
   }, [])
 
+  useEffect(() => {
+    if (datasets) setYearRange(getDefaultYearRange(datasets, mode))
+  }, [datasets, mode])
+
   const availableYears = useMemo(
-    () => (datasets ? getAvailableYears(datasets) : []),
-    [datasets],
+    () => (datasets ? getAvailableYears(datasets, mode) : []),
+    [datasets, mode],
   )
+  const referenceYear = datasets ? getReferenceYear(datasets, mode) : undefined
   const summaries = useMemo(
-    () => (datasets ? getMacroregionSummaries(datasets, referenceYear) : []),
-    [datasets],
+    () =>
+      datasets && referenceYear !== undefined
+        ? getTerritorySummaries(datasets, mode, referenceYear)
+        : [],
+    [datasets, mode, referenceYear],
   )
   const sortedTerritories = useMemo(
-    () => sortMacroregions(summaries, sortBy),
+    () => sortTerritories(summaries, sortBy),
     [summaries, sortBy],
   )
   const effectiveYearRange = useMemo(() => {
@@ -79,13 +94,24 @@ export function EuropeIncomeCompensationProjectPage() {
       datasets && effectiveTerritoryId
         ? getTrendPoints(
             datasets,
+            mode,
             effectiveTerritoryId,
             effectiveYearRange.from,
             effectiveYearRange.to,
           )
         : [],
-    [datasets, effectiveTerritoryId, effectiveYearRange.from, effectiveYearRange.to],
+    [datasets, mode, effectiveTerritoryId, effectiveYearRange.from, effectiveYearRange.to],
   )
+  const incomeCoverage = datasets ? getSeriesCoverage(datasets.income, mode) : null
+  const rentCoverage =
+    datasets && mode === 'countries'
+      ? getSeriesCoverage(datasets.rents, 'countries')
+      : null
+
+  function changeMode(nextMode: GeographyMode) {
+    setMode(nextMode)
+    if (nextMode === 'macroregions') setSortBy('householdIncome')
+  }
 
   return (
     <div className="mx-auto grid min-h-0 w-full max-w-[1600px] grid-cols-1 gap-4 p-4 md:p-6 lg:flex-1 lg:grid-cols-[minmax(19rem,0.78fr)_minmax(0,1.52fr)] lg:gap-5 lg:p-6">
@@ -97,7 +123,7 @@ export function EuropeIncomeCompensationProjectPage() {
             </BreadcrumbItem>
             <BreadcrumbSeparator />
             <BreadcrumbItem>
-              <BreadcrumbPage>Reddito e compensi in Europa</BreadcrumbPage>
+              <BreadcrumbPage>Reddito e affitti in Europa</BreadcrumbPage>
             </BreadcrumbItem>
           </BreadcrumbList>
         </Breadcrumb>
@@ -105,10 +131,12 @@ export function EuropeIncomeCompensationProjectPage() {
         <header className="space-y-2 pb-1">
           <p className="text-sm font-medium text-muted-foreground">Progetto · dati Eurostat</p>
           <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-            Reddito e compensi nelle macroregioni europee
+            Reddito e affitti in Europa
           </h1>
           <p className="text-sm text-muted-foreground">
-            Confronta il reddito disponibile delle famiglie per abitante e il compenso per dipendente nelle macroregioni dell’UE-27. Il 2023 è l’ultimo anno completo per entrambi gli indicatori.
+            Confronta il reddito disponibile netto delle famiglie per abitante con l’andamento dei
+            prezzi degli affitti effettivi. Le serie sono indicizzate sulla stessa base 2015=100;
+            l’indice degli affitti non rappresenta un canone in euro.
           </p>
         </header>
 
@@ -116,6 +144,8 @@ export function EuropeIncomeCompensationProjectPage() {
           <CardContent className="flex min-h-0 min-w-0 flex-1 flex-col gap-5 pt-5">
             <MacroregionProjectFilters
               availableYears={availableYears}
+              mode={mode}
+              onModeChange={changeMode}
               onSortByChange={setSortBy}
               onYearRangeChange={setYearRange}
               sortBy={sortBy}
@@ -134,11 +164,12 @@ export function EuropeIncomeCompensationProjectPage() {
               <div aria-busy="true" className="space-y-2 py-2">
                 <p className="font-medium">Caricamento dati Eurostat</p>
                 <p className="text-sm text-muted-foreground">
-                  Preparazione delle 92 macroregioni…
+                  Preparazione delle {mode === 'countries' ? '27 nazioni' : '92 macroregioni'}…
                 </p>
               </div>
             ) : (
               <MacroregionList
+                mode={mode}
                 onSelectTerritory={setSelectedTerritoryId}
                 selectedTerritoryId={effectiveTerritoryId}
                 territories={sortedTerritories}
@@ -150,29 +181,53 @@ export function EuropeIncomeCompensationProjectPage() {
 
       <section aria-label="Andamento degli indicatori" className="min-w-0 lg:min-h-0">
         <MacroregionTrendChart
+          mode={mode}
           points={trendPoints}
           territoryName={selectedTerritory?.name ?? null}
           yearRange={effectiveYearRange}
         />
-        {datasets ? (
-          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
-            <a
-              className="underline underline-offset-4 hover:text-foreground"
-              href={datasets.income.metadata.sourceUrl}
-              rel="noreferrer"
-              target="_blank"
-            >
-              Fonte reddito · Eurostat nama_10r_2hhinc
-            </a>
-            <a
-              className="underline underline-offset-4 hover:text-foreground"
-              href={datasets.compensation.metadata.sourceUrl}
-              rel="noreferrer"
-              target="_blank"
-            >
-              Fonte compensi · Eurostat nama_10r_2lp10
-            </a>
-            <span>NUTS 2024 · valori nominali in euro · serie soggette a revisioni</span>
+        {datasets && incomeCoverage ? (
+          <div className="mt-3 space-y-2 text-xs text-muted-foreground">
+            <div aria-live="polite" className="flex flex-col gap-1">
+              <p>
+                {getCoverageText(
+                  incomeCoverage,
+                  mode === 'countries' ? 'Reddito' : 'Reddito NUTS 1',
+                )}
+              </p>
+              {rentCoverage ? (
+                <p>{getCoverageText(rentCoverage, 'Affitti HICP CP041')}</p>
+              ) : (
+                <p>
+                  Affitti regionali non mostrati: non è stata verificata una copertura Eurostat
+                  NUTS 1.
+                </p>
+              )}
+            </div>
+            <div className="flex flex-wrap gap-x-4 gap-y-1">
+              <a
+                className="underline underline-offset-4 hover:text-foreground"
+                href={datasets.income.metadata.sourceUrl}
+                rel="noreferrer"
+                target="_blank"
+              >
+                Fonte reddito · Eurostat nama_10r_2hhinc
+              </a>
+              {mode === 'countries' ? (
+                <a
+                  className="underline underline-offset-4 hover:text-foreground"
+                  href={datasets.rents.metadata.sourceUrl}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  Fonte affitti · Eurostat prc_hicp_aind
+                </a>
+              ) : null}
+              <span>
+                {mode === 'countries' ? 'UE-27' : 'NUTS 2024'} · valori originali conservati ·
+                indici base 2015=100
+              </span>
+            </div>
           </div>
         ) : null}
       </section>

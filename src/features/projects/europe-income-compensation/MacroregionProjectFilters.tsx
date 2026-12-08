@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/button'
 import { Label } from '@/components/ui/label'
 import {
   Select,
@@ -6,9 +7,15 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select'
-import type { BenchmarkIndicator, YearRange } from './types'
+import type {
+  BenchmarkIndicator,
+  GeographyMode,
+  YearRange,
+} from './types'
 
 type MacroregionProjectFiltersProps = {
+  mode: GeographyMode
+  onModeChange: (mode: GeographyMode) => void
   sortBy: BenchmarkIndicator
   onSortByChange: (indicator: BenchmarkIndicator) => void
   yearRange: YearRange
@@ -16,11 +23,9 @@ type MacroregionProjectFiltersProps = {
   onYearRangeChange: (range: YearRange) => void
 }
 
-function indicatorLabel(indicator: BenchmarkIndicator) {
-  return indicator === 'householdIncome' ? 'Reddito per abitante' : 'Compenso per dipendente'
-}
-
 export function MacroregionProjectFilters({
+  mode,
+  onModeChange,
   sortBy,
   onSortByChange,
   yearRange,
@@ -31,32 +36,57 @@ export function MacroregionProjectFilters({
 
   return (
     <section aria-label="Filtri" className="space-y-5">
-      <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-        92 macroregioni NUTS 1 · UE-27
-      </p>
+      <fieldset className="space-y-2">
+        <legend className="text-sm font-medium">Ambito geografico</legend>
+        <div aria-label="Ambito geografico" className="flex gap-2" role="group">
+          <Button
+            aria-pressed={mode === 'countries'}
+            onClick={() => onModeChange('countries')}
+            type="button"
+            variant={mode === 'countries' ? 'default' : 'outline'}
+          >
+            Nazioni
+          </Button>
+          <Button
+            aria-pressed={mode === 'macroregions'}
+            onClick={() => onModeChange('macroregions')}
+            type="button"
+            variant={mode === 'macroregions' ? 'default' : 'outline'}
+          >
+            Macroregioni
+          </Button>
+        </div>
+        <p className="text-xs text-muted-foreground">
+          {mode === 'countries'
+            ? '27 nazioni dell’Unione europea'
+            : '92 macroregioni NUTS 1 · UE-27'}
+        </p>
+      </fieldset>
 
       <div className="space-y-2">
-        <Label htmlFor="macroregion-sort">Ordina per</Label>
+        <Label htmlFor="territory-sort">Ordina per</Label>
         <Select
           value={sortBy}
           onValueChange={(value) => {
-            if (value === 'householdIncome' || value === 'employeeCompensation') {
+            if (value === 'householdIncome' || value === 'rentIndex') {
               onSortByChange(value)
             }
           }}
         >
-          <SelectTrigger className="w-full" id="macroregion-sort">
-          <SelectValue>
-            {(value) =>
-              value === 'employeeCompensation'
-                ? 'Compenso più alto'
-                : 'Reddito più alto'
-            }
-          </SelectValue>
+          <SelectTrigger className="w-full" id="territory-sort">
+            <SelectValue>
+              {(value) =>
+                value === 'rentIndex'
+                  ? 'Affitti · indice più alto'
+                  : 'Reddito · indice più alto'
+              }
+            </SelectValue>
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="householdIncome">Reddito più alto</SelectItem>
-            <SelectItem value="employeeCompensation">Compenso più alto</SelectItem>
+            <SelectItem value="householdIncome">Reddito · indice più alto</SelectItem>
+            {mode === 'countries' ? (
+              <SelectItem value="rentIndex">Affitti · indice più alto</SelectItem>
+            ) : null}
           </SelectContent>
         </Select>
       </div>
@@ -65,19 +95,16 @@ export function MacroregionProjectFilters({
         <legend className="text-sm font-medium">Periodo del grafico</legend>
         <div className="grid grid-cols-2 gap-3">
           <div className="space-y-1.5">
-            <Label htmlFor="macroregion-year-from">Da</Label>
+            <Label htmlFor="territory-year-from">Da</Label>
             <Select
               value={String(yearRange.from)}
               onValueChange={(value) => {
                 const from = Number(value)
                 if (!Number.isFinite(from)) return
-                onYearRangeChange({
-                  from,
-                  to: Math.max(from, yearRange.to),
-                })
+                onYearRangeChange({ from, to: Math.max(from, yearRange.to) })
               }}
             >
-              <SelectTrigger className="w-full" id="macroregion-year-from">
+              <SelectTrigger className="w-full" id="territory-year-from">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -92,7 +119,7 @@ export function MacroregionProjectFilters({
             </Select>
           </div>
           <div className="space-y-1.5">
-            <Label htmlFor="macroregion-year-to">A</Label>
+            <Label htmlFor="territory-year-to">A</Label>
             <Select
               value={String(yearRange.to)}
               onValueChange={(value) => {
@@ -104,7 +131,7 @@ export function MacroregionProjectFilters({
                 })
               }}
             >
-              <SelectTrigger className="w-full" id="macroregion-year-to">
+              <SelectTrigger className="w-full" id="territory-year-to">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -120,11 +147,9 @@ export function MacroregionProjectFilters({
           </div>
         </div>
         <p className="text-xs text-muted-foreground">
-          Le serie sono annuali; gli anni senza osservazione restano vuoti.
+          Gli anni con dati mancanti restano vuoti; il grafico non interpola le lacune.
         </p>
       </fieldset>
     </section>
   )
 }
-
-export { indicatorLabel }

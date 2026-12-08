@@ -28,19 +28,19 @@ export function ProjectsPage() {
         <Card className="h-full">
           <CardHeader>
             <CardAction>
-              <Badge variant="secondary">Eurostat · 2023</Badge>
+              <Badge variant="secondary">Eurostat · UE-27</Badge>
             </CardAction>
             <div className="mb-1 flex size-10 items-center justify-center rounded-xl bg-muted text-foreground">
               <ChartLine aria-hidden="true" className="size-5" />
             </div>
-            <CardTitle>Reddito e compensi in Europa</CardTitle>
+            <CardTitle>Reddito e affitti in Europa</CardTitle>
             <CardDescription>
-              Esplora il reddito disponibile delle famiglie e il compenso per
-              dipendente nelle macroregioni europee.
+              Confronta gli indici nazionali di reddito disponibile e prezzi
+              degli affitti; esplora anche il reddito NUTS 1.
             </CardDescription>
           </CardHeader>
           <CardContent className="text-sm text-muted-foreground">
-            92 macroregioni NUTS 1 · serie annuali 2000–2023
+            27 nazioni · 92 macroregioni NUTS 1 · base comune 2015=100
           </CardContent>
           <CardFooter className="mt-auto justify-end border-t">
             <Button

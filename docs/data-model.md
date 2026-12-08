@@ -64,6 +64,13 @@ the territories listed or the source's overall period constraint.
   classification is pinned to NUTS 2024. The Dashboard consumes the two EU27
   NUTS 1 files. Compensation includes employer social contributions and is not
   an individual salary or net-pay estimate.
+- **European income and rent project:** the national and NUTS 1 income
+  observations and national HICP actual-rent observations are stored as
+  separate Eurostat-normalized datasets. Original Eurostat units and values
+  remain unchanged; the project derives 2015=100 indices from each territory's
+  own 2015 source value. The current HICP API category is `INX_A_AVG`; the
+  legacy `I15` code is unavailable in the live API dimension. No NUTS 1 rent
+  observations are inferred or populated from country data.
 - **Employment rate, ages 15–64:** use the quarterly, seasonally adjusted
   national flow. The verified flow has national and macro-area codes, not a
   verified rate for all 20 regions. Regional employment counts are not a

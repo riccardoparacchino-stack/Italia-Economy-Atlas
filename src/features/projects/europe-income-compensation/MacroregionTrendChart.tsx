@@ -21,22 +21,18 @@ import {
   ChartTooltipContent,
   type ChartConfig,
 } from '@/components/ui/chart'
-import type { TrendPoint, YearRange } from './types'
+import type { GeographyMode, TrendPoint, YearRange } from './types'
 import { ChartFloatingToolbar } from './ChartFloatingToolbar'
 
 type MacroregionTrendChartProps = {
+  mode: GeographyMode
   territoryName: string | null
   points: TrendPoint[]
   yearRange: YearRange
 }
 
-const euroFormat = new Intl.NumberFormat('it-IT', {
-  style: 'currency',
-  currency: 'EUR',
-  maximumFractionDigits: 0,
-})
-const compactEuroFormat = new Intl.NumberFormat('it-IT', {
-  notation: 'compact',
+const indexFormat = new Intl.NumberFormat('it-IT', {
+  minimumFractionDigits: 1,
   maximumFractionDigits: 1,
 })
 const zoomStep = 25
@@ -47,13 +43,14 @@ const chartConfig: ChartConfig = {
     label: 'Reddito disponibile / abitante',
     color: 'var(--chart-1)',
   },
-  employeeCompensation: {
-    label: 'Compenso / dipendente',
+  rentIndex: {
+    label: 'Affitti · HICP CP041',
     color: 'var(--chart-2)',
   },
 }
 
 export function MacroregionTrendChart({
+  mode,
   territoryName,
   points,
   yearRange,
@@ -64,10 +61,10 @@ export function MacroregionTrendChart({
   const viewportRef = useRef<HTMLDivElement>(null)
   const hasTerritory = territoryName !== null
   const hasObservations = points.some(
-    (point) => point.householdIncome !== null || point.employeeCompensation !== null,
+    (point) =>
+      point.householdIncome !== null ||
+      (mode === 'countries' && point.rentIndex !== null),
   )
-  const rangeLength = Math.max(1, yearRange.to - yearRange.from + 1)
-  const canZoom = rangeLength > 1
   const chartSize = `${zoomPercent}%`
 
   const tableRows = useMemo(() => points, [points])
@@ -82,7 +79,7 @@ export function MacroregionTrendChart({
 
   useEffect(() => {
     setZoomPercent(100)
-  }, [territoryName, yearRange.from, yearRange.to])
+  }, [mode, territoryName, yearRange.from, yearRange.to])
 
   useEffect(() => {
     const viewport = viewportRef.current
@@ -142,8 +139,8 @@ export function MacroregionTrendChart({
     >
       <div className="absolute right-0 top-0 z-10 max-w-full">
         <ChartFloatingToolbar
-          canZoomIn={canZoom && zoomPercent < maximumZoom}
-          canZoomOut={canZoom && zoomPercent > 100}
+          canZoomIn={points.length > 1 && zoomPercent < maximumZoom}
+          canZoomOut={points.length > 1 && zoomPercent > 100}
           isFullscreen={isFullscreen}
           onCenterView={centerView}
           onShare={() => void sharePage()}
@@ -156,23 +153,25 @@ export function MacroregionTrendChart({
 
       <CardHeader className="px-0 pb-5 pt-20">
         <CardTitle className="text-xl">
-          {hasTerritory ? territoryName : 'Seleziona una macroregione'}
+          {hasTerritory
+            ? `${mode === 'countries' ? 'Reddito e affitti' : 'Reddito disponibile'} · ${territoryName}`
+            : 'Seleziona un territorio'}
         </CardTitle>
         <CardDescription>
           {hasTerritory
-            ? `Serie annuali in euro · ${yearRange.from}–${yearRange.to}`
-            : 'Scegli una macroregione dall’elenco per visualizzarne l’andamento.'}
+            ? `Indici annuali con base 2015=100 · ${yearRange.from}–${yearRange.to}`
+            : 'Scegli un territorio dall’elenco per visualizzarne l’andamento.'}
         </CardDescription>
       </CardHeader>
 
       <CardContent className="min-h-0 flex-1 px-0 pb-0">
         {!hasTerritory ? (
           <div className="flex h-full min-h-72 items-center justify-center rounded-xl border border-dashed border-border text-center text-sm text-muted-foreground">
-            Seleziona una macroregione dalla lista.
+            Seleziona un territorio dall’elenco.
           </div>
         ) : !hasObservations ? (
           <div className="flex h-full min-h-72 items-center justify-center rounded-xl border border-dashed border-border text-center text-sm text-muted-foreground">
-            Nessuna osservazione disponibile per questa macroregione nel periodo selezionato.
+            Nessuna osservazione disponibile per questo territorio nel periodo selezionato.
           </div>
         ) : (
           <>
@@ -186,7 +185,9 @@ export function MacroregionTrendChart({
               tabIndex={0}
             >
               <ChartContainer
-                aria-label={`Reddito disponibile delle famiglie per abitante e compenso per dipendente in ${territoryName}, dal ${yearRange.from} al ${yearRange.to}`}
+                aria-label={`Indice del reddito disponibile per abitante${
+                  mode === 'countries' ? ' e dei canoni di affitto' : ''
+                } in ${territoryName}, dal ${yearRange.from} al ${yearRange.to}, base 2015 uguale 100`}
                 className="aspect-auto min-h-full min-w-full"
                 config={chartConfig}
                 role="group"
@@ -201,31 +202,29 @@ export function MacroregionTrendChart({
                   <XAxis
                     allowDecimals={false}
                     dataKey="year"
+                    domain={[yearRange.from, yearRange.to]}
                     tickLine={false}
                     tickMargin={10}
                     type="number"
-                    domain={[yearRange.from, yearRange.to]}
                     tickFormatter={(value: number) => String(value)}
                   />
                   <YAxis
                     axisLine={false}
-                    domain={['dataMin', 'dataMax']}
-                    tickFormatter={(value: number) => `€${compactEuroFormat.format(value)}`}
+                    domain={['auto', 'auto']}
+                    tickFormatter={(value: number) => indexFormat.format(value)}
                     tickLine={false}
                     tickMargin={8}
-                    width={72}
+                    width={56}
                   />
                   <ChartTooltip
                     content={
                       <ChartTooltipContent
-                        formatter={(value, name) => {
-                          const unit =
-                            name === 'householdIncome' ? '€/abitante' : '€/dipendente'
-                          return typeof value === 'number'
-                            ? `${euroFormat.format(value)} ${unit}`
+                        formatter={(value: unknown) =>
+                          typeof value === 'number'
+                            ? `${indexFormat.format(value)} (2015=100)`
                             : '—'
-                        }}
-                        labelFormatter={(label) => `Anno ${label}`}
+                        }
+                        labelFormatter={(label: unknown) => `Anno ${String(label)}`}
                       />
                     }
                   />
@@ -240,34 +239,44 @@ export function MacroregionTrendChart({
                     strokeWidth={2.5}
                     type="linear"
                   />
-                  <Line
-                    activeDot={{ r: 5 }}
-                    connectNulls={false}
-                    dataKey="employeeCompensation"
-                    dot={false}
-                    name="employeeCompensation"
-                    stroke="var(--color-employeeCompensation)"
-                    strokeWidth={2.5}
-                    type="linear"
-                  />
+                  {mode === 'countries' ? (
+                    <Line
+                      activeDot={{ r: 5 }}
+                      connectNulls={false}
+                      dataKey="rentIndex"
+                      dot={false}
+                      name="rentIndex"
+                      stroke="var(--color-rentIndex)"
+                      strokeWidth={2.5}
+                      type="linear"
+                    />
+                  ) : null}
                 </LineChart>
               </ChartContainer>
             </div>
 
             <details className="mt-4 rounded-lg border border-border px-3 py-2 text-sm">
               <summary className="cursor-pointer font-medium outline-none focus-visible:ring-2 focus-visible:ring-ring">
-                Mostra i valori annuali in tabella
+                Mostra gli indici annuali in tabella
               </summary>
               <div className="mt-3 max-h-64 overflow-auto">
                 <table className="w-full text-left">
                   <caption className="sr-only">
-                    Reddito disponibile e compenso per {territoryName}
+                    Indice del reddito disponibile
+                    {mode === 'countries' ? ' e dei canoni di affitto' : ''} per{' '}
+                    {territoryName}, base 2015 uguale 100
                   </caption>
                   <thead>
                     <tr className="border-b border-border text-muted-foreground">
                       <th className="py-2 pr-4 font-medium">Anno</th>
-                      <th className="px-2 py-2 text-right font-medium">Reddito / abitante</th>
-                      <th className="py-2 pl-2 text-right font-medium">Compenso / dipendente</th>
+                      <th className="px-2 py-2 text-right font-medium">
+                        Reddito · 2015=100
+                      </th>
+                      {mode === 'countries' ? (
+                        <th className="py-2 pl-2 text-right font-medium">
+                          Affitti HICP · 2015=100
+                        </th>
+                      ) : null}
                     </tr>
                   </thead>
                   <tbody>
@@ -277,13 +286,15 @@ export function MacroregionTrendChart({
                         <td className="px-2 py-2 text-right tabular-nums">
                           {point.householdIncome === null
                             ? '—'
-                            : euroFormat.format(point.householdIncome)}
+                            : indexFormat.format(point.householdIncome)}
                         </td>
-                        <td className="py-2 pl-2 text-right tabular-nums">
-                          {point.employeeCompensation === null
-                            ? '—'
-                            : euroFormat.format(point.employeeCompensation)}
-                        </td>
+                        {mode === 'countries' ? (
+                          <td className="py-2 pl-2 text-right tabular-nums">
+                            {point.rentIndex === null
+                              ? '—'
+                              : indexFormat.format(point.rentIndex)}
+                          </td>
+                        ) : null}
                       </tr>
                     ))}
                   </tbody>
@@ -291,7 +302,9 @@ export function MacroregionTrendChart({
               </div>
             </details>
             <p className="mt-3 text-xs text-muted-foreground">
-              Valori in euro con denominatori diversi: il reddito è per abitante, il compenso per dipendente e include i contributi sociali a carico del datore di lavoro.
+              {mode === 'countries'
+                ? 'Il reddito è reddito disponibile netto delle famiglie per abitante. L’indice HICP CP041 misura la variazione dei prezzi degli affitti effettivi: non è un canone in euro.'
+                : 'La serie mostra solo il reddito disponibile netto per abitante. Non è stata verificata una copertura Eurostat dei canoni a livello NUTS 1; nessuna serie regionale di affitti è mostrata o stimata.'}
             </p>
           </>
         )}

@@ -3,13 +3,18 @@
 ## Current scope
 
 This repository contains a static React dashboard for EU27 NUTS 1 Eurostat
-household disposable income and employee compensation, plus a Projects POC
-that compares one Italian territory's latest available GDP per capita
-(currently 2024) with Italy's national value. The comparison reports
+household disposable income and employee compensation, plus Projects pages for
+an Italian GDP comparison and a European income/rent trend. The GDP comparison
+compares one Italian territory's latest available GDP per capita
+(currently 2024) with Italy's national value. It reports
 percentage deviation, a status within a documented ±5% band, and rank among
 the 21 source territorial units.
-The Projects index has one card that opens a form; the form selects a region or
-autonomous province and reads that unit's GDP value from the static dataset.
+The Projects index opens the GDP comparison form or the “Reddito e affitti in
+Europa” page. The latter compares country-level net disposable household
+income with the national HICP actual-rent price index, both re-indexed to
+2015=100; its NUTS 1 mode is income-only.
+The GDP form selects a region or autonomous province and reads that unit's GDP
+value from the static dataset.
 Monthly-installment and CCNL controls are disabled wage-feature placeholders
 and do not affect the result. The national Eurostat observation is the
 benchmark; the 21 territorial values are not averaged without population
@@ -37,7 +42,7 @@ application does not load it either.
 - `src/components/ui/` contains shadcn/ui primitives used by the dashboard shell.
 - `src/features/dashboard/DashboardPage.tsx` loads the two EU27 NUTS 1 benchmark datasets and composes the European map, regional comparisons, selected-region trend, filters, table and source notes.
 - `src/features/dashboard/ItalyDashboardLegacyPage.tsx` retains the previous Italy-only GDP dashboard code; it is not routed by the app shell.
-- `src/features/projects/` contains the Projects index and GDP comparison POC. The project reads the same normalized Eurostat dataset; it does not call an upstream provider.
+- `src/features/projects/` contains the Projects index, GDP comparison POC, and Europe income/rent page. The pages read normalized Eurostat JSON and do not call an upstream provider.
 - `src/data/` contains the normalized application model and its runtime
   validator, rather than exposing ISTAT response objects. See [the data
   model](data-model.md).
@@ -51,6 +56,10 @@ application does not load it either.
   income and employee-compensation datasets separately and writes normalized
   static files. Its refresh workflow proposes changes through a PR; React
   continues to consume only datasets explicitly connected to a feature.
+- `scripts/fetch-eurostat-income-rents.mjs` retrieves national and NUTS 1
+  household-income observations plus national HICP actual-rent observations.
+  The two files retain original source values; the page derives comparable
+  2015-based indices and does not infer a macroregional rent series.
 - `public/data/ccnl-foi-sample.json` contains the bounded, manually curated
   C3/FOI validation sample. `scripts/ccnl-foi-validator.mjs` validates its
   records and provenance; `scripts/validate-ccnl-foi-sample.mjs` is its
@@ -84,7 +93,8 @@ application does not load it either.
 Each retrieval script maps one source to the stable normalized model and
 rejects invalid data. Source datasets stay separate; the Dashboard validates
 and loads the EU NUTS 1 income and compensation JSON, while the Projects POC
-loads Italy's Eurostat GDP JSON. Map geometry is derived from the official
+loads Italy's Eurostat GDP JSON. The Europe income/rent page loads separate
+country+NUTS 1 income and country HICP files. Map geometry is derived from the official
 GISCO NUTS 2024 level-1 GeoJSON and stored in `public/maps/`. No backend,
 database, authentication, or client-side upstream request is used.
 

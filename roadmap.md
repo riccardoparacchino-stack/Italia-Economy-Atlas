@@ -149,22 +149,28 @@ household disposable income is per inhabitant, while ESA 2010 compensation per
 employee includes employer social contributions. Neither should be presented
 as net pay, an individual's gross salary, or a CCNL minimum.
 
-### Europe income and rent project — Data retrieval blocked
+### Europe income and rent project — Implemented
 
-- **Source decision:** Eurostat `nama_10r_2hhinc` for national net disposable
-  household income per inhabitant and `prc_hicp_aind` (`CP041`, annual HICP
-  actual rentals index, 2015=100) for rent-price change. Re-index income to a
-  common base before drawing both lines. The HICP is a national series; the
-  NUTS 1 view must remain income-only.
-- **Not completed:** no source files were downloaded or added. The official
-  Data Browser table loaded on 8 December 2026, but its JSON-stat export stayed
-  at “Initialising”. Shell DNS fails for Eurostat and unrelated public
-  domains; a request outside the restricted shell timed out, so this is not
-  evidence of a Eurostat outage.
-- **Next:** restore shell network access or run the official extraction from
-  a network-enabled environment; add normalized static JSON, verify country
-  and year coverage, then implement the Nazioni/Macroregioni switch and chart.
-  Do not transcribe table values manually.
+The Projects page now has Nazioni and Macroregioni modes. Countries compare
+Eurostat net disposable household income per inhabitant with the HICP actual
+rent-price index. Both are charted as 2015=100 indices, while the static files
+retain original source values and provenance. The source/API selections,
+retrieval vintage, and measured annual coverage are recorded in
+[`docs/data-sources.md`](docs/data-sources.md).
+
+The refresh command `npm run data:refresh:eurostat:income-rents` writes the
+country+NUTS 1 income extract and the national HICP extract as normalized
+static JSON. Eurostat's API responded successfully in this environment; the
+script verifies dataset identities, selections, geography, periods, values,
+and the 2015 base. Income has 2,644 observations across 27 countries and 92
+NUTS 1 macroregions (2000–2024); 2023 is complete, while 2024 has 12/27
+country and 20/92 macroregion observations. HICP has 787 observations for 27
+countries (1996–2025), complete from 2001. The source currently returns
+`INX_A_AVG`, not legacy `I15`; all 27 2015 values were verified as 100.
+
+Macroregion mode shows only the verified income observations. No regional
+HICP series is copied or estimated. Missing observations remain absent, source
+coverage is shown in the page, and the browser reads static JSON only.
 
 ### European macroregional dashboard — Implemented
 

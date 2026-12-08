@@ -10,6 +10,7 @@
     "data:refresh": "node scripts/fetch-istat-gdp.mjs",
     "data:refresh:eurostat": "node scripts/fetch-eurostat-gdp.mjs",
     "data:refresh:eurostat:regional": "node scripts/fetch-eurostat-regional-benchmarks.mjs",
+    "data:refresh:eurostat:income-rents": "node scripts/fetch-eurostat-income-rents.mjs",
     "data:validate:ccnl-foi": "node scripts/validate-ccnl-foi-sample.mjs",
     "test:ccnl-foi": "node --test scripts/ccnl-foi-validator.test.mjs",
     "preview": "vite preview",

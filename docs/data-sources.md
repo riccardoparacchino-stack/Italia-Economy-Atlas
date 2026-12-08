@@ -211,38 +211,53 @@ monthly and on manual dispatch. It opens or updates the branch/PR
 `codex/eurostat-regional-refresh` only when generated snapshots change. Review
 the source timestamps, coverage and definitions before merging; refreshes do
 not update `main` directly. Repository Actions settings must allow workflows
-to create pull requests. These datasets are not loaded by the UI and remain
-separate from GDP, ISTAT data, CCNL minima and personal salary calculations.
+to create pull requests. The EU27 NUTS 1 income and compensation files feed the
+European Dashboard; the Italian NUTS 2 files remain unattached to the UI.
+These benchmark files remain separate from GDP, ISTAT data, CCNL minima and
+personal salary calculations.
 
-#### Rent-price comparison — source decision and retrieval status
+#### European household-income and rent-price project — extraction verified
 
-For the planned Europe project comparing household income and rent-price
-change, use Eurostat as the primary source for both series:
+The official Eurostat Statistics API was reachable from the implementation
+environment on 8 December 2026. A repeatable refresh script now retrieves the
+selected JSON-stat datasets, checks dimensions/selections/geography/base year,
+and writes normalized static files. No cells were copied from the Data
+Browser. The browser only requests these local JSON files.
 
-- Household income: `nama_10r_2hhinc`, annual net disposable household income
-  per inhabitant (`unit=EUR_HAB`, `direct=BAL`, `na_item=B6N`). Retrieve
-  country observations explicitly; do not aggregate NUTS 1 values to countries.
-- Rent prices: `prc_hicp_aind`, annual average HICP index for actual rentals
-  for housing (`coicop=CP041`, `unit=I15`, 2015=100). This is a price-change
-  index, not a rent level in euros. The official Data Browser table confirms
-  the CP041 selection and annual index series. [Dataset](https://ec.europa.eu/eurostat/databrowser/view/PRC_HICP_AIND__custom_10807933/default/table?lang=en) · [Eurostat HICP metadata](https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm)
-- Compare the two trends only after re-indexing nominal income to the same
-  common base year (100). Preserve source values and distinguish this trend
-  comparison from a measure of rent affordability.
-- The HICP source is national in this use. Do not copy country indices to
-  NUTS 1 areas; macroregion mode remains income-only unless a verified
-  regional rent-price series is selected separately.
+| Dataset | Exact API selection | Source values and coverage verified on 8 December 2026 |
+|---|---|---|
+| `nama_10r_2hhinc` | `freq=A`, `unit=EUR_HAB`, `direct=BAL`, `na_item=B6N` | Net disposable household income per inhabitant in euro. 2,644 observations across 27 EU countries and 92 NUTS 1 macroregions, 2000–2024. Countries: 26/27 in each year 2000–2011, 27/27 in 2012–2023, and 12/27 in 2024. NUTS 1: 76/92 in 2000–2001, 72/92 in 2002–2011, 92/92 in 2012–2023, and 20/92 in 2024. |
+| `prc_hicp_aind` | `freq=A`, current API `unit=INX_A_AVG`, `coicop=CP041` | Annual-average HICP index for actual rentals for housing. 787 observations across 27 EU countries, 1996–2025. Coverage is 20/27 in 1996, 21/27 in 1997, 23/27 in 1998–1999, 25/27 in 2000, and 27/27 in 2001–2025. This is a price index, not rent in euros. |
 
-**Retrieval is unresolved.** On 8 December 2026 the in-app Eurostat Data
-Browser loaded the dataset table, but its JSON-stat export remained at
-“Initialising”. Shell access to `ec.europa.eu` fails DNS resolution for both
-Eurostat and unrelated public domains; a request outside the restricted shell
-timed out without response. This diagnoses the current execution path, not a
-confirmed Eurostat outage. No rent or national income files have been added.
-Next step: restore a working network route for the shell or run the official
-Eurostat refresh from a network-enabled environment, save normalized static
-JSON under `public/data/`, and verify exact country/year coverage before
-enabling the two-line national view. Do not hand-copy visible table cells.
+Eurostat's current API no longer returns the legacy `I15` unit code: a request
+using it returned an empty unit dimension. The current category is
+`INX_A_AVG` (“Annual average index”). The script requires the source's 2015
+value to equal 100 for all 27 countries; that condition was verified in the
+downloaded response. It therefore uses the official annual-average CP041
+series with the requested 2015 base, while recording the current API code
+rather than claiming the unavailable legacy code. See [the Eurostat dataset](https://ec.europa.eu/eurostat/databrowser/view/PRC_HICP_AIND__custom_10807933/default/table?lang=en)
+and [HICP metadata](https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm).
+
+Both series have a verified 2015 observation for every territory used in the
+index calculation (119/119 income geographies and 27/27 countries for HICP).
+The chart expresses each original source value as `100 × value / its own
+2015 value`; raw Eurostat values remain in the normalized JSON. The latest
+common-complete year is 2023 for all 119 income geographies, and 2023 for
+country income plus rents. HICP extends through 2025; income has only 12
+country and 20 NUTS 1 observations in 2024. Coverage is computed from actual
+numeric cells, not the dataset's time dimension. Missing cells remain absent,
+and charts leave gaps.
+
+The refresh command is `npm run data:refresh:eurostat:income-rents`, backed by
+`scripts/fetch-eurostat-income-rents.mjs`. It writes
+`public/data/household-disposable-income-per-capita-eurostat-europe.json`
+(countries and NUTS 1, original EUR_HAB values) and
+`public/data/rent-hicp-eurostat-eu.json` (national CP041 values). Each file
+records the exact API URL, retrieval time, source update timestamp, unit and
+coverage notes. Country income comes from Eurostat's national geo observations;
+it is never calculated by averaging or summing macroregions. No regional
+HICP series was selected or verified, so the Macroregioni view is income-only
+and does not copy or estimate a national rent index for NUTS 1.
 
 **Indicator:** GDP per capita (PIL pro capite)
 
@@ -833,7 +848,8 @@ open.
 | Indicator | Regional coverage | Frequency | Selected dataflow | Readiness | Open issues |
 |---|---|---|---|---|---|
 | GDP per capita | Primary dashboard: Italy and 21 NUTS 2 units; separate ISTAT workbook: Italy and 21 source units | Annual | Eurostat `nama_10r_2gdp`; ISTAT workbook; ISTAT SDMX `93_1227_DF_DCCN_TNA1_6` | Eurostat refresh implemented, 2000–2024; workbook POC complete, 2022–2024; ISTAT SDMX transport failed | Keep Eurostat and ISTAT sources and `L_2020` separate; account for Eurostat precision, codes, and revisions |
-| Net disposable household income per inhabitant | Italy and 21 NUTS 2 units; EU27 NUTS 1 (92 macroregions) | Annual | Eurostat `nama_10r_2hhinc` | Static refresh implemented; Italy through 2024, EU27 complete through 2023 with earlier omissions | Household-income benchmark, not an individual wage; revisions and NUTS edition |
+| Net disposable household income per inhabitant | Italy and 21 NUTS 2 units; 27 EU countries and 92 NUTS 1 macroregions in the project extract | Annual | Eurostat `nama_10r_2hhinc` | Static refresh implemented; country/NUTS 1 project extract covers 2000–2024, with 2023 latest common-complete year | Household-income benchmark, not an individual wage; revisions and NUTS edition |
+| Rent-price index | 27 EU countries; no verified NUTS 1 coverage | Annual | Eurostat `prc_hicp_aind`, CP041, current API unit `INX_A_AVG` | Static refresh implemented; 1996–2025, complete across 27 countries from 2001; checked 2015 base | Price index, not rent in euros; legacy `I15` code unavailable in current API |
 | Compensation per employee | Italy and 21 NUTS 2 units; EU27 NUTS 1 (92 macroregions) | Annual | Eurostat `nama_10r_2lp10`, all NACE activities, `D1_SAL_PER` | Static refresh implemented; Italy and EU27 complete through 2023; latest-year holes excluded and earlier omissions retained | Includes employer social contributions; not gross/net salary; use latest common complete year |
 | Employment rate, 15–64 | No verified regional 15–64 rate flow | Quarterly, seasonally adjusted nationally | National: `150_883` / `DCCV_TAXOCCUDE1` | Blocked for a 20-region dashboard; national ready | Official regional employment-rate source; comparability of regional derivation |
 | Unemployment rate, 15–64 | Verified regional/province observations for 21 old territorial units in recorded responses | Quarterly | National: `151_884` / `DCCV_TAXDISOCCUDE1`; regional: `151_914_DF_DCCV_TAXDISOCCU1_7` / `DCCV_TAXDISOCCU1` | Keep national SA and regional non-SA data separate; direct comparability is not established | Methodological relationship/revisions; pre-2018 back-casting; territory presentation |

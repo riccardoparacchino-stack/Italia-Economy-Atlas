@@ -1,105 +1,121 @@
 # Schema pagina: reddito e affitti in Europa
 
-La pagina confronta il reddito disponibile delle famiglie con l’andamento dei canoni di affitto. Il wireframe guida struttura e interazioni, non colori o token visuali. La vista usa Recharts; la variante con mappa 3D è esclusa.
+Questa specifica descrive la schermata del progetto. Il wireframe Figma
+“Explorations” è un riferimento per gerarchia e interazioni, non per colori,
+spaziature o token. La shell Projects esistente resta il contenitore.
 
-## Struttura
+## Ambito e modalità
+
+La pagina espone uno switch accessibile **Nazioni / Macroregioni**:
+
+- **Nazioni:** i 27 paesi UE. La lista e il grafico confrontano il reddito
+  disponibile netto delle famiglie per abitante (`nama_10r_2hhinc`) e la
+  variazione dei canoni di affitto effettivi dall’indice HICP `CP041`
+  (`prc_hicp_aind`). L’osservazione nazionale del reddito è scaricata
+  direttamente da Eurostat; non viene aggregata dalle macroregioni.
+- **Macroregioni:** le 92 unità NUTS 1 UE-27 secondo NUTS 2024. È mostrato
+  soltanto il reddito disponibile per abitante. Non è stata verificata una
+  serie Eurostat dei canoni a questa scala: non si mostra né si stima un indice
+  affitti regionale, e non si copiano indici nazionali sulle macroregioni.
+
+Il selettore dell’indicatore ordina la lista, senza modificare il territorio
+selezionato. La modalità Macroregioni consente l’ordinamento solo per reddito.
+Il periodo iniziale è 2000–2023; i filtri espongono gli anni presenti nei
+dataset della modalità selezionata e includono gli anni parziali più recenti.
+Le lacune delle osservazioni restano visibili.
+
+## Definizioni e unità
+
+- **Reddito:** reddito disponibile netto delle famiglie per abitante, selezione
+  annuale `freq=A`, `unit=EUR_HAB`, `direct=BAL`, `na_item=B6N`.
+- **Affitti:** indice annuale dei prezzi HICP per gli affitti effettivi,
+  `coicop=CP041`. L’indice misura la variazione dei prezzi e non è il valore di
+  un canone in euro.
+- **Indice grafico comune:** per ogni territorio e serie, il valore visualizzato
+  è `100 × valore originale / valore 2015`. Quindi entrambi gli assi usano
+  indici con base 2015=100. I valori originali Eurostat e le relative unità
+  rimangono nei file statici normalizzati e sono descritti in
+  [`docs/data-sources.md`](../data-sources.md).
+- L’API Eurostat corrente usa `unit=INX_A_AVG` per l’indice HICP annuale;
+  `I15` non è più restituito nella dimensione dell’API. Il refresh controlla
+  che i valori 2015 siano 100 per tutti i paesi prima di scrivere i dati.
+
+La base e le unità dei dati originali non vanno confuse con l’indice del
+grafico: reddito e prezzi sono due concetti distinti, e il confronto non è una
+misura di accessibilità degli affitti o di affordability.
+
+## Copertura osservata
+
+La copertura riportata qui è stata calcolata sui valori numerici scaricati l’8
+dicembre 2026; il refresh ricalcola i conteggi dai dati correnti.
+
+| Dataset | Copertura verificata |
+|---|---|
+| Reddito nazionale | 27 paesi; 26/27 ogni anno 2000–2011, 27/27 nel 2012–2023, 12/27 nel 2024 |
+| Reddito NUTS 1 | 92 macroregioni; 76/92 nel 2000–2001, 72/92 nel 2002–2011, 92/92 nel 2012–2023, 20/92 nel 2024 |
+| HICP affitti nazionali | 27 paesi, 1996–2025; 20/27 nel 1996, 21/27 nel 1997, 23/27 nel 1998–1999, 25/27 nel 2000, poi 27/27 dal 2001 al 2025 |
+
+Il 2015 è presente per tutti i 119 territori del reddito e per tutti i 27 paesi
+dell’HICP. Il 2023 è l’ultimo anno completo comune per le serie mostrate nella
+modalità Nazioni e per il reddito NUTS 1. Le diverse coperture temporali sono
+comunicate nell’interfaccia; un’osservazione mancante non diventa zero e
+Recharts non collega i punti attraverso i buchi. La serie nazionale HICP termina
+nel 2025, mentre il reddito ha solo copertura parziale nel 2024 e nessun dato
+oltre quell’anno in questa estrazione.
+
+## Gerarchia e layout
 
 ```text
-Navigazione globale
-└── Progetto: Reddito e affitti in Europa
+Projects
+└── Reddito e affitti in Europa
     ├── Breadcrumb, titolo e descrizione
-    ├── Switch geografico: Nazioni | Macroregioni
-    ├── Colonna filtri e risultati (una sola card)
-    │   ├── Ambito e disponibilità dati
-    │   ├── Ordina per reddito | variazione affitti
-    │   ├── Periodo: anno iniziale | finale
-    │   └── Lista dei territori selezionabili
-    └── Grafico sullo sfondo della pagina
-        ├── Toolbar flottante: zoom, centra vista, schermo intero, copia link
-        ├── Territorio selezionato e descrizione indicatori
-        ├── Due linee con legenda: reddito indicizzato | affitti HICP
-        ├── Assi e tooltip con indice e anno base espliciti
-        └── Tabella accessibile dei valori annuali
+    ├── Card unica: switch geografico, filtri e lista selezionabile
+    └── Pannello grafico senza superficie o bordo aggiuntivi
+        ├── Toolbar flottante
+        ├── Titolo del territorio e periodo
+        ├── Grafico Recharts e legenda
+        ├── Tabella accessibile dei valori annuali
+        └── Copertura effettiva e link alle fonti
 ```
 
-## Significato del confronto
+La lista mostra gli indici dell’ultimo anno completo comune (attualmente
+2023), chiarendo la base 2015=100. Nella modalità Macroregioni mostra solo il
+valore del reddito; una nota spiega che i canoni regionali non sono verificati.
+Nella modalità Nazioni mostra sia reddito che affitti.
 
-Gli indicatori hanno unità e natura diverse: il reddito è un importo in euro per abitante, mentre l’HICP degli affitti è un indice di variazione dei prezzi, non un canone in euro. Per renderne leggibile il confronto temporale, il grafico converte entrambe le serie in indici con un anno base comune (100). La trasformazione è una normalizzazione di presentazione: conserva i valori originali nei dati e nella provenienza.
+Il grafico presenta una serie per il reddito in entrambe le modalità e una
+seconda serie HICP solo per le nazioni. Assi, legenda, tooltip e tabella
+identificano gli indici come base 2015=100. L’interfaccia distingue sempre
+l’indice di variazione HICP da un importo in euro.
 
-- **Reddito:** reddito disponibile netto delle famiglie per abitante, Eurostat `nama_10r_2hhinc`.
-- **Affitti:** HICP, affitti effettivi delle abitazioni, categoria COICOP `CP041`; usare la serie annuale di indici e documentare base, copertura e data di estrazione.
-- Le due linee descrivono l’evoluzione relativa, non la convenienza degli affitti né il loro rapporto diretto con il reddito.
-- Titolo proposto: **Reddito e affitti in Europa**.
-- Descrizione: **Confronta l’evoluzione del reddito disponibile per abitante e dei canoni di affitto. Le serie sono indicizzate allo stesso anno base; valori sopra 100 indicano un aumento rispetto all’anno base.**
-- Tooltip e legenda riportano nome completo, unità originale, anno e valore indicizzato.
+La toolbar flottante include:
 
-## Switch Nazioni / Macroregioni
+- zoom avanti/indietro e livello corrente;
+- centra vista, che ripristina lo zoom e azzera lo scorrimento;
+- schermo intero, con azione per uscire;
+- copia link, con esito annunciato accessibilmente e messaggio d’errore in
+  caso di indisponibilità della Clipboard API.
 
-Lo switch è parte nuova della pagina. Seleziona un ambito geografico esplicito, non aggrega osservazioni e aggiorna lista, conteggio, selezione e disponibilità delle serie.
+Prevedere loading, errore di caricamento e assenza di osservazioni per il
+territorio/intervallo. Tutti i controlli hanno etichette, nomi accessibili e
+stati focus visibili; tabella e tooltip integrano il grafico per l’accessibilità.
 
-- **Nazioni:** una riga per paese UE-27. Il grafico mostra entrambe le serie nazionali solo per paesi con osservazioni valide per entrambe. Il reddito deve provenire da osservazioni nazionali, non da una media semplice delle macroregioni.
-- **Macroregioni:** una riga per ciascuna unità NUTS 1 UE-27 del dataset redditi. Eurostat non offre in questa selezione una serie HICP degli affitti NUTS 1; quindi il grafico macroregionale mostra il reddito soltanto e la legenda/descrizione dichiarano chiaramente che l’indice affitti non è disponibile a questo livello. Non copiare il valore nazionale su ogni macroregione.
-- La lista segnala i territori senza osservazioni per il confronto selezionato e li colloca in fondo; i valori assenti sono “—”, mai zero.
-- Cambiare livello mantiene la selezione se il territorio esiste nel nuovo livello; altrimenti seleziona il primo territorio disponibile.
-- Le opzioni di ordinamento dipendono dalla copertura: reddito per entrambi i livelli; variazione affitti soltanto nella vista Nazioni.
+## Implementazione e confini dei dati
 
-## Copertura dati e prerequisiti
+- `scripts/fetch-eurostat-income-rents.mjs` è il refresh ripetibile dei due
+  dataset JSON-stat ufficiali. Controlla identità, dimensioni, selezioni,
+  etichette, codici territoriali, periodi, valori mancanti e base 2015.
+- `public/data/household-disposable-income-per-capita-eurostat-europe.json`
+  conserva le osservazioni originali EUR_HAB dei paesi e delle macroregioni.
+- `public/data/rent-hicp-eurostat-eu.json` conserva le osservazioni HICP
+  nazionali originali.
+- `src/features/projects/europe-income-compensation/data.ts` valida i file
+  statici e deriva gli indici per il grafico fuori dai componenti di
+  presentazione. Il browser non chiama Eurostat.
+- `EuropeIncomeCompensationProjectPage` possiede caricamento, switch, filtri,
+  selezione e composizione; i componenti figli rendono la UI e inoltrano gli
+  eventi.
 
-Il repository contiene già reddito per abitante NUTS 1 UE-27 e una serie Eurostat italiana con osservazione nazionale e NUTS 2. Non contiene ancora un dataset nazionale del reddito per tutti i paesi UE-27 né il dataset HICP CP041. Il codice non deve dedurre la copertura nazionale dalla sola lista di territori NUTS 1.
-
-Prima di attivare il confronto a due linee in produzione occorre aggiungere, tramite pipeline statica di progetto:
-
-1. reddito nazionale Eurostat `nama_10r_2hhinc` per UE-27, con osservazioni annuali e metadati di fonte;
-2. HICP annuale `prc_hicp_aind`, `coicop=CP041`, per UE-27, con unità e anno base memorizzati;
-3. controlli di copertura paese/anno e indicazione dell’ultimo anno comune;
-4. definizione dell’anno base comune della vista. Gli anni senza dato restano buchi e non vengono interpolati.
-
-I dati devono restare JSON normalizzato in `public/data/`; niente chiamate Eurostat dal browser. Non assumere che la copertura geografica/temporale di un indicatore sia quella dell’altro. Finché i due dataset nazionali non sono presenti e validati, la vista Nazioni non deve mostrare linee dimostrative o valori sintetici.
-
-## Componenti e API
-
-Componenti specifici in `src/features/projects/europe-income-compensation/`:
-
-| Parte | Componente | API/responsabilità |
-|---|---|---|
-| Route e composizione | `EuropeIncomeCompensationProjectPage` | Nessuna prop. Carica i dataset statici, conserva `geographyLevel`, `sortBy`, `yearRange`, `selectedTerritoryId` e deriva dati/lista. Gestisce loading ed errori. |
-| Switch geografico | `GeographyLevelSwitch` (nuovo) | `{ value: 'country' \| 'macroregion'; onChange(value): void }`. Etichette accessibili “Nazioni” e “Macroregioni”; comunica disponibilità dati senza fingere copertura. |
-| Filtri | `ProjectFilters` (adattamento di `MacroregionProjectFilters`) | `{ geographyLevel, territoryCount, sortBy, onSortByChange, availableSortOptions, yearRange, availableYears, onYearRangeChange }`. |
-| Elenco | `TerritoryList` (adattamento di `MacroregionList`) | `{ geographyLevel, territories, selectedTerritoryId, onSelectTerritory }`. Gli elementi ricevono nome, valori di sintesi, disponibilità e stato selezionato. |
-| Grafico | `TerritoryTrendChart` (adattamento di `MacroregionTrendChart`) | `{ geographyLevel, territoryName, points, yearRange, baseYear, seriesAvailability }`. Rende una o due linee secondo la copertura, legenda, tooltip e tabella accessibile. |
-| Toolbar flottante | `ChartFloatingToolbar` (già esistente) | `{ zoomPercent, canZoomIn, canZoomOut, isFullscreen, onZoomIn, onZoomOut, onCenterView, onToggleFullscreen, onShare }`. Controlla il canvas, non i dati. |
-
-Modello UI proposto:
-
-```ts
-type GeographyLevel = 'country' | 'macroregion'
-type SortBy = 'householdIncome' | 'rentChange'
-type YearRange = { from: number; to: number }
-type TerritorySummary = {
-  id: string
-  name: string
-  householdIncome: number | undefined
-  rentIndex: number | undefined
-  referenceYear: number
-}
-type TrendPoint = {
-  year: number
-  householdIncomeIndex: number | null
-  rentIndex: number | null
-}
-```
-
-La pagina normalizza le due serie all’anno base comune prima di passarle al grafico; il layer di presentazione non conosce oggetti grezzi Eurostat. Per macroregioni `rentIndex` e `rentIndex` dei punti restano assenti/null.
-
-## Interazioni e accessibilità
-
-- L’elenco è già ordinato dalla pagina e non cambia l’ordinamento internamente.
-- Selezionare un territorio aggiorna il grafico e la URL non viene alterata; Share copia il link della pagina corrente.
-- Periodo e ordinamento offrono solo opzioni supportate dai dati caricati.
-- Zoom ingrandisce il canvas; a zoom superiore al 100% il grafico scorre orizzontalmente e verticalmente. Centra vista ripristina zoom e scroll. Fullscreen usa la Fullscreen API.
-- Tooltip non sostituisce la tabella accessibile; i buchi non vengono collegati come se fossero osservazioni continue.
-- Gli stati di loading, errore e assenza di dati sono espliciti.
-
-## Primitive e blocchi
-
-Riutilizzare le primitive shadcn già installate: `ToggleGroup` o `Tabs` per lo switch (preferire `ToggleGroup` perché cambia un filtro della stessa pagina), `Select`, `Label`, `RadioGroup`, `ScrollArea`, `Separator`, `Skeleton`, `Alert` e `Button`. Riutilizzare `ChartContainer`, `ChartTooltipContent` e `ChartLegendContent` con Recharts. I block `chart-line-default` e `chart-line-interactive` sono riferimenti pertinenti; `dashboard-01` resta troppo ampio e duplicherebbe la shell esistente.
+I dati nazionali e NUTS 1 sono osservazioni Eurostat distinte; le due geografie
+non vengono aggregate o mescolate. Le revisioni Eurostat sono possibili e ogni
+file conserva URL, timestamp di retrieval e vintage della sorgente.
