@@ -8,7 +8,7 @@ import {
 } from '@phosphor-icons/react'
 import { Button } from '@/components/ui/button'
 
-type ChartFloatingToolbarProps = {
+export type ChartFloatingToolbarProps = {
   zoomPercent: number
   canZoomIn: boolean
   canZoomOut: boolean

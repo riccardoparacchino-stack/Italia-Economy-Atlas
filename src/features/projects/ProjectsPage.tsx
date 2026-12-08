@@ -1,4 +1,4 @@
-import { ArrowRight, ChartLineUp, ChartLine } from '@phosphor-icons/react'
+import { ArrowRight, Briefcase, ChartLine, ChartLineUp } from '@phosphor-icons/react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {
@@ -25,6 +25,33 @@ export function ProjectsPage() {
       </header>
 
       <section aria-label="Available projects" className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        <Card className="h-full">
+          <CardHeader>
+            <CardAction>
+              <Badge variant="secondary">Eurostat · NUTS 2</Badge>
+            </CardAction>
+            <div className="mb-1 flex size-10 items-center justify-center rounded-xl bg-muted text-foreground">
+              <Briefcase aria-hidden="true" className="size-5" />
+            </div>
+            <CardTitle>Opportunità e lavoro nelle regioni UE</CardTitle>
+            <CardDescription>
+              Esplora occupazione (15–64), disoccupazione (15–74), istruzione,
+              accesso digitale, popolazione e speranza di vita.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="text-sm text-muted-foreground">
+            256 regioni NUTS 2 · 6 indicatori annuali · 27 paesi UE
+          </CardContent>
+          <CardFooter className="mt-auto justify-end border-t">
+            <Button
+              render={<a href="#/projects/europe-regional-opportunity" />}
+              variant="default"
+            >
+              Esplora
+              <ArrowRight aria-hidden="true" />
+            </Button>
+          </CardFooter>
+        </Card>
         <Card className="h-full">
           <CardHeader>
             <CardAction>

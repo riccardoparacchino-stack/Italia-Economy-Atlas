@@ -19,6 +19,7 @@ The current UI structure is intentionally small:
 
 ```text
 src/
+  components/      shared domain-neutral compositions (ChartFloatingToolbar, ZoomableChartPanel, TerritoryPickerList)
   components/ui/   locally owned shadcn primitives
   features/        product screens and feature-specific compositions
     dashboard/
@@ -30,7 +31,7 @@ src/
 ```
 
 - `src/components/ui/` is the low-level primitive layer. It contains locally owned shadcn components and may be adapted as product needs require.
-- `src/components/` is the home for genuinely shared compositions that combine primitives and have no feature or domain ownership. There are no such compositions currently; do not add a placeholder or move feature UI there in anticipation.
+- `src/components/` is the home for genuinely shared compositions that combine primitives and have no feature or domain ownership. Currently it hosts `ChartFloatingToolbar.tsx`, `ZoomableChartPanel.tsx`, and `TerritoryPickerList.tsx`, shared across the multi-indicator Projects screens.
 - `src/features/<feature>/` owns product layouts, domain concepts, and business logic for that feature. Keep these components with the feature even when they use shared primitives.
 - Keep page layouts and blocks out of `src/components/ui/`. Add them only for a concrete product feature and place them with that feature.
 - Before creating a component, inspect existing components and compose them where that preserves behavior and appearance.

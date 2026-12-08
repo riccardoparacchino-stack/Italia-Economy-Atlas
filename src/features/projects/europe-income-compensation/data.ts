@@ -1,4 +1,4 @@
-import { isNormalizedDataset } from '@/data/model'
+import { loadNormalizedDataset } from '@/data/loader'
 import type {
   BenchmarkDatasets,
   GeographyMode,
@@ -13,37 +13,16 @@ const incomeDatasetId = 'household-disposable-income-per-capita-eurostat-europe'
 const rentsDatasetId = 'rent-hicp-index-eurostat-eu'
 const countryDisplayNames = new Intl.DisplayNames(['it'], { type: 'region' })
 
-function dataUrl(filename: string) {
-  return new URL(`data/${filename}`, document.baseURI).toString()
-}
-
-async function loadDataset(
-  filename: string,
-  expectedIndicatorId: string,
-  signal: AbortSignal,
-) {
-  const response = await fetch(dataUrl(filename), { signal })
-  if (!response.ok) {
-    throw new Error(`Caricamento di ${filename} non riuscito (HTTP ${response.status}).`)
-  }
-
-  const payload: unknown = await response.json()
-  if (!isNormalizedDataset(payload) || payload.indicator.id !== expectedIndicatorId) {
-    throw new Error(`Il file ${filename} non corrisponde al dataset atteso.`)
-  }
-  return payload
-}
-
 export async function loadBenchmarkDatasets(
   signal: AbortSignal,
 ): Promise<BenchmarkDatasets> {
   const [income, rents] = await Promise.all([
-    loadDataset(
+    loadNormalizedDataset(
       'household-disposable-income-per-capita-eurostat-europe.json',
       incomeDatasetId,
       signal,
     ),
-    loadDataset('rent-hicp-eurostat-eu.json', rentsDatasetId, signal),
+    loadNormalizedDataset('rent-hicp-eurostat-eu.json', rentsDatasetId, signal),
   ])
   return { income, rents }
 }

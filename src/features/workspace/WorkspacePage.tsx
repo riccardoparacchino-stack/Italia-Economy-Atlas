@@ -22,6 +22,11 @@ const EuropeIncomeCompensationProjectPage = lazy(() =>
     (module) => ({ default: module.EuropeIncomeCompensationProjectPage }),
   ),
 )
+const EuropeRegionalOpportunityProjectPage = lazy(() =>
+  import('@/features/projects/europe-regional-opportunity/EuropeRegionalOpportunityProjectPage').then(
+    (module) => ({ default: module.EuropeRegionalOpportunityProjectPage }),
+  ),
+)
 import {
   Sidebar,
   SidebarContent,
@@ -42,6 +47,7 @@ type WorkspacePageId =
   | 'projects'
   | 'gdp-comparison'
   | 'europe-income-compensation'
+  | 'europe-regional-opportunity'
 type NavigationPageId = 'dashboard' | 'projects'
 
 const pages: Array<{
@@ -72,11 +78,18 @@ function getCurrentPage(): WorkspacePageId {
   if (window.location.hash === '#/projects/europe-income-compensation') {
     return 'europe-income-compensation'
   }
+  if (window.location.hash === '#/projects/europe-regional-opportunity') {
+    return 'europe-regional-opportunity'
+  }
   return 'dashboard'
 }
 
 function isSecondLevelPage(page: WorkspacePageId) {
-  return page === 'gdp-comparison' || page === 'europe-income-compensation'
+  return (
+    page === 'gdp-comparison' ||
+    page === 'europe-income-compensation' ||
+    page === 'europe-regional-opportunity'
+  )
 }
 
 function getBreadcrumbItems(page: WorkspacePageId) {
@@ -92,6 +105,12 @@ function getBreadcrumbItems(page: WorkspacePageId) {
       { label: 'Reddito e affitti in Europa' },
     ]
   }
+  if (page === 'europe-regional-opportunity') {
+    return [
+      { label: 'Projects', href: '#/projects' },
+      { label: 'Opportunità e lavoro nelle regioni UE' },
+    ]
+  }
   return [{ label: page === 'dashboard' ? 'Dashboard' : 'Projects' }]
 }
 
@@ -103,7 +122,8 @@ function isNavigationPageActive(
     currentPage === navigationPage ||
     (navigationPage === 'projects' &&
       (currentPage === 'gdp-comparison' ||
-        currentPage === 'europe-income-compensation'))
+        currentPage === 'europe-income-compensation' ||
+        currentPage === 'europe-regional-opportunity'))
   )
 }
 
@@ -221,7 +241,9 @@ export function WorkspacePage() {
                 ? 'Projects'
                 : currentPage === 'gdp-comparison'
                   ? 'GDP comparison project'
-                  : 'European income and rent project'
+                  : currentPage === 'europe-income-compensation'
+                    ? 'European income and rent project'
+                    : 'European regional opportunity project'
           }
           className="flex min-h-0 flex-1 flex-col"
         >
@@ -233,6 +255,11 @@ export function WorkspacePage() {
           {currentPage === 'europe-income-compensation' ? (
             <Suspense fallback={<div className="p-6 text-sm text-muted-foreground">Caricamento progetto…</div>}>
               <EuropeIncomeCompensationProjectPage />
+            </Suspense>
+          ) : null}
+          {currentPage === 'europe-regional-opportunity' ? (
+            <Suspense fallback={<div className="p-6 text-sm text-muted-foreground">Caricamento progetto…</div>}>
+              <EuropeRegionalOpportunityProjectPage />
             </Suspense>
           ) : null}
         </main>
