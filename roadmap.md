@@ -149,6 +149,23 @@ household disposable income is per inhabitant, while ESA 2010 compensation per
 employee includes employer social contributions. Neither should be presented
 as net pay, an individual's gross salary, or a CCNL minimum.
 
+### Europe income and rent project — Data retrieval blocked
+
+- **Source decision:** Eurostat `nama_10r_2hhinc` for national net disposable
+  household income per inhabitant and `prc_hicp_aind` (`CP041`, annual HICP
+  actual rentals index, 2015=100) for rent-price change. Re-index income to a
+  common base before drawing both lines. The HICP is a national series; the
+  NUTS 1 view must remain income-only.
+- **Not completed:** no source files were downloaded or added. The official
+  Data Browser table loaded on 8 December 2026, but its JSON-stat export stayed
+  at “Initialising”. Shell DNS fails for Eurostat and unrelated public
+  domains; a request outside the restricted shell timed out, so this is not
+  evidence of a Eurostat outage.
+- **Next:** restore shell network access or run the official extraction from
+  a network-enabled environment; add normalized static JSON, verify country
+  and year coverage, then implement the Nazioni/Macroregioni switch and chart.
+  Do not transcribe table values manually.
+
 ### European macroregional dashboard — Implemented
 
 Dashboard consumes the two EU27 NUTS 1 benchmark files and displays a GISCO

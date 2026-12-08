@@ -214,6 +214,36 @@ not update `main` directly. Repository Actions settings must allow workflows
 to create pull requests. These datasets are not loaded by the UI and remain
 separate from GDP, ISTAT data, CCNL minima and personal salary calculations.
 
+#### Rent-price comparison — source decision and retrieval status
+
+For the planned Europe project comparing household income and rent-price
+change, use Eurostat as the primary source for both series:
+
+- Household income: `nama_10r_2hhinc`, annual net disposable household income
+  per inhabitant (`unit=EUR_HAB`, `direct=BAL`, `na_item=B6N`). Retrieve
+  country observations explicitly; do not aggregate NUTS 1 values to countries.
+- Rent prices: `prc_hicp_aind`, annual average HICP index for actual rentals
+  for housing (`coicop=CP041`, `unit=I15`, 2015=100). This is a price-change
+  index, not a rent level in euros. The official Data Browser table confirms
+  the CP041 selection and annual index series. [Dataset](https://ec.europa.eu/eurostat/databrowser/view/PRC_HICP_AIND__custom_10807933/default/table?lang=en) · [Eurostat HICP metadata](https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm)
+- Compare the two trends only after re-indexing nominal income to the same
+  common base year (100). Preserve source values and distinguish this trend
+  comparison from a measure of rent affordability.
+- The HICP source is national in this use. Do not copy country indices to
+  NUTS 1 areas; macroregion mode remains income-only unless a verified
+  regional rent-price series is selected separately.
+
+**Retrieval is unresolved.** On 8 December 2026 the in-app Eurostat Data
+Browser loaded the dataset table, but its JSON-stat export remained at
+“Initialising”. Shell access to `ec.europa.eu` fails DNS resolution for both
+Eurostat and unrelated public domains; a request outside the restricted shell
+timed out without response. This diagnoses the current execution path, not a
+confirmed Eurostat outage. No rent or national income files have been added.
+Next step: restore a working network route for the shell or run the official
+Eurostat refresh from a network-enabled environment, save normalized static
+JSON under `public/data/`, and verify exact country/year coverage before
+enabling the two-line national view. Do not hand-copy visible table cells.
+
 **Indicator:** GDP per capita (PIL pro capite)
 
 **Selected official dataflow:** `93_1227_DF_DCCN_TNA1_6`
