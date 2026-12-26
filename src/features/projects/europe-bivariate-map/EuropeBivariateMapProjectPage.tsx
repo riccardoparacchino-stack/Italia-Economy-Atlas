@@ -319,10 +319,6 @@ export function EuropeBivariateMapProjectPage() {
     series: [
       {
         type: 'scatter',
-        symbolSize: (val: number[], params: { data?: { territoryId?: string } }) => {
-          void val
-          return params.data?.territoryId === selectedTerritoryId ? 13 : 8
-        },
         data: analysis.rows.flatMap((row) => {
           if (
             row.income === undefined ||
@@ -337,6 +333,7 @@ export function EuropeBivariateMapProjectPage() {
             {
               value: [row.income, row.compensation],
               territoryId: row.territory.id,
+              symbolSize: isSelected ? 13 : 8,
               itemStyle: {
                 color: palette[row.cellIndex],
                 opacity: dimmed && !isSelected ? 0.16 : 0.92,

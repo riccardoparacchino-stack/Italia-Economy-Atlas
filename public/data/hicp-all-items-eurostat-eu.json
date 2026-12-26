@@ -1,0 +1,5008 @@
+{
+  "indicator": {
+    "id": "hicp-all-items-index-eurostat-eu",
+    "name": "All-items HICP annual average index (Eurostat)",
+    "description": "Annual harmonized index of consumer prices (all items, COICOP CP00), used to measure cumulative consumer inflation across EU27 countries.",
+    "unit": "index (2015=100)",
+    "source": "Eurostat",
+    "nativeFrequency": "annual"
+  },
+  "territories": [
+    {
+      "id": "AT",
+      "name": "Austria",
+      "level": "country"
+    },
+    {
+      "id": "BE",
+      "name": "Belgium",
+      "level": "country"
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "level": "country"
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "level": "country"
+    },
+    {
+      "id": "CZ",
+      "name": "Czechia",
+      "level": "country"
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "level": "country"
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "level": "country"
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "level": "country"
+    },
+    {
+      "id": "EL",
+      "name": "Greece",
+      "level": "country"
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "level": "country"
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "level": "country"
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "level": "country"
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "level": "country"
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "level": "country"
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "level": "country"
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "level": "country"
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "level": "country"
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "level": "country"
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "level": "country"
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "level": "country"
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "level": "country"
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "level": "country"
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "level": "country"
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "level": "country"
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "level": "country"
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "level": "country"
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "level": "country"
+    }
+  ],
+  "metadata": {
+    "source": "Eurostat Statistics API, dataset prc_hicp_aind",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?freq=A&unit=INX_A_AVG&coicop=CP00&geo=AT&geo=BE&geo=BG&geo=CY&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=FR&geo=HR&geo=HU&geo=IE&geo=IT&geo=LT&geo=LU&geo=LV&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SE&geo=SI&geo=SK&lang=en",
+    "retrievedAt": "2026-12-26T15:21:32.854Z",
+    "sourceVersion": "2026-02-06T23:00:00+0100",
+    "edition": "HICP annual average index",
+    "methodologicalNotes": [
+      "Eurostat dataset prc_hicp_aind; source data updated 2026-02-06T23:00:00+0100.",
+      "Exact API selections: freq=A, unit=INX_A_AVG, coicop=CP00.",
+      "Selection: annual average index for COICOP CP00 (All-items HICP), unit INX_A_AVG.",
+      "The refresh verifies that each EU27 country has a 2015 index equal to 100.",
+      "Eurostat revisions are possible; the API does not provide an edition selector or historical snapshot facility.",
+      "EU countries: 27 territories, observations 1996–2025; 27/27 in 2025; latest common-complete year 2025.",
+      "The latest complete year is 2025.",
+      "Only numeric source observations are included. Missing observations remain absent and are never replaced with zero."
+    ]
+  },
+  "observations": [
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "1996",
+      "value": 71.77
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "1997",
+      "value": 72.61
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "1998",
+      "value": 73.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "1999",
+      "value": 73.58
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2000",
+      "value": 75.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2001",
+      "value": 76.74
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2002",
+      "value": 78.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2003",
+      "value": 79.05
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2004",
+      "value": 80.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2005",
+      "value": 82.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2006",
+      "value": 83.69
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2007",
+      "value": 85.53
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2008",
+      "value": 88.29
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2009",
+      "value": 88.64
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2010",
+      "value": 90.14
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2011",
+      "value": 93.35
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2012",
+      "value": 95.75
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2013",
+      "value": 97.77
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2014",
+      "value": 99.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2016",
+      "value": 100.97
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2017",
+      "value": 103.22
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2018",
+      "value": 105.41
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2019",
+      "value": 106.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2020",
+      "value": 108.47
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2021",
+      "value": 111.46
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2022",
+      "value": 121.07
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2023",
+      "value": 130.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2024",
+      "value": 134.21
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "AT",
+      "period": "2025",
+      "value": 139.01
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "1996",
+      "value": 70.48
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "1997",
+      "value": 71.54
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "1998",
+      "value": 72.18
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "1999",
+      "value": 73
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2000",
+      "value": 74.96
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2001",
+      "value": 76.78
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2002",
+      "value": 77.97
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2003",
+      "value": 79.16
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2004",
+      "value": 80.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2005",
+      "value": 82.67
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2006",
+      "value": 84.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2007",
+      "value": 86.13
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2008",
+      "value": 90
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2009",
+      "value": 89.99
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2010",
+      "value": 92.09
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2011",
+      "value": 95.18
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2012",
+      "value": 97.68
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2013",
+      "value": 98.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2014",
+      "value": 99.38
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2016",
+      "value": 101.77
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2017",
+      "value": 104.03
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2018",
+      "value": 106.44
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2019",
+      "value": 107.77
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2020",
+      "value": 108.23
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2021",
+      "value": 111.71
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2022",
+      "value": 123.26
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2023",
+      "value": 126.07
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2024",
+      "value": 131.52
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BE",
+      "period": "2025",
+      "value": 135.49
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "1997",
+      "value": 40.27
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "1998",
+      "value": 47.79
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "1999",
+      "value": 49.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2000",
+      "value": 54.08
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2001",
+      "value": 58.06
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2002",
+      "value": 61.44
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2003",
+      "value": 62.88
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2004",
+      "value": 66.75
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2005",
+      "value": 70.78
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2006",
+      "value": 76.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2007",
+      "value": 81.78
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2008",
+      "value": 91.55
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2009",
+      "value": 93.81
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2010",
+      "value": 96.66
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2011",
+      "value": 99.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2012",
+      "value": 102.33
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2013",
+      "value": 102.72
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2014",
+      "value": 101.08
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2016",
+      "value": 98.68
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2017",
+      "value": 99.85
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2018",
+      "value": 102.48
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2019",
+      "value": 104.99
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2020",
+      "value": 106.27
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2021",
+      "value": 109.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2022",
+      "value": 123.52
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2023",
+      "value": 134.15
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2024",
+      "value": 137.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "BG",
+      "period": "2025",
+      "value": 142.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "1996",
+      "value": 66.81
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "1997",
+      "value": 69.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "1998",
+      "value": 70.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "1999",
+      "value": 71.44
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2000",
+      "value": 74.91
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2001",
+      "value": 76.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2002",
+      "value": 78.53
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2003",
+      "value": 81.65
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2004",
+      "value": 83.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2005",
+      "value": 84.88
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2006",
+      "value": 86.79
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2007",
+      "value": 88.67
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2008",
+      "value": 92.55
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2009",
+      "value": 92.71
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2010",
+      "value": 95.09
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2011",
+      "value": 98.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2012",
+      "value": 101.45
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2013",
+      "value": 101.84
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2014",
+      "value": 101.57
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2016",
+      "value": 98.78
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2017",
+      "value": 99.45
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2018",
+      "value": 100.23
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2019",
+      "value": 100.78
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2020",
+      "value": 99.67
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2021",
+      "value": 101.92
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2022",
+      "value": 110.17
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2023",
+      "value": 114.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2024",
+      "value": 117.09
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CY",
+      "period": "2025",
+      "value": 118.06
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "1996",
+      "value": 58.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "1997",
+      "value": 63.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "1998",
+      "value": 69.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "1999",
+      "value": 71
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2000",
+      "value": 73.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2001",
+      "value": 77.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2002",
+      "value": 78.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2003",
+      "value": 78.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2004",
+      "value": 80.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2005",
+      "value": 81.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2006",
+      "value": 83.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2007",
+      "value": 85.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2008",
+      "value": 91
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2009",
+      "value": 91.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2010",
+      "value": 92.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2011",
+      "value": 94.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2012",
+      "value": 98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2013",
+      "value": 99.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2014",
+      "value": 99.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2016",
+      "value": 100.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2017",
+      "value": 103.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2018",
+      "value": 105.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2019",
+      "value": 107.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2020",
+      "value": 111.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2021",
+      "value": 115.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2022",
+      "value": 132.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2023",
+      "value": 147.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2024",
+      "value": 151.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "CZ",
+      "period": "2025",
+      "value": 155.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "1996",
+      "value": 75.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "1997",
+      "value": 76.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "1998",
+      "value": 77.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "1999",
+      "value": 77.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2000",
+      "value": 78.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2001",
+      "value": 80.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2002",
+      "value": 81.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2003",
+      "value": 82.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2004",
+      "value": 83.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2005",
+      "value": 85.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2006",
+      "value": 87
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2007",
+      "value": 89
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2008",
+      "value": 91.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2009",
+      "value": 91.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2010",
+      "value": 92.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2011",
+      "value": 95
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2012",
+      "value": 97
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2013",
+      "value": 98.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2014",
+      "value": 99.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2016",
+      "value": 100.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2017",
+      "value": 102.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2018",
+      "value": 104
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2019",
+      "value": 105.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2020",
+      "value": 105.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2021",
+      "value": 109.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2022",
+      "value": 118.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2023",
+      "value": 125.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2024",
+      "value": 129
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DE",
+      "period": "2025",
+      "value": 131.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "1996",
+      "value": 71.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "1997",
+      "value": 73
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "1998",
+      "value": 73.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "1999",
+      "value": 75.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2000",
+      "value": 77.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2001",
+      "value": 79.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2002",
+      "value": 81.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2003",
+      "value": 82.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2004",
+      "value": 83.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2005",
+      "value": 85
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2006",
+      "value": 86.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2007",
+      "value": 88
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2008",
+      "value": 91.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2009",
+      "value": 92.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2010",
+      "value": 94.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2011",
+      "value": 96.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2012",
+      "value": 98.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2013",
+      "value": 99.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2014",
+      "value": 99.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2016",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2017",
+      "value": 101.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2018",
+      "value": 101.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2019",
+      "value": 102.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2020",
+      "value": 102.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2021",
+      "value": 104.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2022",
+      "value": 113.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2023",
+      "value": 117.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2024",
+      "value": 119.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "DK",
+      "period": "2025",
+      "value": 121.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "1996",
+      "value": 45.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "1997",
+      "value": 49.95
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "1998",
+      "value": 54.34
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "1999",
+      "value": 56.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2000",
+      "value": 58.22
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2001",
+      "value": 61.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2002",
+      "value": 63.71
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2003",
+      "value": 64.59
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2004",
+      "value": 66.55
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2005",
+      "value": 69.29
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2006",
+      "value": 72.37
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2007",
+      "value": 77.25
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2008",
+      "value": 85.45
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2009",
+      "value": 85.62
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2010",
+      "value": 87.96
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2011",
+      "value": 92.43
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2012",
+      "value": 96.33
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2013",
+      "value": 99.46
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2014",
+      "value": 99.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2016",
+      "value": 100.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2017",
+      "value": 104.48
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2018",
+      "value": 108.05
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2019",
+      "value": 110.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2020",
+      "value": 109.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2021",
+      "value": 114.72
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2022",
+      "value": 137.03
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2023",
+      "value": 149.52
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2024",
+      "value": 155.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EE",
+      "period": "2025",
+      "value": 162.57
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "1996",
+      "value": 61.31
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "1997",
+      "value": 64.64
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "1998",
+      "value": 67.56
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "1999",
+      "value": 69.01
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2000",
+      "value": 71.01
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2001",
+      "value": 73.59
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2002",
+      "value": 76.48
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2003",
+      "value": 79.12
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2004",
+      "value": 81.51
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2005",
+      "value": 84.35
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2006",
+      "value": 87.14
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2007",
+      "value": 89.75
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2008",
+      "value": 93.55
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2009",
+      "value": 94.81
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2010",
+      "value": 99.27
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2011",
+      "value": 102.36
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2012",
+      "value": 103.42
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2013",
+      "value": 102.54
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2014",
+      "value": 101.11
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2016",
+      "value": 100.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2017",
+      "value": 101.15
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2018",
+      "value": 101.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2019",
+      "value": 102.46
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2020",
+      "value": 101.17
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2021",
+      "value": 101.75
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2022",
+      "value": 111.21
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2023",
+      "value": 115.84
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2024",
+      "value": 119.31
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "EL",
+      "period": "2025",
+      "value": 122.75
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "1996",
+      "value": 64.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "1997",
+      "value": 66.15
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "1998",
+      "value": 67.31
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "1999",
+      "value": 68.82
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2000",
+      "value": 71.22
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2001",
+      "value": 73.23
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2002",
+      "value": 75.86
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2003",
+      "value": 78.21
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2004",
+      "value": 80.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2005",
+      "value": 83.33
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2006",
+      "value": 86.29
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2007",
+      "value": 88.75
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2008",
+      "value": 92.41
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2009",
+      "value": 92.19
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2010",
+      "value": 94.08
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2011",
+      "value": 96.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2012",
+      "value": 99.31
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2013",
+      "value": 100.83
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2014",
+      "value": 100.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2016",
+      "value": 99.66
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2017",
+      "value": 101.69
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2018",
+      "value": 103.46
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2019",
+      "value": 104.26
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2020",
+      "value": 103.91
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2021",
+      "value": 107.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2022",
+      "value": 115.95
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2023",
+      "value": 119.89
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2024",
+      "value": 123.33
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "ES",
+      "period": "2025",
+      "value": 126.65
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "1996",
+      "value": 71.77
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "1997",
+      "value": 72.64
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "1998",
+      "value": 73.62
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "1999",
+      "value": 74.59
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2000",
+      "value": 76.79
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2001",
+      "value": 78.84
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2002",
+      "value": 80.42
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2003",
+      "value": 81.46
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2004",
+      "value": 81.58
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2005",
+      "value": 82.21
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2006",
+      "value": 83.26
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2007",
+      "value": 84.57
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2008",
+      "value": 87.89
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2009",
+      "value": 89.32
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2010",
+      "value": 90.83
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2011",
+      "value": 93.85
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2012",
+      "value": 96.81
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2013",
+      "value": 98.96
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2014",
+      "value": 100.16
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2016",
+      "value": 100.39
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2017",
+      "value": 101.23
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2018",
+      "value": 102.42
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2019",
+      "value": 103.58
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2020",
+      "value": 103.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2021",
+      "value": 106.12
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2022",
+      "value": 113.74
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2023",
+      "value": 118.67
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2024",
+      "value": 119.83
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FI",
+      "period": "2025",
+      "value": 122.01
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "1996",
+      "value": 74.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "1997",
+      "value": 75.88
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "1998",
+      "value": 76.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "1999",
+      "value": 76.83
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2000",
+      "value": 78.23
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2001",
+      "value": 79.62
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2002",
+      "value": 81.16
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2003",
+      "value": 82.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2004",
+      "value": 84.86
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2005",
+      "value": 86.47
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2006",
+      "value": 88.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2007",
+      "value": 89.52
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2008",
+      "value": 92.34
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2009",
+      "value": 92.44
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2010",
+      "value": 94.05
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2011",
+      "value": 96.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2012",
+      "value": 98.33
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2013",
+      "value": 99.31
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2014",
+      "value": 99.91
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2016",
+      "value": 100.31
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2017",
+      "value": 101.47
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2018",
+      "value": 103.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2019",
+      "value": 104.95
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2020",
+      "value": 105.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2021",
+      "value": 107.68
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2022",
+      "value": 114.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2023",
+      "value": 120.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2024",
+      "value": 123.29
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "FR",
+      "period": "2025",
+      "value": 124.43
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "1998",
+      "value": 63.97
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "1999",
+      "value": 66.37
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2000",
+      "value": 69.32
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2001",
+      "value": 72.28
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2002",
+      "value": 74.11
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2003",
+      "value": 75.88
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2004",
+      "value": 77.51
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2005",
+      "value": 79.83
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2006",
+      "value": 82.46
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2007",
+      "value": 84.65
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2008",
+      "value": 89.56
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2009",
+      "value": 91.56
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2010",
+      "value": 92.55
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2011",
+      "value": 94.59
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2012",
+      "value": 97.76
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2013",
+      "value": 100.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2014",
+      "value": 100.26
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2016",
+      "value": 99.37
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2017",
+      "value": 100.67
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2018",
+      "value": 102.23
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2019",
+      "value": 103.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2020",
+      "value": 103.06
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2021",
+      "value": 105.82
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2022",
+      "value": 117.11
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2023",
+      "value": 126.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2024",
+      "value": 132.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HR",
+      "period": "2025",
+      "value": 137.82
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "1996",
+      "value": 31.76
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "1997",
+      "value": 37.62
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "1998",
+      "value": 42.97
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "1999",
+      "value": 47.25
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2000",
+      "value": 51.95
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2001",
+      "value": 56.67
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2002",
+      "value": 59.64
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2003",
+      "value": 62.43
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2004",
+      "value": 66.66
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2005",
+      "value": 68.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2006",
+      "value": 71.76
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2007",
+      "value": 77.45
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2008",
+      "value": 82.12
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2009",
+      "value": 85.43
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2010",
+      "value": 89.47
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2011",
+      "value": 92.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2012",
+      "value": 98.24
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2013",
+      "value": 99.92
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2014",
+      "value": 99.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2016",
+      "value": 100.45
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2017",
+      "value": 102.84
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2018",
+      "value": 105.84
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2019",
+      "value": 109.46
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2020",
+      "value": 113.15
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2021",
+      "value": 119.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2022",
+      "value": 137.22
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2023",
+      "value": 160.59
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2024",
+      "value": 166.56
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "HU",
+      "period": "2025",
+      "value": 173.96
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "1996",
+      "value": 69.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "1997",
+      "value": 70
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "1998",
+      "value": 71.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "1999",
+      "value": 73.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2000",
+      "value": 77.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2001",
+      "value": 80.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2002",
+      "value": 84
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2003",
+      "value": 87.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2004",
+      "value": 89.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2005",
+      "value": 91.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2006",
+      "value": 93.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2007",
+      "value": 96.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2008",
+      "value": 99.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2009",
+      "value": 97.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2010",
+      "value": 96.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2011",
+      "value": 97.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2012",
+      "value": 99.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2013",
+      "value": 99.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2014",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2016",
+      "value": 99.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2017",
+      "value": 100.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2018",
+      "value": 100.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2019",
+      "value": 101.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2020",
+      "value": 101.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2021",
+      "value": 103.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2022",
+      "value": 112
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2023",
+      "value": 117.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2024",
+      "value": 119.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IE",
+      "period": "2025",
+      "value": 121.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "1996",
+      "value": 68.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "1997",
+      "value": 69.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "1998",
+      "value": 71.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "1999",
+      "value": 72.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2000",
+      "value": 74.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2001",
+      "value": 75.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2002",
+      "value": 77.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2003",
+      "value": 80.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2004",
+      "value": 81.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2005",
+      "value": 83.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2006",
+      "value": 85.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2007",
+      "value": 87.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2008",
+      "value": 90.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2009",
+      "value": 91.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2010",
+      "value": 92.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2011",
+      "value": 95.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2012",
+      "value": 98.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2013",
+      "value": 99.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2014",
+      "value": 99.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2016",
+      "value": 99.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2017",
+      "value": 101.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2018",
+      "value": 102.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2019",
+      "value": 103.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2020",
+      "value": 103
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2021",
+      "value": 105
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2022",
+      "value": 114.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2023",
+      "value": 120.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2024",
+      "value": 122.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "IT",
+      "period": "2025",
+      "value": 124.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "1996",
+      "value": 57.61
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "1997",
+      "value": 63.56
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "1998",
+      "value": 66.97
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "1999",
+      "value": 67.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2000",
+      "value": 68.68
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2001",
+      "value": 69.74
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2002",
+      "value": 69.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2003",
+      "value": 69.22
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2004",
+      "value": 70.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2005",
+      "value": 71.89
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2006",
+      "value": 74.59
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2007",
+      "value": 78.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2008",
+      "value": 87.69
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2009",
+      "value": 91.34
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2010",
+      "value": 92.43
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2011",
+      "value": 96.24
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2012",
+      "value": 99.28
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2013",
+      "value": 100.44
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2014",
+      "value": 100.68
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2016",
+      "value": 100.68
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2017",
+      "value": 104.42
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2018",
+      "value": 107.07
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2019",
+      "value": 109.47
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2020",
+      "value": 110.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2021",
+      "value": 115.75
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2022",
+      "value": 137.57
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2023",
+      "value": 149.52
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2024",
+      "value": 150.79
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LT",
+      "period": "2025",
+      "value": 155.99
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "1996",
+      "value": 65.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "1997",
+      "value": 66.54
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "1998",
+      "value": 67.18
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "1999",
+      "value": 67.87
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2000",
+      "value": 70.43
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2001",
+      "value": 72.12
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2002",
+      "value": 73.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2003",
+      "value": 75.47
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2004",
+      "value": 77.91
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2005",
+      "value": 80.85
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2006",
+      "value": 83.24
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2007",
+      "value": 85.45
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2008",
+      "value": 88.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2009",
+      "value": 88.95
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2010",
+      "value": 91.44
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2011",
+      "value": 94.85
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2012",
+      "value": 97.59
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2013",
+      "value": 99.25
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2014",
+      "value": 99.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2016",
+      "value": 100.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2017",
+      "value": 102.15
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2018",
+      "value": 104.21
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2019",
+      "value": 105.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2020",
+      "value": 105.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2021",
+      "value": 109.61
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2022",
+      "value": 118.55
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2023",
+      "value": 122.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2024",
+      "value": 124.77
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LU",
+      "period": "2025",
+      "value": 127.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "1996",
+      "value": 46.72
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "1997",
+      "value": 50.49
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "1998",
+      "value": 52.66
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "1999",
+      "value": 53.77
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2000",
+      "value": 55.18
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2001",
+      "value": 56.58
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2002",
+      "value": 57.69
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2003",
+      "value": 59.39
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2004",
+      "value": 63.06
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2005",
+      "value": 67.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2006",
+      "value": 71.83
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2007",
+      "value": 79.08
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2008",
+      "value": 91.14
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2009",
+      "value": 94.11
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2010",
+      "value": 92.96
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2011",
+      "value": 96.88
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2012",
+      "value": 99.09
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2013",
+      "value": 99.11
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2014",
+      "value": 99.79
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2016",
+      "value": 100.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2017",
+      "value": 103
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2018",
+      "value": 105.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2019",
+      "value": 108.53
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2020",
+      "value": 108.62
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2021",
+      "value": 112.14
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2022",
+      "value": 131.47
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2023",
+      "value": 143.38
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2024",
+      "value": 145.32
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "LV",
+      "period": "2025",
+      "value": 150.85
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "1996",
+      "value": 63.69
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "1997",
+      "value": 66.19
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "1998",
+      "value": 68.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "1999",
+      "value": 70.21
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2000",
+      "value": 72.34
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2001",
+      "value": 74.16
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2002",
+      "value": 76.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2003",
+      "value": 77.56
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2004",
+      "value": 79.68
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2005",
+      "value": 81.69
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2006",
+      "value": 83.79
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2007",
+      "value": 84.38
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2008",
+      "value": 88.33
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2009",
+      "value": 89.95
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2010",
+      "value": 91.79
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2011",
+      "value": 94.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2012",
+      "value": 97.13
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2013",
+      "value": 98.08
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2014",
+      "value": 98.84
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2016",
+      "value": 100.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2017",
+      "value": 102.18
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2018",
+      "value": 103.95
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2019",
+      "value": 105.54
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2020",
+      "value": 106.37
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2021",
+      "value": 107.12
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2022",
+      "value": 113.69
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2023",
+      "value": 120.01
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2024",
+      "value": 122.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "MT",
+      "period": "2025",
+      "value": 125.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "1996",
+      "value": 68.83
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "1997",
+      "value": 70.11
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "1998",
+      "value": 71.36
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "1999",
+      "value": 72.81
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2000",
+      "value": 74.51
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2001",
+      "value": 78.32
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2002",
+      "value": 81.35
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2003",
+      "value": 83.16
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2004",
+      "value": 84.32
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2005",
+      "value": 85.57
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2006",
+      "value": 86.99
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2007",
+      "value": 88.36
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2008",
+      "value": 90.32
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2009",
+      "value": 91.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2010",
+      "value": 92.05
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2011",
+      "value": 94.32
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2012",
+      "value": 96.99
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2013",
+      "value": 99.47
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2014",
+      "value": 99.79
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2016",
+      "value": 100.11
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2017",
+      "value": 101.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2018",
+      "value": 103.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2019",
+      "value": 105.78
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2020",
+      "value": 106.96
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2021",
+      "value": 109.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2022",
+      "value": 122.78
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2023",
+      "value": 127.81
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2024",
+      "value": 131.92
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "NL",
+      "period": "2025",
+      "value": 135.86
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "1996",
+      "value": 46.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "1997",
+      "value": 53.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "1998",
+      "value": 59.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "1999",
+      "value": 63.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2000",
+      "value": 70
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2001",
+      "value": 73.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2002",
+      "value": 75.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2003",
+      "value": 75.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2004",
+      "value": 78.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2005",
+      "value": 80.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2006",
+      "value": 81.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2007",
+      "value": 83.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2008",
+      "value": 86.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2009",
+      "value": 90.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2010",
+      "value": 92.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2011",
+      "value": 96.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2012",
+      "value": 99.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2013",
+      "value": 100.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2014",
+      "value": 100.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2016",
+      "value": 99.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2017",
+      "value": 101.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2018",
+      "value": 102.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2019",
+      "value": 104.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2020",
+      "value": 108.6
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2021",
+      "value": 114.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2022",
+      "value": 129.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2023",
+      "value": 143.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2024",
+      "value": 148.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PL",
+      "period": "2025",
+      "value": 153.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "1996",
+      "value": 66.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "1997",
+      "value": 68.16
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "1998",
+      "value": 69.67
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "1999",
+      "value": 71.18
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2000",
+      "value": 73.18
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2001",
+      "value": 76.41
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2002",
+      "value": 79.24
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2003",
+      "value": 81.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2004",
+      "value": 83.85
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2005",
+      "value": 85.64
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2006",
+      "value": 88.25
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2007",
+      "value": 90.39
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2008",
+      "value": 92.78
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2009",
+      "value": 91.95
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2010",
+      "value": 93.22
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2011",
+      "value": 96.54
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2012",
+      "value": 99.22
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2013",
+      "value": 99.65
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2014",
+      "value": 99.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2016",
+      "value": 100.64
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2017",
+      "value": 102.2
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2018",
+      "value": 103.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2019",
+      "value": 103.71
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2020",
+      "value": 103.58
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2021",
+      "value": 104.55
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2022",
+      "value": 113.03
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2023",
+      "value": 118.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2024",
+      "value": 122.15
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "PT",
+      "period": "2025",
+      "value": 124.83
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "1996",
+      "value": 3.25
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "1997",
+      "value": 8.29
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "1998",
+      "value": 13.19
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "1999",
+      "value": 19.23
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2000",
+      "value": 28.01
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2001",
+      "value": 37.66
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2002",
+      "value": 46.14
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2003",
+      "value": 53.18
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2004",
+      "value": 59.51
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2005",
+      "value": 64.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2006",
+      "value": 69.19
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2007",
+      "value": 72.58
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2008",
+      "value": 78.33
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2009",
+      "value": 82.7
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2010",
+      "value": 87.73
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2011",
+      "value": 92.84
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2012",
+      "value": 95.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2013",
+      "value": 99.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2014",
+      "value": 100.41
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2016",
+      "value": 98.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2017",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2018",
+      "value": 104.08
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2019",
+      "value": 108.15
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2020",
+      "value": 110.67
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2021",
+      "value": 115.21
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2022",
+      "value": 129.06
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2023",
+      "value": 141.64
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2024",
+      "value": 149.91
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "RO",
+      "period": "2025",
+      "value": 160.06
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "1996",
+      "value": 76.16
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "1997",
+      "value": 77.54
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "1998",
+      "value": 78.32
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "1999",
+      "value": 78.76
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2000",
+      "value": 79.78
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2001",
+      "value": 81.92
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2002",
+      "value": 83.51
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2003",
+      "value": 85.44
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2004",
+      "value": 86.32
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2005",
+      "value": 87.03
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2006",
+      "value": 88.34
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2007",
+      "value": 89.82
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2008",
+      "value": 92.83
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2009",
+      "value": 94.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2010",
+      "value": 96.43
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2011",
+      "value": 97.75
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2012",
+      "value": 98.66
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2013",
+      "value": 99.1
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2014",
+      "value": 99.3
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2016",
+      "value": 101.14
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2017",
+      "value": 103.02
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2018",
+      "value": 105.12
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2019",
+      "value": 106.93
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2020",
+      "value": 107.63
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2021",
+      "value": 110.49
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2022",
+      "value": 119.39
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2023",
+      "value": 126.44
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2024",
+      "value": 128.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SE",
+      "period": "2025",
+      "value": 132.35
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "1996",
+      "value": 45.86
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "1997",
+      "value": 49.68
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "1998",
+      "value": 53.61
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "1999",
+      "value": 56.89
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2000",
+      "value": 61.98
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2001",
+      "value": 67.33
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2002",
+      "value": 72.37
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2003",
+      "value": 76.46
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2004",
+      "value": 79.26
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2005",
+      "value": 81.19
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2006",
+      "value": 83.25
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2007",
+      "value": 86.42
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2008",
+      "value": 91.19
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2009",
+      "value": 91.97
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2010",
+      "value": 93.86
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2011",
+      "value": 95.81
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2012",
+      "value": 98.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2013",
+      "value": 100.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2014",
+      "value": 100.77
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2016",
+      "value": 99.85
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2017",
+      "value": 101.4
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2018",
+      "value": 103.36
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2019",
+      "value": 105.11
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2020",
+      "value": 104.82
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2021",
+      "value": 106.97
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2022",
+      "value": 116.94
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2023",
+      "value": 125.38
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2024",
+      "value": 127.87
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SI",
+      "period": "2025",
+      "value": 131.04
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "1996",
+      "value": 43.89
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "1997",
+      "value": 46.53
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "1998",
+      "value": 49.64
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "1999",
+      "value": 54.82
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2000",
+      "value": 61.5
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2001",
+      "value": 65.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2002",
+      "value": 68.21
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2003",
+      "value": 73.96
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2004",
+      "value": 79.49
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2005",
+      "value": 81.71
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2006",
+      "value": 85.19
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2007",
+      "value": 86.8
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2008",
+      "value": 90.22
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2009",
+      "value": 91.05
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2010",
+      "value": 91.69
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2011",
+      "value": 95.43
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2012",
+      "value": 99
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2013",
+      "value": 100.45
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2014",
+      "value": 100.35
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2015",
+      "value": 100
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2016",
+      "value": 99.52
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2017",
+      "value": 100.9
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2018",
+      "value": 103.46
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2019",
+      "value": 106.33
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2020",
+      "value": 108.47
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2021",
+      "value": 111.53
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2022",
+      "value": 125.05
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2023",
+      "value": 138.79
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2024",
+      "value": 143.17
+    },
+    {
+      "indicatorId": "hicp-all-items-index-eurostat-eu",
+      "territoryId": "SK",
+      "period": "2025",
+      "value": 149.23
+    }
+  ]
+}

@@ -37,6 +37,11 @@ const EuropeBivariateMapProjectPage = lazy(() =>
     (module) => ({ default: module.EuropeBivariateMapProjectPage }),
   ),
 )
+const SalaryPurchasingPowerProjectPage = lazy(() =>
+  import('@/features/projects/salary-purchasing-power/SalaryPurchasingPowerProjectPage').then(
+    (module) => ({ default: module.SalaryPurchasingPowerProjectPage }),
+  ),
+)
 const UiComponentsPage = lazy(() =>
   import('@/features/documents/UiComponentsPage').then((module) => ({
     default: module.UiComponentsPage,
@@ -64,6 +69,7 @@ type WorkspacePageId =
   | 'europe-income-compensation'
   | 'europe-regional-opportunity'
   | 'europe-bivariate-map'
+  | 'salary-purchasing-power'
   | 'documents-ui-components'
 type NavigationPageId = 'dashboard' | 'projects'
 
@@ -110,6 +116,9 @@ function getCurrentPage(): WorkspacePageId {
   if (window.location.hash === '#/projects/europe-bivariate-map') {
     return 'europe-bivariate-map'
   }
+  if (window.location.hash === '#/projects/salary-purchasing-power') {
+    return 'salary-purchasing-power'
+  }
   if (window.location.hash === '#/documents/ui-components') {
     return 'documents-ui-components'
   }
@@ -121,7 +130,8 @@ function isSecondLevelPage(page: WorkspacePageId) {
     page === 'gdp-comparison' ||
     page === 'europe-income-compensation' ||
     page === 'europe-regional-opportunity' ||
-    page === 'europe-bivariate-map'
+    page === 'europe-bivariate-map' ||
+    page === 'salary-purchasing-power'
   )
 }
 
@@ -152,6 +162,12 @@ function getBreadcrumbItems(
       { label: 'Mappa bivariata NUTS 1' },
     ]
   }
+  if (page === 'salary-purchasing-power') {
+    return [
+      { label: 'Projects', href: '#/projects' },
+      { label: 'Potere d’acquisto dello stipendio' },
+    ]
+  }
   if (page === 'documents-ui-components') {
     return [{ label: 'Documents' }, { label: 'Componenti UI' }]
   }
@@ -168,7 +184,8 @@ function isNavigationPageActive(
       (currentPage === 'gdp-comparison' ||
         currentPage === 'europe-income-compensation' ||
         currentPage === 'europe-regional-opportunity' ||
-        currentPage === 'europe-bivariate-map'))
+        currentPage === 'europe-bivariate-map' ||
+        currentPage === 'salary-purchasing-power'))
   )
 }
 
@@ -329,7 +346,9 @@ export function WorkspacePage() {
                       ? 'European regional opportunity project'
                       : currentPage === 'europe-bivariate-map'
                         ? 'European bivariate map project'
-                        : 'UI components gallery'
+                        : currentPage === 'salary-purchasing-power'
+                          ? 'Salary purchasing power project'
+                          : 'UI components gallery'
           }
           className="flex min-h-0 flex-1 flex-col"
         >
@@ -351,6 +370,11 @@ export function WorkspacePage() {
           {currentPage === 'europe-bivariate-map' ? (
             <Suspense fallback={<div className="p-6 text-sm text-muted-foreground">Caricamento mappa bivariata…</div>}>
               <EuropeBivariateMapProjectPage />
+            </Suspense>
+          ) : null}
+          {currentPage === 'salary-purchasing-power' ? (
+            <Suspense fallback={<div className="p-6 text-sm text-muted-foreground">Caricamento calcolatore…</div>}>
+              <SalaryPurchasingPowerProjectPage />
             </Suspense>
           ) : null}
           {currentPage === 'documents-ui-components' ? (

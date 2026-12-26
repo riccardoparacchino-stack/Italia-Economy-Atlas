@@ -1,4 +1,4 @@
-import { ArrowRight, Briefcase, ChartLine, ChartLineUp, MapTrifold } from '@phosphor-icons/react'
+import { ArrowRight, Briefcase, ChartLine, ChartLineUp, Clock, CurrencyEur, MapTrifold } from '@phosphor-icons/react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {
@@ -25,6 +25,60 @@ export function ProjectsPage() {
       </header>
 
       <section aria-label="Available projects" className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        <Card className="h-full">
+          <CardHeader>
+            <CardAction>
+              <Badge variant="secondary">Torino · mobilità urbana</Badge>
+            </CardAction>
+            <div className="mb-1 flex size-10 items-center justify-center rounded-xl bg-muted text-foreground">
+              <Clock aria-hidden="true" className="size-5" />
+            </div>
+            <CardTitle>Torino in 20 minuti</CardTitle>
+            <CardDescription>
+              Scopri come cambia l’area raggiungibile a piedi, in bici, in auto
+              o con i mezzi pubblici.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="text-sm text-muted-foreground">
+            Mappa di raggiungibilità · tempo regolabile · luoghi d’esempio
+          </CardContent>
+          <CardFooter className="mt-auto justify-end border-t">
+            <Button
+              render={<a href="#/projects/torino-in-20-minuti" />}
+              variant="default"
+            >
+              Esplora
+              <ArrowRight aria-hidden="true" />
+            </Button>
+          </CardFooter>
+        </Card>
+        <Card className="h-full">
+          <CardHeader>
+            <CardAction>
+              <Badge variant="secondary">Eurostat · HICP</Badge>
+            </CardAction>
+            <div className="mb-1 flex size-10 items-center justify-center rounded-xl bg-muted text-foreground">
+              <CurrencyEur aria-hidden="true" className="size-5" />
+            </div>
+            <CardTitle>Potere d’acquisto dello stipendio</CardTitle>
+            <CardDescription>
+              Calcola la perdita o il recupero di potere d’acquisto della tua
+              serie di stipendi rispetto all’inflazione HICP del paese UE.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="text-sm text-muted-foreground">
+            27 paesi UE · HICP generale 1996–2025 · media retribuzioni nazionali
+          </CardContent>
+          <CardFooter className="mt-auto justify-end border-t">
+            <Button
+              render={<a href="#/projects/salary-purchasing-power" />}
+              variant="default"
+            >
+              Calcola
+              <ArrowRight aria-hidden="true" />
+            </Button>
+          </CardFooter>
+        </Card>
         <Card className="h-full">
           <CardHeader>
             <CardAction>
